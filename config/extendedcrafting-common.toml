@@ -60,7 +60,7 @@
 	#Should the Extended Crafting Tables be enabled?
 	enabled = true
 	#Should the Auto Crafting Tables be enabled?
-	autoTablesEnabled = true
+	autoTablesEnabled = false
 	#How much FE the Auto Crafting Tables should use when crafting.
 	#Range: > 0
 	autoTablePowerRate = 500

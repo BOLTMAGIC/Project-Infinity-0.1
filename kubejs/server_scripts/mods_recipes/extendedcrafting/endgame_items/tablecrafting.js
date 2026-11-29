@@ -80,9 +80,9 @@ ServerEvents.recipes((event) => {
         'ABCDEDCBA',
         'BFGGHIIFB',
         'CJKLLLKJC',
-        'MNOPQPRNM',
+        'MNOPQPONM',
         'ESXQTQXSE',
-        'MUOPQPRUM',
+        'MUOPQPOUM',
         'CJVWWWVJC',
         'BFIIHGGFB',
         'ABCDEDCBA',
@@ -104,7 +104,7 @@ ServerEvents.recipes((event) => {
           item: 'extendedcrafting:redstone_catalyst',
         },
         F: {
-          item: 'extendedcrafting:ender_component',
+          item: 'extendedcrafting:ender_catalyst',
         },
         G: {
           item: 'projectexpansion:purple_matter_block',
@@ -138,9 +138,6 @@ ServerEvents.recipes((event) => {
         },
         Q: {
           item: 'mekanism:pellet_antimatter',
-        },
-        R: {
-          item: 'extendedcrafting:ender_catalyst',
         },
         S: {
           item: 'actuallyadditions:empowered_diamatine_crystal_block',

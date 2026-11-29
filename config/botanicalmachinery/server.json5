@@ -63,7 +63,7 @@
     "mechanicalApothecary": 1,
     
     // Range: 1 - 50
-    "mechanicalBrewery": 1,
+    "mechanicalBrewery": 50,
     
     // Minimum: 1
     "mechanicalDaisy": 1,

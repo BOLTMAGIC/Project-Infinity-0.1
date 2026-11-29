@@ -36,7 +36,7 @@ ServerEvents.recipes((event) => {
           count: 32,
         },
         {
-          item: 'industrialforegoing:pink_slime_ingot',
+          item: 'woot_revived:stygian_ingot',
           count: 256,
         },
       ],

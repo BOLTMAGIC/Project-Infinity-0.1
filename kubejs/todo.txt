@@ -85,6 +85,7 @@ Recipe changes and fixes:
 - removed the reaction chamber recipes from the mechanical empowerer tier 2
 - removed all auto tables from extendedcrafting
 - removed everlsatingabilities combined totem craft
+- changed Bunny Steel Ingot to use 2 Rabbit's foot
 
 Quests changes:
 - added a draconic evolution questline (thx to zeteeny22!!!)

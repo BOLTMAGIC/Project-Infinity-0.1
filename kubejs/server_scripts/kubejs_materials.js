@@ -275,7 +275,7 @@ ServerEvents.recipes((event) => {
     'minecraft:air',
     'minecraft:rabbit_foot',
     '#forge:ingots/steel',
-    'minecraft:rabbit_hide',
+    'minecraft:rabbit_foot',
     'minecraft:air',
     'minecraft:rabbit_hide',
     'minecraft:air',

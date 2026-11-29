@@ -80,11 +80,8 @@ ServerEvents.recipes((event) => {
         },
       },
       result: {
-        type: 'forge:nbt',
-        item: 'ironjetpacks:jetpack',
-        count: 1,
-        nbt: '{Id:"ironjetpacks:creative",Throttle:1.0d}',
+        item: 'kubejs:fake_creative_jetpack'
       },
     })
-    .id('creative_jetpack');
+    .id('kubejs:fake_creative_jetpack');
 });

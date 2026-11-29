@@ -64,6 +64,8 @@
 	leanLogScan = true
 	#Keep the boat plate log list instead of rescanning the whole item registry on every result lookup. Rebuilt whenever tags reload.
 	cacheLogItems = true
+	#Display entities download each player skin twice, the second time on the render thread while you join a world. Keep the first download in memory so the render thread only decodes it. Client.
+	reuseSkinDownload = true
 
 #Better Combat patches.
 [bettercombat]
@@ -656,6 +658,8 @@
 	releaseLevelMaps = true
 	#Skip the crow crop-circling and pumpkin-avoid block scans (up to 67k block reads each) when no chunk section in range can hold a matching block.
 	crowScanPrecheck = true
+	#Send the multipart hurt and visual flag updates only to the players that can see the mob, instead of to every player on the server. Server.
+	trackingOnlyBroadcast = true
 
 #Alex's Caves patches.
 [alexscaves]
@@ -677,6 +681,12 @@
 	cabinLootWithDimensions = true
 	#Look up the biomes around the camera once per tick for Alex's Caves' sky, fog and light colours. It asked for the same 216 biome spots six times every tick, one round per colour. The colours come out exactly the same. Client.
 	biomeSampleTickCache = true
+	#Skip Alex's Caves' cave biome placement check on every biome lookup in dimensions that none of the alexscaves_biome_generation files list under dimensions. It can never place a cave biome there, and it was taking about a quarter of the worldgen time in space dimensions like the Moon. Worldgen.
+	skipUnlistedDimensionHook = true
+	#Send the effect visual and held item updates only to the players that can see the entity, instead of to every player on the server. Cave map updates and everything else still go to everyone. Server.
+	trackingOnlyBroadcast = true
+	#Tremorsaurus, Tremorzilla and Luxtructosaurus roars look for every living thing around them on every tick of the roar. Reuse that list for up to three ticks, and look again on the tick the roar stops mobs' movement. Mobs that walk into range are scared up to three ticks later, and removed ones are skipped. Server.
+	scareScanReuse = true
 
 #Ad Astra patches.
 [adastra]
@@ -910,6 +920,28 @@
 	copyPalettesByEntry = true
 	#List the distinct blocks or biomes of a chunk section with a bit mask instead of searching a growing array for every entry. Same values in the same order.
 	listPaletteWithMask = true
+	#On the server, stop visiting block entities whose chunk is not ticking blocks. With a big render distance most loaded chunks only hold still, yet every block entity in them was looked at every tick just to be told no. They are set aside per chunk and handed back the moment the chunk ticks again (or Immersive Optimization lets it tick), with nothing lost. They can tick in a different order relative to block entities of other chunks than before. Server.
+	parkServerBlockEntities = true
+	#Once the server has started, load and link the classes of the mobs that spawn at night (read from every biome's monster spawn list) and the goal classes they create, on a low priority background thread. The first time a mob class is used the game has to verify it and mods patch it while the server tick waits, which showed up as the worst tick of the first night. Only loads classes: nothing is initialised and no mob is ever created. Server.
+	serverMobWarmup = true
+	#Build the mipmaps of the block, item and other atlas sprites on several threads. The game builds them for a whole atlas one sprite after another in a single task while the loading screen waits, which is several seconds of one core with a big pack. Each sprite is still mipmapped exactly as before and the textures come out bit for bit the same, only different sprites are handled at the same time. Client.
+	parallelMipmaps = true
+	#Read the language files (every mod's lang/en_us.json and the selected language) on a background thread while the resources reload, instead of on the main thread once everything else has finished. Same files in the same order, so the translations are identical; if the selected language, the resource packs or the text direction turn out different from what was prepared, or the work is not finished yet, the game reads them the old way. Client.
+	prepareLanguage = true
+	#Write one line to the log for every concentric ring structure set (strongholds and mod copies of them) saying how long its ring positions took to be ready after world generation asked for them, and, if a thread had to wait for them, how long and which thread. Only logs, changes nothing. Server.
+	logRingPositionTiming = true
+	#Strongholds and the mod copies of them make the first chunk that is asked whether it holds one wait for the whole ring list, which on a new world is several seconds of a world generation thread (or the spawn preparation) doing nothing. Each ring position starts from a guess that the biome search can move by at most seven chunks, so a chunk far from every guess is answered at once and a chunk near one waits only for those few positions. The answers are the same as with the whole list; the first answers after the list is ready are checked against it, and if one ever differs the early answers switch themselves off and say so in the log. Server.
+	ringEarlyAnswer = true
+	#Dropped items that lie still on the ground stop running their whole tick. They keep counting down their despawn timer and pickup delay, still merge with neighbours on the same ticks, can be picked up by players and hoppers as usual, and wake up on the same tick as before when the block under them goes, a block appears in them, water or lava reaches them, or anything pushes them. Stacks of items that run their own code every tick are left alone. Server.
+	sleepIdleItems = true
+	#When a lying item falls asleep, merge it once with identical sleeping items within a block of it, by the game's own merge rules (stack size, owner, pickup delay, items that never despawn are left alone). The game only merges items within half a block, so the drops under a farm stay many separate items that every client has to draw. Needs sleepIdleItems. Server.
+	mergeSettledItems = true
+	#Experience orbs that lie still on the ground stop running their whole tick. They keep ageing, wake up for the once a second check that makes them merge and look for a player, and wake up when the block under them goes, or water, lava or a push reaches them. Server.
+	sleepIdleOrbs = true
+	#Arrows stuck in a block stop running their whole tick. They keep their despawn and pickup timers and wake up on the same tick as before when the block they are stuck in changes or they catch fire. Server.
+	sleepIdleArrows = true
+	#Armor stands that stand still and have nothing wrong with them stop running their whole living entity tick. They wake up when a player uses or hits one, when its equipment or data changes, when it is moved, or when the block under it, water or fire changes. Server.
+	sleepIdleArmorStands = true
 
 #Xaero's World Map patches.
 [xaeroworldmap]
@@ -945,6 +977,8 @@
 	#How many already mapped chunks the map writer may walk past per millisecond. Stock keeps walking through every loaded chunk until it finds one to update or has used 8.7 % of the frame, so with a large loaded area it always takes that 8.7 %, even standing still. 16 still visits 4000 loaded chunks four times a second. The world map screen is never limited. 0 restores the stock behaviour. Client.
 	#Range: 0 ~ 10000
 	skippedChunksPerMilli = 16
+	#Only write chunks inside your render distance into the world map. In singleplayer Xaero ignores its own writing distance and maps everything the game keeps loaded, so with CheapRD far terrain the writer walks four times the area and takes its full frame share all the time. Far chunks still get mapped once you get closer. The world map screen is never limited. Client.
+	writeWithinRenderDistance = true
 
 #L_Ender's Cataclysm patches.
 [cataclysm]
@@ -2287,6 +2321,10 @@
 	fastModelRender = true
 	#Stop Citadel firing an event for every water block the chunk builder meshes. Citadel builds a new event object and sends it through the whole Forge event bus every time the game asks which render layer a fluid block goes in, so a mod could swap it. In this pack only Alex's Mobs listens, and it only ever changes lava while you have Lava Vision. With this on the event still fires for lava exactly as before, but is skipped for every other fluid while Alex's Mobs is the only listener. If any other mod starts listening it fires for everything again. Client side only. Turn it off for stock behaviour.
 	skipNonLavaFluidRenderEvent = true
+	#Send Citadel's animation and entity data updates only to the players that can see the mob, instead of to every player on the server. A player who does not have the mob loaded ignored them anyway. Server.
+	trackingOnlyBroadcast = true
+	#Cap Citadel's pathfinding queue at 256 waiting jobs. Stock lets it grow without limit when many Alex's Mobs and Alex's Caves mobs ask for paths at once, so the paths that finally arrive are minutes old. A mob whose job is refused gets no new path for a second, then asks again. The search itself, including its node limit, is untouched. Server.
+	boundedPathQueue = true
 
 #Architectury API patches.
 [architectury]
@@ -2546,4 +2584,9 @@
 [flerovium]
 	#Flerovium replaces the frustum test of Embeddium with one that only looks at the middle of a box and treats every box as one chunk section, 18 blocks wide. Block entities with a bigger render box disappear while a part of them is still on screen, and small ones keep being drawn 9 blocks outside of the screen. With this on the real size of the box is used, chunk sections give the same answer as before.
 	realBoxSize = true
+
+#FTB Library patches.
+[ftblibrary]
+	#Look up and parse the sidebar button JSON files of every mod on a background thread while the resources reload. The sidebar buttons are still built and announced to other mods on the main thread, in the same order, from the same parsed data; any file that cannot be prepared is read the old way. Client.
+	prepareSidebar = true
 

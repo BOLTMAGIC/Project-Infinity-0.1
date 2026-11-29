@@ -17,6 +17,8 @@ maxViewDistance = "default"
 	enforceSafeWorldRandomAccess = "default"
 	# (Default: true) Fix vanilla world generation bugs.
 	vanillaWorldGenBugs = "default"
+	# (Default: true) If a thread fails inside a DataFixerUpper type rewrite, release the threads waiting on it with the same error instead of leaving them blocked forever.
+	releaseFailedDataFixerRewrites = "default"
 
 [generalOptimizations]
 	# (Default: true) Reduce allocations in hot paths.
@@ -103,6 +105,14 @@ maxViewDistance = "default"
 	releaseCarvingMasksAfterFeatures = "default"
 	# (Default: true) Sample the height-independent parts of the terrain noise once per block column instead of once per block.
 	columnDensityCache = "default"
+	# (Default: true) Remember what height-independent flat caches answer for columns outside their chunk, and share it between neighbouring chunks. Checked against the original now and then, and switched off for good if it ever differs.
+	memoizeFlatCacheColumns = "default"
+	# (Default: true) Skip the block write after a post-processing shape update that changed nothing.
+	skipRedundantPostProcessSetBlock = "default"
+	# (Default: true) A weighted jigsaw element that already failed to place fails again: skip the retry and only repeat its random number draws. Same structures. Stands down next to Structure Layout Optimizer, which already skips repeats.
+	rewindRepeatedJigsawElements = "default"
+	# (Default: true) Skip surface rules whose only guard is a fixed height range (bedrock, deepslate, roofs) instead of testing them at every block. Checked against the full rule list now and then, and switched off for good if it ever differs.
+	foldSurfaceRules = "default"
 
 [threadedLighting]
 	# (Default: true) Run light updates on a dedicated thread.

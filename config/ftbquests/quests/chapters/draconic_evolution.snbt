@@ -1710,6 +1710,98 @@
 			x: -14.5d
 			y: -6.5d
 		}
+		{
+			dependencies: ["6EB0B4666703605B"]
+			description: [
+				"&aTier 1&r"
+				"&b4 Energy Core Stabilizers&r"
+				""
+				"FE storage - &645.5 Millions&r"
+				"-"
+				"&aTier 2&r"
+				"&b4 Energy Core Stabilizers&r"
+				"&56 Draconium Blocks&r"
+				""
+				"FE storage - &6273 Millions&r"
+				"-"
+				"&aTier 3&r"
+				"&b4 Energy Core Stabilizers&r"
+				"&526 Draconium Blocks&r"
+				""
+				"FE storage - &61.64 Billions&r"
+				"-"
+				"&aTier 4&r"
+				"&b4 Energy Core Stabilizers&r"
+				"&554 Draconium Blocks&r"
+				"&426 Blocks of Redstone&r"
+				""
+				"FE storage - &69.88 Billions&r"
+				"-"
+				"&aTier 5&r"
+				"&b36 Energy Core Stabilizers&r"
+				"&590 Draconium Blocks&r"
+				"&480 Blocks of Redstone&r"
+				""
+				"FE storage - &659.3 Billions&r"
+				"-"
+				"&aTier 6&r"
+				"&b36 Energy Core Stabilizers&r"
+				"&5150 Draconium Blocks&r"
+				"&4178 Blocks of Redstone&r"
+				""
+				"FE storage - &6356 Billions&r"
+				"-"
+				"&aTier 7&r"
+				"&b36 Energy Core Stabilizers&r"
+				"&5210 Draconium Blocks&r"
+				"&4328 Blocks of Redstone&r"
+				""
+				"FE storage - &62.14 Trillions&r"
+				"-"
+				"&aTier 8&r"
+				"&b36 Energy Core Stabilizers&r"
+				"&5786 Draconium Blocks&r"
+				"&4378 Awakened Draconium Blocks&r"
+				""
+				"FE storage - &6∞&r"
+			]
+			id: "0325F35E6E9D78B3"
+			tasks: [{
+				id: "771E687FB890CC24"
+				title: "Înfo"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["12673AD748A45608"]
+			description: [
+				"The Celestial Manipulator lets you change time and weather of the world."
+				""
+				"You can use a Rain Detector to automaticly active the celestial manipulator when its raining."
+			]
+			id: "6114A05232124324"
+			rewards: [
+				{
+					id: "3F850B3A48AEEA32"
+					item: "draconicevolution:draconium_core"
+					type: "item"
+				}
+				{
+					id: "265C740DD43BCD77"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "23500B29234405DA"
+				item: "draconicevolution:celestial_manipulator"
+				type: "item"
+			}]
+			x: -11.25d
+			y: -9.0d
+		}
 	]
 	title: "Draconic Evolution"
 }

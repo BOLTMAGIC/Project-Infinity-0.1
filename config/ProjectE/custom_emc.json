@@ -499,6 +499,10 @@
     {
       "item": "kubejs:fake_philosophers_stone",
       "emc": 1
+    },
+    {
+      "item": "botania:livingrock",
+      "emc": 32
     }
   ]
 }

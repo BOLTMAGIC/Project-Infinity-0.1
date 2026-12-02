@@ -89,6 +89,9 @@ Recipe changes and fixes:
 - removed neutronium seeds (thx to DidaS)
 - added a way to get neutronium (thx to DidaS)
 - removed the reaction chamber recipes from the mechanical empowerer tier 2
+- removed tag "glass" from managlass and alfglass
+- removed unused co processing units from MEGA
+- 
 
 Quests changes:
 - added a draconic evolution questline (thx to zeteeny22!!!)

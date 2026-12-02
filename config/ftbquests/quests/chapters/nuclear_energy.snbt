@@ -290,15 +290,43 @@
 			}]
 			tasks: [{
 				count: 64L
-				id: "112FB7B228DCE888"
+				id: "3114A17B942A3474"
 				item: {
-					Count: 1
+					Count: 64
 					id: "itemfilters:or"
 					tag: {
 						items: [
 							{
 								Count: 1b
-								id: "nuclearcraft:fuel_uranium_leu_235"
+								id: "nuclearcraft:fuel_uranium_heu_233"
+							}
+							{
+								Count: 1b
+								id: "nuclearcraft:fuel_uranium_heu_233_ni"
+							}
+							{
+								Count: 1b
+								id: "nuclearcraft:fuel_uranium_heu_233_ox"
+							}
+							{
+								Count: 1b
+								id: "nuclearcraft:fuel_uranium_heu_233_za"
+							}
+							{
+								Count: 1b
+								id: "nuclearcraft:fuel_uranium_heu_235"
+							}
+							{
+								Count: 1b
+								id: "nuclearcraft:fuel_uranium_heu_235_ni"
+							}
+							{
+								Count: 1b
+								id: "nuclearcraft:fuel_uranium_heu_235_ox"
+							}
+							{
+								Count: 1b
+								id: "nuclearcraft:fuel_uranium_heu_235_za"
 							}
 							{
 								Count: 1b
@@ -306,7 +334,15 @@
 							}
 							{
 								Count: 1b
-								id: "nuclearcraft:fuel_uranium_heu_235"
+								id: "nuclearcraft:fuel_thorium_tbu_ni"
+							}
+							{
+								Count: 1b
+								id: "nuclearcraft:fuel_thorium_tbu_ox"
+							}
+							{
+								Count: 1b
+								id: "nuclearcraft:fuel_thorium_tbu_za"
 							}
 						]
 					}
@@ -1305,7 +1341,7 @@
 				{
 					count: 4L
 					id: "42D9B30991DB92CC"
-					item: { Count: 4, id: "nuclearcraft:accelerator_port" }
+					item: "nuclearcraft:accelerator_port"
 					type: "item"
 				}
 			]
@@ -1401,7 +1437,7 @@
 				count: 8L
 				id: "481096CE9E7F1C23"
 				item: {
-					Count: 24
+					Count: 1
 					id: "itemfilters:tag"
 					tag: {
 						value: "nuclearcraft:amplifiers"
@@ -1623,7 +1659,7 @@
 				{
 					count: 2L
 					id: "3F726C079F85D2CE"
-					item: { Count: 2, id: "nuclearcraft:target_chamber_port" }
+					item: "nuclearcraft:target_chamber_port"
 					type: "item"
 				}
 			]
@@ -1646,7 +1682,7 @@
 			tasks: [{
 				count: 4L
 				id: "5D886F588D86F440"
-				item: { Count: 4, id: "nuclearcraft:target_chamber_beam_port" }
+				item: "nuclearcraft:target_chamber_beam_port"
 				type: "item"
 			}]
 			title: "{ftbquests.chapter.nuclear_energy.quest54.title}"
@@ -1754,6 +1790,23 @@
 			}]
 			x: 8.0d
 			y: -4.0d
+		}
+		{
+			dependencies: ["547037A1C1BBB81F"]
+			description: [
+				"The Fission Reactor Designer is used to create reactor designs without the use of external planners."
+				""
+				"&lUse this in place of external planners!&r"
+			]
+			id: "553B7781D5C3F599"
+			subtitle: "Internal Planner"
+			tasks: [{
+				id: "35B0BF3D627A1E81"
+				item: "nuclearcraft:fission_reactor_designer"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 0.0d
 		}
 	]
 	title: "{ftbquests.chapter.nuclear_energy.title}"

@@ -1756,95 +1756,6 @@
 			y: 4.0d
 		}
 		{
-			id: "1F8E103D5F557118"
-			rewards: [{
-				id: "18B7A519A72CF3E4"
-				type: "xp"
-				xp: 5
-			}]
-			tasks: [{
-				id: "1E7AAB7F0FC054A7"
-				item: {
-					Count: 1
-					id: "justdirethings:ferricore_hoe"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: 10.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["1F8E103D5F557118"]
-			id: "388231D11DBDBDD7"
-			rewards: [{
-				count: 4
-				id: "668FA1968077B2B1"
-				item: "justdirethings:raw_ferricore"
-				type: "item"
-			}]
-			tasks: [{
-				id: "7869974772BEB9E5"
-				item: {
-					Count: 1
-					id: "justdirethings:blazegold_hoe"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: 11.0d
-			y: -1.0d
-		}
-		{
-			dependencies: ["388231D11DBDBDD7"]
-			id: "25BC2ED8AD8B3176"
-			rewards: [{
-				count: 4
-				id: "7ADBF037433CAA37"
-				item: "justdirethings:raw_blazegold"
-				type: "item"
-			}]
-			tasks: [{
-				id: "446E2D82D262CC84"
-				item: {
-					Count: 1
-					id: "justdirethings:celestigem_hoe"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: 12.0d
-			y: -0.5d
-		}
-		{
-			dependencies: ["25BC2ED8AD8B3176"]
-			id: "17E8614BCE133540"
-			rewards: [{
-				id: "3AB875D9C7311806"
-				item: "kubejs:apotheotic_coin"
-				type: "item"
-			}]
-			tasks: [{
-				id: "392E8D21BDA58C3A"
-				item: {
-					Count: 1
-					id: "justdirethings:eclipsealloy_hoe"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			x: 13.0d
-			y: 0.0d
-		}
-		{
 			dependencies: [
 				"21E58F55F167E2C6"
 				"0BD2FC6FFFB9A0BC"
@@ -1903,22 +1814,6 @@
 			}]
 			x: 9.0d
 			y: 6.0d
-		}
-		{
-			dependencies: ["25BC2ED8AD8B3176"]
-			id: "4771A93B43F83B23"
-			rewards: [{
-				id: "10E047E97FB7BFF6"
-				type: "xp"
-				xp: 5
-			}]
-			tasks: [{
-				id: "0D83D0AA52974EE2"
-				item: "justdirethings:upgrade_dropteleport"
-				type: "item"
-			}]
-			x: 12.0d
-			y: 0.5d
 		}
 		{
 			dependencies: ["5811CC23794B18BC"]

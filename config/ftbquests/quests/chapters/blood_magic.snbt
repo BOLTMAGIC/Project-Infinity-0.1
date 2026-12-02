@@ -7,36 +7,198 @@
 	id: "73B863613E3F7DB3"
 	images: [
 		{
-			height: 2.0d
-			image: "kubejs:block/screen/bloodmagic_altar_2"
+			dependency: "143A7BF0B54CED1B"
+			height: 8.0d
+			image: "kubejs:block/screen/bm_altar_t2"
+			order: 4
 			rotation: 0.0d
-			width: 2.626865671641791d
-			x: -1.0d
-			y: -8.0d
+			width: 12.0d
+			x: 8.5d
+			y: 1.0d
 		}
 		{
-			height: 4.0d
-			image: "kubejs:block/screen/bloodmagic_altar_3"
+			dependency: "22899D5B9A1D407E"
+			height: 13.5d
+			image: "kubejs:block/screen/bm_altar_t3"
+			order: 6
 			rotation: 0.0d
-			width: 5.192250372578242d
-			x: 0.0d
-			y: -5.5d
+			width: 13.5d
+			x: 8.5d
+			y: 1.0d
 		}
 		{
+			dependency: "22657461D5EC7233"
+			height: 12.0d
+			image: "kubejs:block/screen/bm_altar_t4"
+			order: 8
+			rotation: 0.0d
+			width: 13.9d
+			x: 8.5d
+			y: 1.0d
+		}
+		{
+			dependency: "53E7A09F3F3B6272"
+			height: 11.5d
+			image: "kubejs:block/screen/bm_altar_t5"
+			order: 10
+			rotation: 0.0d
+			width: 13.7d
+			x: 8.5d
+			y: 1.0d
+		}
+		{
+			height: 2.5d
+			image: "bloodmagic:block/lifeessencestill"
+			rotation: 0.0d
+			width: 2.5d
+			x: -9.0d
+			y: -6.5d
+		}
+		{
+			height: 2.5d
+			image: "bmaddon:block/blood_altar_assembler"
+			rotation: 0.0d
+			width: 2.5d
+			x: -3.0d
+			y: -10.0d
+		}
+		{
+			height: 2.5d
+			image: "bmaddon:block/blood_altar_assembler"
+			rotation: 0.0d
+			width: 2.5d
+			x: -3.0d
+			y: -6.5d
+		}
+		{
+			height: 14.0d
+			image: "betterblockz:block/lairblood_blockz_1"
+			rotation: 0.0d
+			width: 14.0d
+			x: 8.5d
+			y: 1.0d
+		}
+		{
+			dependency: "143A7BF0B54CED1B"
+			height: 14.0d
+			image: "betterblockz:block/lairblood_blockz_1"
+			order: 3
+			rotation: 0.0d
+			width: 14.0d
+			x: 8.5d
+			y: 1.0d
+		}
+		{
+			dependency: "22899D5B9A1D407E"
+			height: 14.0d
+			image: "betterblockz:block/lairblood_blockz_1"
+			order: 5
+			rotation: 0.0d
+			width: 14.0d
+			x: 8.5d
+			y: 1.0d
+		}
+		{
+			dependency: "2C9DCF44DF0C695C"
 			height: 5.0d
-			image: "kubejs:block/screen/bloodmagic_altar_4"
+			image: "kubejs:block/screen/bm_altar_t1"
+			order: 1
 			rotation: 0.0d
-			width: 6.379310344827587d
-			x: 0.5d
-			y: -1.0d
+			width: 5.0d
+			x: 8.5d
+			y: 1.0d
 		}
 		{
-			height: 7.0d
-			image: "kubejs:block/screen/bloodmagic_altar_5"
+			dependency: "22657461D5EC7233"
+			height: 14.0d
+			image: "betterblockz:block/lairblood_blockz_1"
+			order: 7
 			rotation: 0.0d
-			width: 7.397450753186558d
-			x: 5.0d
-			y: -4.0d
+			width: 14.0d
+			x: 8.5d
+			y: 1.0d
+		}
+		{
+			dependency: "53E7A09F3F3B6272"
+			height: 14.0d
+			image: "betterblockz:block/lairblood_blockz_1"
+			order: 9
+			rotation: 0.0d
+			width: 14.0d
+			x: 8.5d
+			y: 1.0d
+		}
+		{
+			height: 2.5d
+			image: "bmaddon:block/blood_altar_assembler"
+			rotation: 0.0d
+			width: 2.5d
+			x: -3.0d
+			y: -2.5d
+		}
+		{
+			height: 2.5d
+			image: "bmaddon:block/blood_altar_assembler"
+			rotation: 0.0d
+			width: 2.5d
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			height: 2.5d
+			image: "bmaddon:block/blood_altar_assembler"
+			rotation: 0.0d
+			width: 2.5d
+			x: -3.0d
+			y: 7.0d
+		}
+		{
+			height: 4.5d
+			image: "bmaddon:block/blood_altar_assembler"
+			rotation: 0.0d
+			width: 4.5d
+			x: -3.0d
+			y: 11.5d
+		}
+		{
+			height: 2.25d
+			image: "bloodmagic:block/lifeessencestill"
+			rotation: 0.0d
+			width: 2.25d
+			x: -10.5d
+			y: -0.5d
+		}
+		{
+			height: 3.0d
+			image: "bloodmagic:block/lifeessencestill"
+			rotation: 0.0d
+			width: 3.0d
+			x: -15.5d
+			y: 8.0d
+		}
+		{
+			height: 2.5d
+			image: "bmaddon:block/blood_altar_assembler"
+			rotation: 0.0d
+			width: 2.5d
+			x: 8.5d
+			y: -6.5d
+		}
+		{
+			height: 1.75d
+			image: "bloodmagic:block/lifeessencestill"
+			rotation: 0.0d
+			width: 1.75d
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			height: 1.75d
+			image: "bloodmagic:block/lifeessencestill"
+			rotation: 0.0d
+			width: 1.75d
+			x: 1.5d
+			y: 7.0d
 		}
 	]
 	order_index: 4
@@ -101,13 +263,28 @@
 				"{ftbquests.chapter.blood_magic.quest2.description2}"
 				""
 				"{ftbquests.chapter.blood_magic.quest2.description3}"
+				""
+				"————————————————————"
+				"&l&eAll important and useful things have this frame&r&r"
+				"&e&l↓&r"
+				"&r{image:bloodmagic:block/lifeessencestill width:50 height:50 align:left}"
 			]
+			icon: "bloodmagic:altar"
 			id: "2C9DCF44DF0C695C"
-			rewards: [{
-				id: "7C8699255A8F208D"
-				item: "kubejs:apotheotic_coin"
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "7C8699255A8F208D"
+					item: "kubejs:apotheotic_coin"
+					type: "item"
+				}
+				{
+					id: "7BE1899EE4EB1194"
+					item: "mysticalagradditions:inferium_apple"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 2.0d
 			subtitle: "{ftbquests.chapter.blood_magic.quest2.subtitle}"
 			tasks: [
 				{
@@ -127,8 +304,9 @@
 					type: "item"
 				}
 			]
+			title: "Blood Altar Tier 1"
 			x: -3.0d
-			y: -9.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["2C9DCF44DF0C695C"]
@@ -137,6 +315,7 @@
 				""
 				"{ftbquests.chapter.blood_magic.quest3.description2}"
 			]
+			icon_scale: 1.35d
 			id: "26ED1375B742CE73"
 			rewards: [{
 				id: "01C4BA28B968C8A2"
@@ -149,11 +328,11 @@
 				type: "item"
 			}]
 			title: "{ftbquests.chapter.blood_magic.quest3.title}"
-			x: -5.0d
-			y: -9.5d
+			x: -1.0d
+			y: -9.0d
 		}
 		{
-			dependencies: ["2C9DCF44DF0C695C"]
+			dependencies: ["4541205BD493984A"]
 			description: [
 				"{ftbquests.chapter.blood_magic.quest4.description1}"
 				""
@@ -170,11 +349,11 @@
 				item: "bloodmagic:soulforge"
 				type: "item"
 			}]
-			x: 4.0d
-			y: -8.0d
+			x: -10.0d
+			y: -3.5d
 		}
 		{
-			dependencies: ["2C9DCF44DF0C695C"]
+			dependencies: ["4541205BD493984A"]
 			description: [
 				"{ftbquests.chapter.blood_magic.quest5.description1}"
 				""
@@ -191,8 +370,8 @@
 				item: "bloodmagic:soulsnare"
 				type: "item"
 			}]
-			x: 4.0d
-			y: -9.5d
+			x: -10.0d
+			y: -4.5d
 		}
 		{
 			dependencies: [
@@ -223,8 +402,8 @@
 				match_nbt: false
 				type: "item"
 			}]
-			x: 5.5d
-			y: -9.5d
+			x: -11.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["1CD1610FD2C009CD"]
@@ -246,8 +425,8 @@
 				}
 				type: "item"
 			}]
-			x: 5.5d
-			y: -8.0d
+			x: -11.0d
+			y: -5.5d
 		}
 		{
 			dependencies: ["1CD1610FD2C009CD"]
@@ -269,8 +448,8 @@
 				match_nbt: false
 				type: "item"
 			}]
-			x: 7.0d
-			y: -9.5d
+			x: -12.5d
+			y: -4.0d
 		}
 		{
 			dependencies: ["53369AEB33A93395"]
@@ -292,8 +471,8 @@
 				match_nbt: false
 				type: "item"
 			}]
-			x: 7.0d
-			y: -8.0d
+			x: -14.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["1F99D0735F103CAF"]
@@ -315,78 +494,43 @@
 				match_nbt: false
 				type: "item"
 			}]
-			x: 8.5d
-			y: -8.0d
+			x: -15.5d
+			y: -4.0d
 		}
 		{
 			dependencies: ["2C9DCF44DF0C695C"]
+			description: [""]
 			icon: "bloodmagic:blankrune"
 			id: "143A7BF0B54CED1B"
-			rewards: [{
-				id: "06744E51100053C7"
-				item: "kubejs:apotheotic_coin"
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "06744E51100053C7"
+					item: "kubejs:apotheotic_coin"
+					type: "item"
+				}
+				{
+					id: "77D7454CEDF10DC3"
+					item: "mysticalagradditions:prudentium_apple"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 2.0d
+			subtitle: "A new altar, new possibilities!"
 			tasks: [{
 				count: 8L
 				id: "6C48D0A86F0EB236"
-				item: {
-					Count: 8
-					id: "itemfilters:or"
-					tag: {
-						items: [
-							{
-								Count: 1b
-								id: "bloodmagic:blankrune"
-							}
-							{
-								Count: 1b
-								id: "bloodmagic:speedrune"
-							}
-							{
-								Count: 1b
-								id: "bloodmagic:sacrificerune"
-							}
-							{
-								Count: 1b
-								id: "bloodmagic:selfsacrificerune"
-							}
-							{
-								Count: 1b
-								id: "bloodmagic:dislocationrune"
-							}
-							{
-								Count: 1b
-								id: "bloodmagic:altarcapacityrune"
-							}
-							{
-								Count: 1b
-								id: "bloodmagic:bettercapacityrune"
-							}
-							{
-								Count: 1b
-								id: "bloodmagic:orbcapacityrune"
-							}
-							{
-								Count: 1b
-								id: "bloodmagic:accelerationrune"
-							}
-							{
-								Count: 1b
-								id: "bloodmagic:chargingrune"
-							}
-						]
-					}
-				}
+				item: "bloodmagic:blankrune"
 				title: "{ftbquests.chapter.blood_magic.quest11.task_7802715776255701558.title}"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.blood_magic.quest11.title}"
+			title: "Blood Altar Tier 2"
 			x: -3.0d
-			y: -8.0d
+			y: -6.5d
 		}
 		{
-			dependencies: ["26ED1375B742CE73"]
+			dependencies: ["143A7BF0B54CED1B"]
+			icon_scale: 1.35d
 			id: "19619678523C2D0C"
 			rewards: [{
 				id: "1B5B9CD7F59EF515"
@@ -398,18 +542,28 @@
 				item: "bloodmagic:reinforcedslate"
 				type: "item"
 			}]
-			x: -7.0d
-			y: -9.5d
+			x: -1.0d
+			y: -5.5d
 		}
 		{
 			dependencies: ["143A7BF0B54CED1B"]
 			icon: "minecraft:glowstone"
 			id: "22899D5B9A1D407E"
-			rewards: [{
-				id: "573D92029833E148"
-				item: "kubejs:apotheotic_coin"
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "573D92029833E148"
+					item: "kubejs:apotheotic_coin"
+					type: "item"
+				}
+				{
+					id: "278EEBBB2D27CE15"
+					item: "mysticalagradditions:tertium_apple"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 2.0d
+			subtitle: "A new altar, new possibilities!"
 			tasks: [
 				{
 					count: 4L
@@ -421,7 +575,7 @@
 					count: 20L
 					id: "5F9F4BE09F483A3D"
 					item: {
-						Count: 20
+						Count: 1
 						id: "itemfilters:or"
 						tag: {
 							items: [
@@ -472,9 +626,9 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.blood_magic.quest13.title}"
+			title: "Blood Altar Tier 3"
 			x: -3.0d
-			y: -6.0d
+			y: -2.5d
 		}
 		{
 			dependencies: [
@@ -483,11 +637,21 @@
 			]
 			icon: "bloodmagic:largebloodstonebrick"
 			id: "22657461D5EC7233"
-			rewards: [{
-				id: "213B426B5717F733"
-				item: "kubejs:apotheotic_coin"
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "213B426B5717F733"
+					item: "kubejs:ascended_coin"
+					type: "item"
+				}
+				{
+					id: "26859D2C96992AAE"
+					item: "mysticalagradditions:imperium_apple"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 2.0d
+			subtitle: "A new altar, new possibilities!"
 			tasks: [
 				{
 					count: 4L
@@ -499,7 +663,7 @@
 					count: 28L
 					id: "5CDD4EA377E812B4"
 					item: {
-						Count: 28
+						Count: 1
 						id: "itemfilters:or"
 						tag: {
 							items: [
@@ -550,9 +714,9 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.blood_magic.quest14.title}"
+			title: "Blood Altar Tier 4"
 			x: -3.0d
-			y: -3.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["2C9DCF44DF0C695C"]
@@ -565,22 +729,25 @@
 				""
 				"{ftbquests.chapter.blood_magic.quest15.description4}"
 			]
+			icon_scale: 1.35d
 			id: "7C9BBAD8BFEAB152"
 			rewards: [{
 				id: "202ADE54AFEDF7F4"
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
+			size: 1.0d
 			tasks: [{
 				id: "10BC8046F4F47183"
 				item: "bloodmagic:weakbloodorb"
 				type: "item"
 			}]
-			x: -5.0d
+			x: -1.0d
 			y: -11.0d
 		}
 		{
-			dependencies: ["7C9BBAD8BFEAB152"]
+			dependencies: ["143A7BF0B54CED1B"]
+			icon_scale: 1.35d
 			id: "07DFEADA7FE3418D"
 			rewards: [{
 				id: "6C0996713F54E64B"
@@ -592,11 +759,12 @@
 				item: "bloodmagic:apprenticebloodorb"
 				type: "item"
 			}]
-			x: -7.0d
-			y: -11.0d
+			x: -1.0d
+			y: -7.5d
 		}
 		{
-			dependencies: ["07DFEADA7FE3418D"]
+			dependencies: ["22899D5B9A1D407E"]
+			icon_scale: 1.35d
 			id: "71D2951CAB1F3AC0"
 			rewards: [{
 				id: "689B608DA45EC93F"
@@ -608,11 +776,12 @@
 				item: "bloodmagic:magicianbloodorb"
 				type: "item"
 			}]
-			x: -9.0d
-			y: -11.0d
+			x: -1.0d
+			y: -3.5d
 		}
 		{
-			dependencies: ["71D2951CAB1F3AC0"]
+			dependencies: ["22657461D5EC7233"]
+			icon_scale: 1.35d
 			id: "5828B521365A3019"
 			rewards: [{
 				id: "7299E8C5E246087D"
@@ -624,11 +793,12 @@
 				item: "bloodmagic:masterbloodorb"
 				type: "item"
 			}]
-			x: -11.0d
-			y: -11.0d
+			x: -1.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["5828B521365A3019"]
+			dependencies: ["53E7A09F3F3B6272"]
+			icon_scale: 1.35d
 			id: "77189829F3CBF1AD"
 			rewards: [{
 				id: "36ABF0111B75FDA8"
@@ -640,11 +810,12 @@
 				item: "bloodmagic:archmagebloodorb"
 				type: "item"
 			}]
-			x: -13.0d
-			y: -11.0d
+			x: -1.0d
+			y: 6.0d
 		}
 		{
-			dependencies: ["19619678523C2D0C"]
+			dependencies: ["22899D5B9A1D407E"]
+			icon_scale: 1.35d
 			id: "1785541DB16F5C7B"
 			rewards: [{
 				id: "757E1F7009F0E023"
@@ -656,11 +827,12 @@
 				item: "bloodmagic:infusedslate"
 				type: "item"
 			}]
-			x: -9.0d
-			y: -9.5d
+			x: -1.0d
+			y: -1.5d
 		}
 		{
-			dependencies: ["1785541DB16F5C7B"]
+			dependencies: ["22657461D5EC7233"]
+			icon_scale: 1.35d
 			id: "21DB0B71C9DBF976"
 			rewards: [{
 				id: "0034D061D535C281"
@@ -672,11 +844,12 @@
 				item: "bloodmagic:demonslate"
 				type: "item"
 			}]
-			x: -11.0d
-			y: -9.5d
+			x: -1.0d
+			y: 4.0d
 		}
 		{
-			dependencies: ["21DB0B71C9DBF976"]
+			dependencies: ["53E7A09F3F3B6272"]
+			icon_scale: 1.35d
 			id: "61E53DE74FB6B617"
 			rewards: [{
 				id: "43A57770176FDE64"
@@ -688,8 +861,8 @@
 				item: "bloodmagic:etherealslate"
 				type: "item"
 			}]
-			x: -13.0d
-			y: -9.5d
+			x: -1.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["22899D5B9A1D407E"]
@@ -709,8 +882,8 @@
 				title: "{ftbquests.chapter.blood_magic.quest23.task_89827115159888375.title}"
 				type: "checkmark"
 			}]
-			x: -13.0d
-			y: -6.0d
+			x: -15.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["363464DDE5932DDA"]
@@ -783,8 +956,8 @@
 				}
 			]
 			title: "{ftbquests.chapter.blood_magic.quest24.title}"
-			x: -15.0d
-			y: -5.0d
+			x: -16.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["363464DDE5932DDA"]
@@ -813,8 +986,8 @@
 					type: "item"
 				}
 			]
-			x: -11.5d
-			y: -5.0d
+			x: -14.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["150B13435CABB864"]
@@ -835,8 +1008,8 @@
 				type: "item"
 			}]
 			title: "{ftbquests.chapter.blood_magic.quest26.title}"
-			x: -11.5d
-			y: -3.0d
+			x: -14.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["7D5EBD274B282AF8"]
@@ -865,8 +1038,8 @@
 					type: "item"
 				}
 			]
-			x: -9.0d
-			y: -3.0d
+			x: -13.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["6478D601B3D62C97"]
@@ -903,8 +1076,8 @@
 					type: "item"
 				}
 			]
-			x: -15.0d
-			y: -1.0d
+			x: -16.5d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -937,8 +1110,8 @@
 				title: "{ftbquests.chapter.blood_magic.quest29.task_147004308367487064.title}"
 				type: "checkmark"
 			}]
-			x: -11.5d
-			y: -1.0d
+			x: -15.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["16A6411529017F31"]
@@ -958,8 +1131,8 @@
 				item: "bloodmagic:mineentrancekey"
 				type: "item"
 			}]
-			x: -8.5d
-			y: -1.0d
+			x: -13.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["0221CABE0279BF12"]
@@ -981,8 +1154,8 @@
 				item: "bloodmagic:minekey"
 				type: "item"
 			}]
-			x: -6.0d
-			y: -1.0d
+			x: -11.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["16A6411529017F31"]
@@ -1003,8 +1176,8 @@
 				item: "bloodmagic:ingot_hellforged"
 				type: "item"
 			}]
-			x: -8.5d
-			y: 0.5d
+			x: -13.0d
+			y: 7.0d
 		}
 		{
 			dependencies: [
@@ -1013,11 +1186,21 @@
 			]
 			icon: "bloodmagic:dungeon_metal"
 			id: "53E7A09F3F3B6272"
-			rewards: [{
-				id: "1CA6A6B3A762435A"
-				item: "kubejs:infused_coin"
-				type: "item"
-			}]
+			rewards: [
+				{
+					id: "1CA6A6B3A762435A"
+					item: "kubejs:infused_coin"
+					type: "item"
+				}
+				{
+					id: "365695B88C8B504F"
+					item: "mysticalagradditions:supremium_apple"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 2.0d
+			subtitle: "A new altar, new possibilities!"
 			tasks: [
 				{
 					count: 4L
@@ -1029,7 +1212,7 @@
 					count: 52L
 					id: "15FDF67AC1991857"
 					item: {
-						Count: 52
+						Count: 1
 						id: "itemfilters:or"
 						tag: {
 							items: [
@@ -1073,6 +1256,42 @@
 									Count: 1b
 									id: "bloodmagic:chargingrune"
 								}
+								{
+									Count: 1b
+									id: "bloodmagic:chargingrune2"
+								}
+								{
+									Count: 1b
+									id: "bloodmagic:speedrune2"
+								}
+								{
+									Count: 1b
+									id: "bloodmagic:sacrificerune2"
+								}
+								{
+									Count: 1b
+									id: "bloodmagic:selfsacrificerune2"
+								}
+								{
+									Count: 1b
+									id: "bloodmagic:dislocationrune2"
+								}
+								{
+									Count: 1b
+									id: "bloodmagic:altarcapacityrune2"
+								}
+								{
+									Count: 1b
+									id: "bloodmagic:bettercapacityrune2"
+								}
+								{
+									Count: 1b
+									id: "bloodmagic:orbcapacityrune2"
+								}
+								{
+									Count: 1b
+									id: "bloodmagic:accelerationrune2"
+								}
 							]
 						}
 					}
@@ -1080,24 +1299,20 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.blood_magic.quest33.title}"
+			title: "Blood Altar Tier 5"
 			x: -3.0d
-			y: 0.5d
+			y: 7.0d
 		}
 		{
-			dependencies: ["143A7BF0B54CED1B"]
+			dependencies: ["454C67240DDBFBC3"]
 			description: [
-				"{ftbquests.chapter.blood_magic.quest34.description1}"
+				"Work same as sacrifice dagger, but it will consume almost all of your hearts by one click, but not gonna kill you. Better for your safety!"
 				""
-				"{ftbquests.chapter.blood_magic.quest34.description2}"
+				"Place it near your &cBlood Altar&r."
 				""
-				"{ftbquests.chapter.blood_magic.quest34.description3}"
-				"{ftbquests.chapter.blood_magic.quest34.description4}"
-				""
-				"{ftbquests.chapter.blood_magic.quest34.description5}"
-				"{ftbquests.chapter.blood_magic.quest34.description6}"
-				"{ftbquests.chapter.blood_magic.quest34.description7}"
+				"Amount of &cBlood&r recieved, based on amount &bRune of Self-Sacrifice&r in your &cBlood Altar&r setup."
 			]
+			icon: "bloodmagic:incensealtar"
 			id: "0740D7627902669E"
 			rewards: [{
 				id: "357FDD0655E36903"
@@ -1106,34 +1321,34 @@
 			}]
 			tasks: [
 				{
-					id: "0BCCE63799B41F74"
-					item: "bloodmagic:selfsacrificerune"
+					id: "039F4F5288706E4D"
+					item: "bloodmagic:incensealtar"
 					type: "item"
 				}
 				{
-					id: "039F4F5288706E4D"
-					item: "bloodmagic:incensealtar"
+					id: "737DEB0CA0EF5CA3"
+					item: {
+						Count: 1
+						id: "bloodmagic:sacrificialdagger"
+						tag: {
+							sacrifice: 1b
+						}
+					}
 					type: "item"
 				}
 			]
 			title: "{ftbquests.chapter.blood_magic.quest34.title}"
 			x: -5.0d
-			y: -8.0d
+			y: -5.0d
 		}
 		{
-			dependencies: ["0740D7627902669E"]
+			dependencies: ["454C67240DDBFBC3"]
 			description: [
-				"{ftbquests.chapter.blood_magic.quest35.description1}"
+				"Well of suffering ritual. "
 				""
-				"{ftbquests.chapter.blood_magic.quest35.description2}"
+				"It will damage any mobs in range, and insert &cBlood&r to your &cAltar&r."
 				""
-				"{ftbquests.chapter.blood_magic.quest35.description3}"
-				""
-				"{ftbquests.chapter.blood_magic.quest35.description4}"
-				"{ftbquests.chapter.blood_magic.quest35.description5}"
-				""
-				"{ftbquests.chapter.blood_magic.quest35.description6}"
-				"{ftbquests.chapter.blood_magic.quest35.description7}"
+				"Amount of &cBlood&r recieved, based on amount &bRune of Sacrifice&r in your &cBlood Altar&r setup."
 			]
 			id: "20F9EDA876F35FC1"
 			rewards: [{
@@ -1141,19 +1356,13 @@
 				type: "xp"
 				xp: 10
 			}]
-			tasks: [
-				{
-					id: "6CE189907E825929"
-					title: "{ftbquests.chapter.blood_magic.quest35.task_7845703279546882345.title}"
-					type: "checkmark"
-				}
-				{
-					id: "06A83357A785AA36"
-					item: "sanguine_networks:virtual_sacrificer"
-					type: "item"
-				}
-			]
-			x: -7.0d
+			tasks: [{
+				id: "4CB013FC60A7D5DF"
+				item: "bloodmagic:ritualdivinerdusk"
+				type: "item"
+			}]
+			title: "Well of Suffering ritual"
+			x: -5.0d
 			y: -8.0d
 		}
 		{
@@ -1211,6 +1420,7 @@
 				"{ftbquests.chapter.blood_magic.quest37.description23}"
 				"{ftbquests.chapter.blood_magic.quest37.description24}"
 			]
+			icon_scale: 1.1d
 			id: "0DAFD6CCA0F30DE1"
 			min_width: 300
 			rewards: [{
@@ -1218,52 +1428,100 @@
 				type: "xp"
 				xp: 1
 			}]
+			shape: "gear"
+			size: 2.75d
 			tasks: [{
 				id: "2F8A4467B09FE08E"
 				title: "{ftbquests.chapter.blood_magic.quest37.task_3425625678704271502.title}"
 				type: "checkmark"
 			}]
 			title: "{ftbquests.chapter.blood_magic.quest37.title}"
-			x: -11.5d
-			y: 0.5d
+			x: -15.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["53E7A09F3F3B6272"]
 			description: [
-				"{ftbquests.chapter.blood_magic.quest38.description1}"
-				"{ftbquests.chapter.blood_magic.quest38.description2}"
+				"Endgame Blood generator."
+				"Use energy to produce big amount of Blood."
+				""
+				"Good luck to craft it :P"
+				""
+				"( &nReward are not actual Blood generator, it's just a Trophy!&r )"
 			]
 			id: "47A2D3F9F4B9DFE7"
-			rewards: [{
-				id: "48DA0187F151A636"
-				item: "kubejs:ascended_coin"
-				type: "item"
-			}]
-			size: 3.0d
+			rewards: [
+				{
+					id: "48DA0187F151A636"
+					item: "kubejs:ascended_coin"
+					type: "item"
+				}
+				{
+					id: "3A9D53C6ADAC6A43"
+					item: {
+						Count: 1
+						id: "obtrophies:display_trophy"
+						tag: {
+							BlockEntityTag: {
+								display: {
+									display: "bmaddon:blood_generator"
+									scale: 1.5f
+								}
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 3.5d
 			tasks: [{
 				id: "519CBCBAF14D395E"
 				item: "bmaddon:blood_generator"
 				type: "item"
 			}]
-			x: 0.0d
-			y: 3.0d
+			x: -3.0d
+			y: 11.5d
 		}
 		{
-			dependencies: ["53E7A09F3F3B6272"]
-			description: ["{ftbquests.chapter.blood_magic.quest39.description1}"]
+			dependencies: [
+				"46ABB6AD85644E7C"
+				"4825D321E1FF7D45"
+				"568475B8F2C7DDEB"
+			]
+			description: [
+				"This assembler work as &cBlood Altar&r."
+				""
+				"You not need to build an &cAltar&r structure! But you will need normal &cBlood Altar&r, for making &cAltar tier cards&r."
+				""
+				"Just place it, connect just with ME cable have &cBlood&r in your network, and it's ready to work!"
+				""
+				"But, you need upgrades and patterns for it."
+				""
+				"You can't use default AE2 blank patterns, for &cBlood Magic&r recipes. You need to use &cBlood&r patterns, encode them like normal blank pattern in your pattern encoding terminal, and place it inside &cBlood Assembler&r."
+				""
+				"Best combination of upgrades -"
+				"1 &bAltar tier card&r + 4 &bBlood speed cards&r + 4 &bBlood parallel cards&r = 20 Item/s"
+				""
+				"All &cBlood Assembler&r recipes have same speed of crafting."
+			]
+			icon_scale: 1.2d
 			id: "6FF7C9BC80A7EFE1"
+			min_width: 365
 			rewards: [{
 				id: "540B39465C861B6B"
 				item: "kubejs:infused_coin"
 				type: "item"
 			}]
+			shape: "hexagon"
+			size: 2.0d
 			tasks: [{
 				id: "15B28D87EAEB1511"
 				item: "bmaddon:blood_altar_assembler"
 				type: "item"
 			}]
-			x: -5.0d
-			y: 2.0d
+			x: -10.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["46ABB6AD85644E7C"]
@@ -1279,12 +1537,15 @@
 				item: "bmaddon:blood_altar_pattern"
 				type: "item"
 			}]
-			x: -9.0d
-			y: -4.5d
+			x: -13.0d
+			y: -0.5d
 		}
 		{
-			dependencies: ["22657461D5EC7233"]
-			description: ["{ftbquests.chapter.blood_magic.quest41.description1}"]
+			dependencies: [
+				"568475B8F2C7DDEB"
+				"6FF7C9BC80A7EFE1"
+			]
+			description: ["Place it into &cBlood Assembler&r, to be able make &cTier 2 Blood Altar&r recipes!"]
 			id: "00D2E146A03C0D43"
 			rewards: [{
 				id: "6D9CC514D06E388A"
@@ -1296,12 +1557,16 @@
 				item: "bmaddon:blood_altar_tier_card_2"
 				type: "item"
 			}]
-			x: -4.0d
-			y: -2.5d
+			title: "Blood Altar Tier 2 card"
+			x: -8.0d
+			y: 1.05d
 		}
 		{
-			dependencies: ["53E7A09F3F3B6272"]
-			description: ["{ftbquests.chapter.blood_magic.quest42.description1}"]
+			dependencies: [
+				"4D44F2B0C8347DBC"
+				"00D2E146A03C0D43"
+			]
+			description: ["Place it into &cBlood Assembler&r, to be able make &cTier 3 Blood Altar&r recipes!"]
 			id: "6E81876E31E76450"
 			rewards: [{
 				id: "0275E905AD90F9FA"
@@ -1313,12 +1578,13 @@
 				item: "bmaddon:blood_altar_tier_card_3"
 				type: "item"
 			}]
-			x: -3.0d
-			y: 2.0d
+			title: "Blood Altar Tier 3 card"
+			x: -8.0d
+			y: 2.3d
 		}
 		{
 			dependencies: ["6E81876E31E76450"]
-			description: ["{ftbquests.chapter.blood_magic.quest43.description1}"]
+			description: ["Place it into &cBlood Assembler&r, to be able make &cTier 4 Blood Altar&r recipes!"]
 			id: "049439E68729D062"
 			rewards: [{
 				id: "002FFCCCF2E19927"
@@ -1330,12 +1596,13 @@
 				item: "bmaddon:blood_altar_tier_card_4"
 				type: "item"
 			}]
-			x: -3.0d
-			y: 3.0d
+			title: "Blood Altar Tier 4 card"
+			x: -6.5d
+			y: 2.3d
 		}
 		{
 			dependencies: ["049439E68729D062"]
-			description: ["{ftbquests.chapter.blood_magic.quest44.description1}"]
+			description: ["Place it into &cBlood Assembler&r, to be able make &cTier 5 Blood Altar&r recipes!"]
 			id: "3E859E7AF6A98B86"
 			rewards: [{
 				id: "57306DB8CC9E065D"
@@ -1347,12 +1614,13 @@
 				item: "bmaddon:blood_altar_tier_card_5"
 				type: "item"
 			}]
-			x: -3.0d
-			y: 4.0d
+			title: "Blood Altar Tier 5 card"
+			x: -6.5d
+			y: 1.05d
 		}
 		{
-			dependencies: ["22899D5B9A1D407E"]
-			description: ["{ftbquests.chapter.blood_magic.quest45.description1}"]
+			dependencies: ["568475B8F2C7DDEB"]
+			description: ["Increase parrarel crafting processes."]
 			id: "46074F9479EEFC2A"
 			rewards: [{
 				id: "76A0C3358DC4F6B1"
@@ -1364,12 +1632,12 @@
 				item: "bmaddon:blood_altar_parallel_card"
 				type: "item"
 			}]
-			x: -4.0d
-			y: -4.0d
+			x: -6.5d
+			y: -1.0d
 		}
 		{
-			dependencies: ["22657461D5EC7233"]
-			description: ["{ftbquests.chapter.blood_magic.quest46.description1}"]
+			dependencies: ["420BD72B57A688CF"]
+			description: ["Increase speed of crafts."]
 			id: "0A3A8763FF67AC2C"
 			rewards: [{
 				id: "35732257E3360EB2"
@@ -1381,8 +1649,661 @@
 				item: "bmaddon:blood_magic_speed_card"
 				type: "item"
 			}]
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["143A7BF0B54CED1B"]
+			description: [
+				"There's amount of &brunes&r, and size for every tier of &cBlood Altar&r."
+				""
+				"Multibuilder tool have all tiers of &cBlood Altar&r, but the runes used in it aren't good. It’s better to use the &brunes&r that are right for your specific needs, and once you have the chance, switch to optimal setups. "
+				""
+				"P.s they're in this quest chapter too, follow &cBlood Altar&r tiers line."
+				"———————————————————↓↓"
+				"{@pagebreak}"
+				""
+				"————————————————————"
+				"Tier 1"
+				""
+				"Total &bRunes&r: 0"
+				"Additional &bRunes&r: 0"
+				""
+				"Dimensions: 1x1x1"
+				"————————————————————"
+				"Tier 2"
+				""
+				"Total &bRunes&r: 8"
+				"Additional &bRunes&r: 8"
+				""
+				"Dimensions: 3x3x2"
+				"————————————————————"
+				"Tier 3"
+				""
+				"Total &bRunes&r: 28"
+				"Additional &bRunes&r: 20"
+				""
+				"Dimensions: 7x7x4"
+				"————————————————————"
+				"Tier 4"
+				""
+				"Total &bRunes&r: 56"
+				"Additional &bRunes&r: 28"
+				""
+				"Dimensions: 11x11x6"
+				"————————————————————"
+				"Tier 5"
+				""
+				"Total &bRunes&r: 108"
+				"Additional &bRunes&r: 52"
+				""
+				"Dimensions: 19x19x7"
+				"————————————————————"
+			]
+			id: "4F0AFC399E1D1FCB"
+			rewards: [{
+				id: "26ED2AA95C85398E"
+				item: "cyclic:apple_honey"
+				type: "item"
+			}]
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				id: "2CB2050C26B961A3"
+				title: "Blood Altar Tiers"
+				type: "checkmark"
+			}]
+			title: "Blood Altar tiers showcase"
+			x: 8.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["454C67240DDBFBC3"]
+			description: [
+				"So, you need a big amount of &cBlood&r? There Fire Attuned multiblock comes in!"
+				""
+				"Put terrasteel inside item input port, and pipe out &cBlood&r from fluid output port by any fluid pipe!"
+				"——————————————————————"
+				"&cBlood&r produce rate -"
+				""
+				"Tier 1 Fire Attuned"
+				"6 &aTerrasteel&r = 30,000mB of &cBlood&r every 2 seconds = 750mB per tick"
+				""
+				"Tier 2 Fire Attuned"
+				"40 &aTerrasteel&r = 200,000mB of &cBlood&r every 0,5 seconds = 20,000mB per tick"
+			]
+			icon: "mm:fire_attuned_controller"
+			icon_scale: 1.2d
+			id: "0E6CF1623061ED9A"
+			min_width: 280
+			rewards: [{
+				id: "78B5D761A5A3BA07"
+				item: "kubejs:ascended_coin"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "7AA0CD756A7303D1"
+					item: "mm:fire_attuned_controller"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "3C8D28E8AC0586C2"
+					item: "botania:terrasteel_ingot"
+					type: "item"
+				}
+			]
+			title: "The second best blood generator"
+			x: -9.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["454C67240DDBFBC3"]
+			description: [
+				"Sanguine Neural Networks."
+				""
+				"Connect &cVirtual Sacrificer&r to your &cBlood Altar&r. Put inside any mob data model and give it some energy."
+				""
+				"Amount of &cBlood&r generation, depends on data model mob which you use, it's tier, catalyst, and amount &bRune of sacrifice&r in your &cBlood Altar&r setup."
+			]
+			id: "00C952A8DAFAC563"
+			tasks: [{
+				id: "54454624D8BC7B3B"
+				item: "sanguine_networks:virtual_sacrificer"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["454C67240DDBFBC3"]
+			description: [
+				"Dagger of sacrifice."
+				""
+				"When mob killed by this dagger within &cBlood Altar&r range, it will insert &cBlood&r into &cAltar&r. Good early way of getting &cBlood&r."
+				""
+				"Amount of &cBlood&r recieved, based on amount &3Rune of Sacrifice&r in your &cBlood Altar&r setup, and which mob killed."
+			]
+			id: "5B7640FA095254E2"
+			tasks: [{
+				id: "46B6D169B923BAE8"
+				item: "bloodmagic:daggerofsacrifice"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["143A7BF0B54CED1B"]
+			description: [
+				"In Blood Magic, there's 3 ways of generating &cBlood&r."
+				""
+				"1. Self-sacrifice."
+				""
+				"You will need sacrificial knife. RMB Click close to your &cBlood Altar&r, you will get damage, &cBlood&r will be inserted into &cAltar&r."
+				""
+				"Or you can upgrade it a little by &6Incense Altar&r. Place it near your &cBlood Altar&r. "
+				"————————————————————————————————————"
+				"2. Ritual"
+				""
+				"Well of suffering ritual. This ritual gonna damage nearby mobs and automaticly getting &cBlood&r in your &cBlood Altar&r."
+				"————————————————————————————————————"
+				"3. Machines"
+				""
+				"Sanguine Neural Networks."
+				"This is Hostile Neural Networks addon, that allow you to make &cBlood&r from any data model."
+				""
+				"Fire Attuned multiblock."
+				"[ \"It can produce &cBlood&r too! And it's probably best Blood generator besides endgame \", { \"text\": \"Blood Generator\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"47A2D3F9F4B9DFE7\" } }, \".\" ]"
+				""
+				"&cBlood Generator&r. It's generate a lot of &cBlood&r by using energy. Good Luck to craft it!"
+			]
+			icon_scale: 1.2d
+			id: "454C67240DDBFBC3"
+			min_width: 350
+			subtitle: "Don't forget about runes!"
+			tasks: [{
+				id: "32A8690316FAFC1A"
+				title: "Ways of making blood"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["143A7BF0B54CED1B"]
+			description: [
+				"Runes are boosting your &cBlood Altar&r. Then better tier of &cAltar&r, you got more runes!"
+				""
+				"There's list of what they curently do!"
+				"———————————————————————"
+				"&bSpeed Rune"
+				"&rGain +20% per rune"
+				"Increase speed of crafting in &cAltar&r"
+				"———————————————————————"
+				"&bRune of Sacrifice&r"
+				"Gain +10% per rune"
+				"Increase &cBlood&r gain, from killing mobs"
+				"———————————————————————"
+				"&bRune of Self-Sacrifice&r"
+				"Gain +10% per rune"
+				"Increase &cBlood&r gain, from self damage"
+				"———————————————————————"
+				"&bRune of Orb&r"
+				"Gain +2% per rune"
+				"Increase &cBlood&r capacity in &cBlood Orb&r, when it's inside of &cAltar&r"
+				"———————————————————————"
+			]
+			id: "6B7168AE69EA91D3"
+			size: 1.1d
+			tasks: [{
+				id: "2A1D017EF1351CF7"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "bloodmagic:speedrune"
+							}
+							{
+								Count: 1b
+								id: "bloodmagic:orbcapacityrune"
+							}
+							{
+								Count: 1b
+								id: "bloodmagic:sacrificerune"
+							}
+							{
+								Count: 1b
+								id: "bloodmagic:selfsacrificerune"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "Runes to upgrade your Blood Altar"
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"22899D5B9A1D407E"
+				"6B7168AE69EA91D3"
+			]
+			description: [
+				"There's list of what they curently do!"
+				"———————————————————————"
+				"&bRune of Capacity"
+				"&rGain +2.000 per rune"
+				"Increase &nflat&r amount of &cBlood&r inside &cAltar"
+				"&r———————————————————————"
+				"&bRune of Displacement&r"
+				"Gain 1.44x per rune"
+				"Increase amount of &cBlood&r coming to &cBlood Altar&r per tick from external inputs"
+				"Default is 20mB per operation"
+				"———————————————————————"
+			]
+			id: "2AB27A2972BA8F24"
+			min_width: 225
+			size: 1.1d
+			tasks: [{
+				id: "2B2B2C2F4E46D9C8"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "bloodmagic:dislocationrune"
+							}
+							{
+								Count: 1b
+								id: "bloodmagic:altarcapacityrune"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "More upgrade runes!"
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"22657461D5EC7233"
+				"2AB27A2972BA8F24"
+			]
+			description: [
+				"There's list of what they curently do!"
+				"————————————————————"
+				"&bRune of Acceleration"
+				"&rGain -1 per rune"
+				"Decrese ticks amount between &cBlood&r input/output. "
+				"Default ticks between operation: 20"
+				"————————————————————"
+				"&bRune of Augmented Capacity"
+				"&rGain 7.5% per rune"
+				"Increase &nnot flat&r amount of &cBlood&r in &cAltar&r"
+				"Effect applying after &bRune of Capacity&r"
+				"————————————————————"
+				"&bCharging rune&r"
+				"Gain 1000 &cBlood&r per rune"
+				"&cAltar&r is saving &cBlood&r per 20 ticks (Affected by acceleration rune)into internal buffer if nothing is crafting or orb charging, to make next craft instant"
+				"————————————————————"
+			]
+			id: "7AA3DEABDAFF8877"
+			size: 1.1d
+			tasks: [{
+				id: "5522C40D9EAB41D5"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "bloodmagic:accelerationrune"
+							}
+							{
+								Count: 1b
+								id: "bloodmagic:chargingrune"
+							}
+							{
+								Count: 1b
+								id: "bloodmagic:bettercapacityrune"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "Even more upgrade runes!"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"53E7A09F3F3B6272"
+				"7AA3DEABDAFF8877"
+			]
+			description: [
+				"These runes have an effect twice as strong as that of regular ones."
+				""
+				"————————————————————————————————————"
+				"&bReinforced Speed Rune"
+				"&rGain +40% per rune"
+				"Increase speed of crafting in &cAltar&r"
+				"————————————————————————————————————"
+				"&bReinforced Rune of Sacrifice&r"
+				"Gain +20% per rune"
+				"Increase &cBlood&r gain, from killing mobs"
+				"————————————————————————————————————"
+				"&bReinforced Rune of Self-Sacrifice&r"
+				"Gain +20% per rune"
+				"Increase &cBlood&r gain, from self damage"
+				"————————————————————————————————————"
+				"&bReinforced Rune of Orb&r"
+				"Gain +4% per rune"
+				"Increase &cBlood&r capacity in &cBlood Orb&r, when it's inside of &cAltar&r"
+				"————————————————————————————————————"
+				"&bReinforced Rune of Capacity"
+				"&rGain +4.000 per rune"
+				"Increase &nflat&r amount of &cBlood&r inside &cAltar&r"
+				"————————————————————————————————————"
+				"&bReinforced Rune of Displacement&r"
+				"Gain +40% per rune"
+				"Increase amount of &cBlood&r coming to &cBlood Altar&r per tick from external inputs"
+				"————————————————————————————————————"
+				"&bReinforced Rune of Acceleration"
+				"&rGain -2 per rune"
+				"Decrese ticks amount between &cBlood&r input/output. "
+				"Default ticks between operation: 20"
+				"————————————————————————————————————"
+				"&bReinforced Rune of Augmented Capacity"
+				"&rGain 1.155625x per rune"
+				"Increase &nnot flat&r amount of &cBlood&r in &cAltar&r"
+				"Effect applying after &bRune of Capacity&r"
+				"————————————————————————————————————"
+				"&bReinforced Charging rune&r"
+				"Gain 2000 &cBlood&r per rune"
+				"&cAltar&r is saving &cBlood&r per 20 ticks (Affected by acceleration rune)into internal buffer if nothing is crafting or orb charging, to make next craft instant"
+				"————————————————————————————————————"
+			]
+			id: "7AEE495FBEC4FF13"
+			min_width: 350
+			size: 1.1d
+			tasks: [{
+				id: "348549DB8DA41E0C"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "bloodmagic:chargingrune2"
+							}
+							{
+								Count: 1b
+								id: "bloodmagic:speedrune2"
+							}
+							{
+								Count: 1b
+								id: "bloodmagic:sacrificerune2"
+							}
+							{
+								Count: 1b
+								id: "bloodmagic:selfsacrificerune2"
+							}
+							{
+								Count: 1b
+								id: "bloodmagic:dislocationrune2"
+							}
+							{
+								Count: 1b
+								id: "bloodmagic:altarcapacityrune2"
+							}
+							{
+								Count: 1b
+								id: "bloodmagic:bettercapacityrune2"
+							}
+							{
+								Count: 1b
+								id: "bloodmagic:orbcapacityrune2"
+							}
+							{
+								Count: 1b
+								id: "bloodmagic:accelerationrune2"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "Let's power up your upgrade runes!"
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7AA3DEABDAFF8877"]
+			description: [
+				"In this quest you can find the optimal setups of &brunes&r for the &cTier 5 Blood Altar&r."
+				"—————————————————————"
+				""
+				"For Infinity 4 -"
+				""
+				"&bSpeed&r: 9"
+				"&bCapacity&r: 9"
+				"&bAugmented capacity&r: 31"
+				"&bAcceleration&r: 19"
+				"&bDisplacement&r: 40"
+				""
+				"All &brunes&r are regular."
+				""
+				"Items per batch: 64"
+				"Rate: 530 Infinity 4/min"
+				"Required &cBlood&r: 22069 mB/t"
+				""
+				"—————————————————————"
+				""
+				"For Double Compressed Slate -"
+				""
+				"&bCapacity&r: 9"
+				"&bAugmented capacity&r: 38"
+				"&bAcceleration&r: 19"
+				"&bDisplacement&r: 42"
+				""
+				"All &brunes&r are regular."
+				""
+				"Items per batch: 64"
+				"Rate: 549 double compressed slates/min"
+				"Required &cBlood&r: 37029 mB/t"
+			]
+			icon_scale: 1.2d
+			id: "16277DB0453E241C"
+			min_width: 210
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "1C161B19F9FC886D"
+				title: "Pt.1 Optimal Blood Altar setups"
+				type: "checkmark"
+			}]
+			title: "Part 1. Optimal rune setups"
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7AEE495FBEC4FF13"]
+			description: [
+				"In this quest you can find the optimal setups of &brunes&r for the &cTier 5 Blood Altar&r."
+				"—————————————————————"
+				""
+				"For Infinity 4 -"
+				""
+				"&bSpeed&r: 42"
+				"&bCapacity&r: 4"
+				"&bAugmented capacity&r: 29"
+				"&bAcceleration&r: 10"
+				"&bDisplacement&r: 23"
+				""
+				"All &brunes&r are reinforced."
+				""
+				"Items per batch: 64"
+				"Rate: 1600 Infinity 4/min"
+				"Required &cBlood&r: 66667 mB/t"
+				""
+				"—————————————————————"
+				""
+				"For Double Compressed Slate - "
+				""
+				"&bSpeed&r: 30"
+				"&bCapacity&r: 4"
+				"&bAugmented capacity&r: 39"
+				"&bAcceleration&r: 10"
+				"&bDisplacement&r: 25"
+				""
+				"All &brunes&r are reinforced."
+				""
+				"Items per batch: 64 "
+				"Rate: 2194 double compressed slate/min"
+				"Required &cBlood&r: 148115 mB/t"
+				""
+				""
+				""
+				"Additional setups ——————————↓↓↓"
+				"{@pagebreak}"
+				""
+				"For Ethereal Slate -"
+				""
+				"&bSpeed&r: 27"
+				"&bCapacity&r: 4"
+				"&bAugmented capacity&r: 12"
+				"&bAcceleration&r: 10"
+				"&bDisplacement&r: 16"
+				"&bCharging&r: 39"
+				""
+				"All &brunes&r reinforced."
+				""
+				"Items per batch: 5"
+				"Rate: 194 ethereal slate/min"
+				"Required &cBlood&r: 4839 mB/t"
+				""
+				"—————————————————————"
+				""
+				"For Charging Orbs -"
+				""
+				"&bSpeed&r: 83"
+				"&bCapacity&r: 2"
+				"&bAcceleration&r: 10"
+				"&bDisplacement&r: 13"
+				""
+				"All &brunes&r reinforced."
+				""
+				"Rate of charging: 1710 mB/t"
+			]
+			icon_scale: 1.2d
+			id: "3E288B4D778E75E7"
+			min_width: 210
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "2CEC2981EAA96912"
+				title: "Part 2. Optimal runes setup."
+				type: "checkmark"
+			}]
+			title: "Part 2. Optimal runes setup"
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["22899D5B9A1D407E"]
+			description: ["Don't want to use Blood Altar? This addon are for you!"]
+			id: "568475B8F2C7DDEB"
+			tasks: [{
+				id: "4A9FB5D25D1505EE"
+				title: "Blood Assembler"
+				type: "checkmark"
+			}]
+			title: "BloodMagic Additions"
+			x: -8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["53E7A09F3F3B6272"]
+			disable_toast: true
+			hide_lock_icon: true
+			icon: "minecraft:oak_button"
+			icon_scale: 0.1d
+			id: "7D58AFC63E8AC33C"
+			shape: "none"
+			tasks: [{
+				disable_toast: true
+				elapsedTime: 1L
+				id: "7DCE1838020C8A78"
+				title: " "
+				type: "questsadditions:time"
+			}]
+			title: "ㅤ"
+			x: -4.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["7D58AFC63E8AC33C"]
+			disable_toast: true
+			hide_lock_icon: true
+			icon: "minecraft:oak_button"
+			icon_scale: 0.1d
+			id: "4D44F2B0C8347DBC"
+			shape: "none"
+			tasks: [{
+				disable_toast: true
+				elapsedTime: 1L
+				id: "1928AECBC133ED07"
+				title: " "
+				type: "questsadditions:time"
+			}]
+			title: "ㅤ"
+			x: -8.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["22657461D5EC7233"]
+			disable_toast: true
+			hide_lock_icon: true
+			icon: "minecraft:oak_button"
+			icon_scale: 0.1d
+			id: "420BD72B57A688CF"
+			shape: "none"
+			tasks: [{
+				elapsedTime: 1L
+				id: "538D437AE092DF4E"
+				title: " "
+				type: "questsadditions:time"
+			}]
+			title: " "
 			x: -4.0d
-			y: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22899D5B9A1D407E"]
+			id: "4541205BD493984A"
+			tasks: [{
+				id: "6DA79271F8D7CFFC"
+				title: " "
+				type: "checkmark"
+			}]
+			title: "Another type of crafts for BM"
+			x: -9.0d
+			y: -4.0d
 		}
 	]
 	title: "{ftbquests.chapter.blood_magic.title}"

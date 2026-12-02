@@ -56,22 +56,18 @@ Mod Info:
 Recipe changes and fixes:
 - changed heat values for ExDeorum Crucible again
 - changed restonia crystal block recipe in mechanical empowerer tier 2 (thx to )
-- added compressium dirt 1x - 9x the correct tags (thx to luminosity)
 - changed fake philosophers stone recipe
 - fixed crying obsidian and azure electrum ingot recipes (thx to iSithin)
 - changed recipe for soulstone and repair talisman from mazarine to crimson (easier)
-- removed lifedrain scepter
 - remove recipes for the Super Assembler Matrix blocks (it's buggy and shouldn't be used)
 - Sequence Array Controller and Omni-Computation Core requires Infinity 4 (thx to DidaS)
 - added most reaction chamber crafts to the Matter Fabrication Well Controller (thx to KYO297)
 - removed Assembler Matrix blocks recipes from the Matter Fabrication Well
 - removed Cyclic generators recipes
-- removed curvy energy pipes
-- changed botany pots upgrades from 2x, 6x, 10x to 2x, 3x, 4x
-- added fake creative jetpack
-- changed recipes of all compressed generator tiers (Thx to KYO297!!!)
-- packaged auto crafter recipe change. uses the correct components instead of crystaltine component (thx to DidaS)
-- changed legendary table recipe (thx to DidaS)
+- removed Curvy Energy pipes
+- changed recipes of all compressed Wind Generator (Thx to KYO297!!!)
+- changed recipes of Packaged Auto Crafters; it now uses the correct components instead of crystaltine component (thx to DidaS)
+- changed Legendary Crafting Table recipe (thx to DidaS)
 - epic crafting table (tier 5) uses ultimate table (tier 4) and not elite table (tier 3) in the recipe (thx to DidaS)
 - infinity 1 recipe change. uses supremium ingot instead of awakened supremium ingot
 - infinity 1.3333, 1.6666, 1.9999 recipe change. uses 1000 mB of fluid not 500 mB (thx to DidaS)
@@ -82,16 +78,24 @@ Recipe changes and fixes:
 - infinity 6 recipe change. uses redstone ingot and lapis singularity (thx to DidaS)
 - changed recipe for extendedcrafting compressor from Inf 8 to inf 5 (thx to DidaS)
 - changed philosophers stone recipe from octadic capacitor to cobalt capacitor (thx to DidaS)
-- changed geckolib model for the infinity crucible (thx to Ketchup)
 - insanium essence needs awakened supremium essence instead of supremium essence (thx to DidaS)
 - added a recipe for soul lava
 - removed dense, denser and densest neutronium collector recipes (thx to DidaS)
-- removed neutronium seeds (thx to DidaS)
 - added a way to get neutronium (thx to DidaS)
 - removed the reaction chamber recipes from the mechanical empowerer tier 2
 - removed tag "glass" from managlass and alfglass
 - removed unused co processing units from MEGA
-- 
+- removed all auto tables from extendedcrafting
+- removed everlsatingabilities combined totem craft
+- changed Bunny Steel Ingot to use 2 Rabbit's foot
 
 Quests changes:
 - added a draconic evolution questline (thx to zeteeny22!!!)
+
+Other changes:
+- added compressium dirt 1x - 9x the correct tags (thx to luminosity)
+- removed lifedrain scepter
+- changed botany pots upgrades from 2x, 6x, 10x to 2x, 3x, 5x
+- added Fake Creative Jetpack to fix nbt issues
+- changed geckolib model for the infinity crucible (thx to Ketchup)
+- removed neutronium seeds (thx to DidaS)

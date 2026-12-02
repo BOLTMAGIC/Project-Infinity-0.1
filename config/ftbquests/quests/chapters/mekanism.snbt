@@ -125,6 +125,7 @@
 		}
 		{
 			id: "75BB4D203AC76737"
+			optional: true
 			secret: true
 			size: 0.75d
 			tasks: [{

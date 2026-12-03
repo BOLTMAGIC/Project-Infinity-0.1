@@ -216,7 +216,7 @@ MMEvents.createProcesses((event) => {
   createSingularityRecipe(event, 'minecraft:diamond', 'diamond');
   createSingularityRecipe(event, 'minecraft:iron_ingot', 'iron');
   createSingularityRecipe(event, 'advancednetherite:netherite_gold_ingot', 'netherite_gold_ingot');
-  createSingularityRecipe(event, 'botania:life_essence', 'gaia_spirit');
+  createSingularityRecipe(event, 'botania:life_essence', 'life_essence');
   createSingularityRecipe(event, 'thermal:nickel_ingot', 'nickel');
   createSingularityRecipe(event, 'mysticalagriculture:soulium_ingot', 'soulium_ingot');
   createSingularityRecipe(event, 'mekanism:ingot_refined_obsidian', 'ingot_refined_obsidian');

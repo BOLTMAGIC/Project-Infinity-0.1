@@ -2149,6 +2149,7 @@
   "effect:voidscape:ichor",
   "enchantlimiter:legendary_crystal",
   "enchantlimiter:rare_crystal",
+  "enderdragonplus:ending_crystal",
   "enderio:broken_spawner",
   "enderio:broken_spawner{BlockEntityTag:{EntityStorage:{Entity:{id:\"allthemodium:piglich\"}}}}",
   "enderio:broken_spawner{BlockEntityTag:{EntityStorage:{Entity:{id:\"avaritia:black_hole\"}}}}",

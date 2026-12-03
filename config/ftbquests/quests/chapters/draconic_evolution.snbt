@@ -1768,7 +1768,7 @@
 			id: "0325F35E6E9D78B3"
 			tasks: [{
 				id: "771E687FB890CC24"
-				title: "Înfo"
+				title: "Info"
 				type: "checkmark"
 			}]
 			x: 7.0d
@@ -1801,6 +1801,50 @@
 			}]
 			x: -11.25d
 			y: -9.0d
+		}
+		{
+			dependencies: ["12673AD748A45608"]
+			description: [
+				"The DE Necklaces can carry undying, feeding and night vision modules."
+				""
+				"&4WARNING:&r"
+				""
+				"When you want to place your necklaces in your Curio slot be sure your Draconic Evolution Chestpiece is IN the curio body slot. NOT the Universal slot. Otherwise the chestpiece will not work."
+			]
+			id: "3ED9A5E6A8242D55"
+			rewards: [{
+				id: "3B8578B8572186DE"
+				item: "draconicevolution:draconium_core"
+				type: "item"
+			}]
+			tasks: [{
+				id: "45AE6E23448814C0"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: { }
+								provider_id: [I;
+									-1391207842
+									-673099858
+									-2092787992
+									1409595646
+								]
+							}
+						}
+					}
+					id: "draconicadditions:wyvern_necklace"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -11.25d
+			y: -6.0d
 		}
 	]
 	title: "Draconic Evolution"

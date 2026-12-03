@@ -818,4 +818,16 @@ ServerEvents.recipes((event) => {
     'allthemodium:allthemodium_ingot',
     'ae2omnicells:quantum_crafting_storage_256m_block',
   ]);
+
+    create3x3(event, 'mm:pattern_port', [
+    'ae2omnicells:omni_crafting_storage_256m_block',
+    'allthemodium:allthemodium_ingot',
+    'megacells:256m_crafting_storage',
+    'kubejs:infinity_4',
+    'crazyae2addons:crazy_pattern_provider',
+    'kubejs:infinity_4',
+    'ae2omnicells:complex_crafting_storage_256m_block',
+    'allthemodium:allthemodium_ingot',
+    'ae2omnicells:quantum_crafting_storage_256m_block',
+  ]);
 });

@@ -95,7 +95,7 @@ MMEvents.createProcesses((event) => {
       inputItem: 'kubejs:block_of_en_netherite',
       count: 2223,
     },
-    ethereal_spirit: {
+    life_essence: {
       inputItem: 'botania:life_essence',
       count: 12500,
     },

@@ -4,6 +4,9 @@ finish quests high prio
 draconic evolution armor and upgrades recipe change
 https://www.curseforge.com/minecraft/mc-mods/kryzenth
 https://www.curseforge.com/minecraft/mc-mods/antarchy
+https://www.curseforge.com/minecraft/mc-mods/ae2-catalyst-patterns
+https://www.curseforge.com/minecraft/mc-mods/lattice-for-ae2
+https://www.curseforge.com/minecraft/mc-mods/trading-cards
 ----------
 changelog v. 0.0.53.0
 
@@ -88,14 +91,16 @@ Recipe changes and fixes:
 - removed all auto tables from extendedcrafting
 - removed everlsatingabilities combined totem craft
 - changed Bunny Steel Ingot to use 2 Rabbit's foot
+- removed neutronium seeds (thx to DidaS)
+- removed lifedrain scepter
+- removed JDT hoes and farmland
 
 Quests changes:
 - added a draconic evolution questline (thx to zeteeny22!!!)
 
 Other changes:
 - added compressium dirt 1x - 9x the correct tags (thx to luminosity)
-- removed lifedrain scepter
 - changed botany pots upgrades from 2x, 6x, 10x to 2x, 3x, 5x
 - added Fake Creative Jetpack to fix nbt issues
 - changed geckolib model for the infinity crucible (thx to Ketchup)
-- removed neutronium seeds (thx to DidaS)
+- Blood Magic Addon now has ME Cells to hold Life Essence(Blood)

@@ -50,3 +50,21 @@
 	#Range: 1 ~ 64
 	maxParallelCrafts = 8
 
+#Which Blood Magic recipes the Blood Altar Assembler may craft.
+#Rule format: [kind@]namespace:path, '*' matches anything. kind = blood_altar | alchemy_table.
+#Examples: "bloodmagic:altar/slate", "bloodmagic:alchemytable/*", "alchemy_table@*".
+#Rules can also come from datapacks (and KubeJS): data/<namespace>/bmaddon_recipe_filters/<name>.json
+#with {"deny": [...], "allow": [...], "replace": false}. Deny always wins over allow.
+[recipe_filter]
+	#If false, no Blood Altar recipes can be crafted by the assembler.
+	enableBloodAltarRecipes = true
+	#If false, no Alchemy Table recipes can be crafted by the assembler.
+	enableAlchemyTableRecipes = true
+	#blacklist: listed recipes are forbidden. whitelist: only listed recipes are allowed (empty list = nothing allowed).
+	mode = "blacklist"
+	#Recipe rules used by 'mode'.
+	recipes = []
+	#If true, patterns the assembler cannot run (altar tier too low, recipe forbidden) still appear in AE2,
+	#and the crafting plan shows a missing 'requirement' explaining why. If false, such patterns are hidden.
+	showRequirementsInCraftingPlan = true
+

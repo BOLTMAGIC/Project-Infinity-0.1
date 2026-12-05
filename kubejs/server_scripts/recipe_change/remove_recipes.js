@@ -181,7 +181,7 @@ const removeRecipebyOutput = [
   'cyclic:peat_fuel_enriched',
   'cyclic:peat_fuel',
   'extendedae_plus:c-h716',
-  '',
+  'mekanism:module_gravitational_modulating_unit',
   '',
   '',
   '',

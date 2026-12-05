@@ -99,6 +99,7 @@ Recipe changes and fixes:
 - removed Reaction Chamber crafts from Mechanical Empowerer Tier 2, use the Omnisequence Matter Fabrication Well
 - made Mekanism Extra's Creative Upgrade craft use Fluid Tanks instead of buckets
 - made a Mekanism Extra's Creative Upgrade craft with Fluid Tank Tokens
+- gate Mekanism Gravitational Modulation Unit behind Infinity 4
 
 Quests changes:
 - added a draconic evolution questline (thx to zeteeny22!)

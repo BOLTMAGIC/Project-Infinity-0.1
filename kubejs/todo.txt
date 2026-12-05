@@ -109,3 +109,4 @@ Other changes:
 - changed geckolib model for the infinity crucible (thx to Ketchup)
 - Blood Magic Addon now has ME Cells to hold Life Essence(Blood)
 - added aurora.fsh from https://modrinth.com/mod/twilight-iris-xe-fix/version/1.0.0 to fix twilight forest crash on startup
+- added minecraft:*snowy* and nuclearcraft:wasteland to skyblock builder biome ban list

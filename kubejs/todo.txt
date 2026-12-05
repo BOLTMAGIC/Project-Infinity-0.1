@@ -63,35 +63,35 @@ Recipe changes and fixes:
 - fixed crying obsidian and azure electrum ingot recipes (thx to iSithin)
 - changed recipe for soulstone and repair talisman from mazarine to crimson (easier)
 - remove recipes for the Super Assembler Matrix blocks (it's buggy and shouldn't be used)
-- Sequence Array Controller and Omni-Computation Core requires Infinity 4 (thx to DidaS)
+- Sequence Array Controller and Omni-Computation Core requires Infinity 4 (thx to DidaS!)
 - added most reaction chamber crafts to the Matter Fabrication Well Controller (thx to KYO297)
 - removed Assembler Matrix blocks recipes from the Matter Fabrication Well
 - removed Cyclic generators recipes
 - removed Curvy Energy pipes
-- changed recipes of all compressed Wind Generator (Thx to KYO297!!!)
-- changed recipes of Packaged Auto Crafters; it now uses the correct components instead of crystaltine component (thx to DidaS)
-- changed Legendary Crafting Table recipe (thx to DidaS)
-- epic crafting table (tier 5) uses ultimate table (tier 4) and not elite table (tier 3) in the recipe (thx to DidaS)
+- changed recipes of all compressed Wind Generator (Thx to KYO297!)
+- changed recipes of Packaged Auto Crafters; it now uses the correct components instead of crystaltine component (thx to DidaS!)
+- changed Legendary Crafting Table recipe (thx to DidaS!)
+- epic crafting table (tier 5) uses ultimate table (tier 4) and not elite table (tier 3) in the recipe (thx to DidaS!)
 - infinity 1 recipe change. uses supremium ingot instead of awakened supremium ingot
-- infinity 1.3333, 1.6666, 1.9999 recipe change. uses 1000 mB of fluid not 500 mB (thx to DidaS)
-- infinity 2 recipe change. uses diamond lattice block (thx to DidaS)
+- infinity 1.3333, 1.6666, 1.9999 recipe change. uses 1000 mB of fluid not 500 mB (thx to DidaS!)
+- infinity 2 recipe change. uses diamond lattice block (thx to DidaS!)
 - infinity 3 recipe change. uses nitro crystal block
-- infinity 4 recipe change. needs draconic evolution fusion crafting and uses awakened supremium ingot (thx to DidaS)
-- infinity 5 recipe change. uses enderio octadic capacitor (thx to DidaS)
-- infinity 6 recipe change. uses redstone ingot and lapis singularity (thx to DidaS)
-- changed recipe for extendedcrafting compressor from Inf 8 to inf 5 (thx to DidaS)
-- changed philosophers stone recipe from octadic capacitor to cobalt capacitor (thx to DidaS)
-- insanium essence needs awakened supremium essence instead of supremium essence (thx to DidaS)
+- infinity 4 recipe change. needs draconic evolution fusion crafting and uses awakened supremium ingot (thx to DidaS!)
+- infinity 5 recipe change. uses enderio octadic capacitor (thx to DidaS!)
+- infinity 6 recipe change. uses redstone ingot and lapis singularity (thx to DidaS!)
+- changed recipe for extendedcrafting compressor from Inf 8 to inf 5 (thx to DidaS!)
+- changed philosophers stone recipe from octadic capacitor to cobalt capacitor (thx to DidaS!)
+- insanium essence needs awakened supremium essence instead of supremium essence (thx to DidaS!)
 - added a recipe for soul lava
-- removed dense, denser and densest neutronium collector recipes (thx to DidaS)
-- added a way to get neutronium (thx to DidaS)
+- removed dense, denser and densest neutronium collector recipes (thx to DidaS!)
+- added a way to get neutronium (thx to DidaS!)
 - removed the reaction chamber recipes from the mechanical empowerer tier 2
 - removed tag "glass" from managlass and alfglass
 - removed unused co processing units from MEGA
 - removed all auto tables from extendedcrafting
 - removed everlsatingabilities combined totem craft
 - changed Bunny Steel Ingot to use 2 Rabbit's foot
-- removed neutronium seeds (thx to DidaS)
+- removed neutronium seeds (thx to DidaS!)
 - removed lifedrain scepter
 - removed JDT hoes and farmland
 - changed recipe for Blood Altar Tier Cards so it's 4 way symetrical and the Cradle always work
@@ -99,7 +99,8 @@ Recipe changes and fixes:
 - removed Reaction Chamber crafts from Mechanical Empowerer Tier 2, use the Omnisequence Matter Fabrication Well
 
 Quests changes:
-- added a draconic evolution questline (thx to zeteeny22!!!)
+- added a draconic evolution questline (thx to zeteeny22!)
+- changed Woot questline (thx to Clood!)
 
 Other changes:
 - added compressium dirt 1x - 9x the correct tags (thx to luminosity)

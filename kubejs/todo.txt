@@ -95,6 +95,7 @@ Recipe changes and fixes:
 - removed lifedrain scepter
 - removed JDT hoes and farmland
 - changed recipe for Blood Altar Tier Cards so it's 4 way symetrical and the Cradle always work
+- added niter, cinnabar, apatite, ruby and sapphire to Sand sieving
 
 Quests changes:
 - added a draconic evolution questline (thx to zeteeny22!!!)

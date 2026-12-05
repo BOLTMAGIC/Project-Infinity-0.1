@@ -96,6 +96,7 @@ Recipe changes and fixes:
 - removed JDT hoes and farmland
 - changed recipe for Blood Altar Tier Cards so it's 4 way symetrical and the Cradle always work
 - added niter, cinnabar, apatite, ruby and sapphire to Sand sieving
+- removed Reaction Chamber crafts from Mechanical Empowerer Tier 2, use the Omnisequence Matter Fabrication Well
 
 Quests changes:
 - added a draconic evolution questline (thx to zeteeny22!!!)

@@ -97,6 +97,8 @@ Recipe changes and fixes:
 - changed recipe for Blood Altar Tier Cards so it's 4 way symetrical and the Cradle always work
 - added niter, cinnabar, apatite, ruby and sapphire to Sand sieving
 - removed Reaction Chamber crafts from Mechanical Empowerer Tier 2, use the Omnisequence Matter Fabrication Well
+- made Mekanism Extra's Creative Upgrade craft use Fluid Tanks instead of buckets
+- made a Mekanism Extra's Creative Upgrade craft with Fluid Tank Tokens
 
 Quests changes:
 - added a draconic evolution questline (thx to zeteeny22!)

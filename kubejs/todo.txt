@@ -94,6 +94,7 @@ Recipe changes and fixes:
 - removed neutronium seeds (thx to DidaS)
 - removed lifedrain scepter
 - removed JDT hoes and farmland
+- changed recipe for Blood Altar Tier Cards so it's 4 way symetrical and the Cradle always work
 
 Quests changes:
 - added a draconic evolution questline (thx to zeteeny22!!!)

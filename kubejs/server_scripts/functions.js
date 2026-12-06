@@ -64,3 +64,15 @@ function create3x3same (event, output, input) {
     0: input[0],
   });
 }
+
+function parseStack(str) {
+  str = str.trim();
+  if (/^\d/.test(str)) {
+    const idx = str.indexOf('x');
+    return {
+      count: parseInt(str.slice(0, idx), 10),
+      id: str.slice(idx + 1).trim(),
+    };
+  }
+  return { count: 1, id: str };
+}

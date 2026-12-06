@@ -484,7 +484,7 @@ MMEvents.createProcesses((event) => {
   event
     .create('mm:infinity_crucible_recipe7')
     .structureId('mm:infinity_crucible_structure')
-    .ticks(20)
+    .ticks(1)
     .input({
       type: 'mm:input/consume',
       chance: 0.0,

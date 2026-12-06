@@ -85,7 +85,7 @@
 			click: "https://www.youtube.com/watch?v=VvgBHT97HtM"
 			height: 0.5d
 			hover: ["ftbquests.chapter.crazy_ae2.image.hovertext2"]
-			image: "jei:textures/jei/atlas/gui/icons/info.png"
+			image: "ftbquests:textures/gui/info.png"
 			rotation: 0.0d
 			width: 0.5d
 			x: 1.5d
@@ -95,7 +95,7 @@
 			click: "https://www.youtube.com/watch?v=tP8O12OYQlQ"
 			height: 0.5d
 			hover: ["ftbquests.chapter.crazy_ae2.image.hovertext3"]
-			image: "jei:textures/jei/atlas/gui/icons/info.png"
+			image: "ftbquests:textures/gui/info.png"
 			rotation: 0.0d
 			width: 0.5d
 			x: -5.0d

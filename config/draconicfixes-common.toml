@@ -1,0 +1,21 @@
+
+[chaosAltar]
+	#Enables the Chaos Altar: it appears when the Chaos Guardian dies and can respawn the island's
+	#Chaos Crystal and Guardian for a cost. When false, the altar does nothing and is not auto-placed.
+	enabled = true
+	#Item id, e.g. minecraft:end_crystal. An unknown id disables the altar.
+	costItem = "kubejs:infinity_2"
+	#How many cost items one respawn uses (taken from the hand used to click).
+	#Range: 1 ~ 64
+	costCount = 4
+
+[guardianDrops]
+	#Everything the Chaos Guardian drops when it dies (replaces Draconic Evolution's own Dragon Heart drop;
+	#XP and the Chaos Crystal's shards are not affected). The drops float where DE puts the Dragon Heart,
+	#above the arena center, and don't despawn. One entry per drop: "item;count;chance"
+	#  count:  a number (3) or a range (2-5)
+	#  chance: 0.0 to 1.0, rolled separately for every entry (0.25 = 25%). Optional, default 1.0
+	#Example: ["draconicevolution:dragon_heart;1;1.0", "draconicevolution:chaos_shard;2-5;0.5", "minecraft:nether_star;1;0.1"]
+	#Remove the dragon_heart entry to stop the heart from dropping. Unknown items are skipped (see the log).
+	drops = ["draconicevolution:dragon_heart;1;0.33", "draconicevolution:small_chaos_frag;1-3;0.66", "minecraft:nether_star;16;0.75"]
+

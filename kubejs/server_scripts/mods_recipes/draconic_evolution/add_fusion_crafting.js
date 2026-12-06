@@ -1,46 +1,4 @@
 ServerEvents.recipes((event) => {
-  //Infinity Ingot_8
-  event
-    .custom({
-      type: 'draconicevolution:fusion_crafting',
-      catalyst: {
-        item: 'cataclysm:void_core',
-      },
-      ingredients: [
-        {
-          item: 'kubejs:infinity_7',
-        },
-        {
-          item: 'kubejs:infinity_7',
-        },
-        {
-          item: 'kubejs:infinity_7',
-        },
-        {
-          item: 'kubejs:infinity_4',
-        },
-        {
-          item: 'kubejs:infinity_5',
-        },
-        {
-          item: 'kubejs:infinity_6',
-        },
-        {
-          item: 'draconicevolution:medium_chaos_frag',
-        },
-        {
-          item: 'bloodmagic:masterbloodorb',
-        },
-      ],
-      result: {
-        item: 'kubejs:infinity_8',
-      },
-      tier: 'CHAOTIC',
-      total_energy: 128000000,
-    })
-    .id('kubejs:infinity_8')
-    .keepIngredient('bloodmagic:masterbloodorb');
-
   //Infinity 4
   event
     .custom({

@@ -146,7 +146,7 @@ ServerEvents.recipes((event) => {
       { count: 1, item: 'kubejs:starmetal_ingot' },
       { count: 64, item: 'kubejs:infinity_4' },
       { count: 64, item: 'kubejs:infinity_4' },
-      { count: 42, item: 'enderio:octadic_capacitor' },
+      { count: 45, item: 'enderio:octadic_capacitor' },
     ],
     'kubejs:infinity_5',
     45

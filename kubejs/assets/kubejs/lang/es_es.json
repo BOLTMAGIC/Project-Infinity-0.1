@@ -384,7 +384,7 @@
   "tooltip.enderio.conduit_transfer": "Valor de Transferencia de Energía: %s RF/t",
 
   "tooltip.kubejs.texture_credit": "La textura es de %s. ¡Muchas gracias!",
-  "tooltip.kubejs.infinity_9_1": "¡Necesitas 8 Bloques de Infinito para investigarme!",
+  "tooltip.kubejs.infinity_9_1": "¡Necesitas 3 Bloques de Infinito para investigarme!",
   "tooltip.kubejs.infinity_9_2": "¡Mantén G en la estación de investigación para ver los valores de Computación!",
 
   "tooltip.kubejs.infinity_10": "Colócame en el Mundo Superior junto a un Goo Nivel 2 (o superior) y espera.",

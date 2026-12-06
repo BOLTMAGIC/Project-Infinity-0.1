@@ -274,7 +274,7 @@
 		{
 			dependencies: [
 				"06F8F31942E7741C"
-				"6B5FA0A7B13FB222"
+				"3E447967CBE2DAE2"
 			]
 			description: ["{ftbquests.chapter.endgame.quest8.description1}"]
 			id: "7B5143F86F4FAC74"
@@ -533,17 +533,6 @@
 			}]
 			x: -10.0d
 			y: -1.5d
-		}
-		{
-			description: ["{ftbquests.chapter.endgame.quest21.description1}"]
-			id: "6B5FA0A7B13FB222"
-			tasks: [{
-				id: "18477D920D568DC6"
-				item: "pneumaticcraft:assembly_controller"
-				type: "item"
-			}]
-			x: -9.0d
-			y: 1.5d
 		}
 		{
 			description: ["{ftbquests.chapter.endgame.quest22.description1}"]
@@ -1514,6 +1503,16 @@
 			}]
 			x: -6.0d
 			y: -3.5d
+		}
+		{
+			id: "3E447967CBE2DAE2"
+			tasks: [{
+				id: "73D0B08C0AD287BA"
+				item: "mythicbotany:central_rune_holder"
+				type: "item"
+			}]
+			x: -9.0d
+			y: 1.5d
 		}
 	]
 	title: "{ftbquests.chapter.endgame.title}"

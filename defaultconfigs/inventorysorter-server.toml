@@ -2,7 +2,7 @@
 #Inventory sorter blacklists
 [blacklists]
 	#Container blacklist
-	containerBlacklist = ["botanicalextramachinery:greenhouse", "net.lmor.botanicalextramachinery.blocks.containers.ContainerGreenhouse"]
+	containerBlacklist = ["botanicalextramachinery:greenhouse"]
 	#Slot type blacklist
 	slotBlacklist = []
 	#Abort sorting if first slot is one of these types

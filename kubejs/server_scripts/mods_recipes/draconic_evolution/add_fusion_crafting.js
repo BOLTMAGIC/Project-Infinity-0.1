@@ -17,10 +17,7 @@ ServerEvents.recipes((event) => {
           item: 'kubejs:infinity_3',
         },
         {
-          type: 'forge:partial_nbt',
-          item: 'botania:brew_flask',
-          count: 1,
-          nbt: '{brewKey:"botania:bloodthirst"}',
+          item: 'twilightforest:fiery_blood',
         },
         {
           item: 'twilightforest:fiery_tears',
@@ -38,7 +35,7 @@ ServerEvents.recipes((event) => {
       result: {
         item: 'kubejs:infinity_4',
       },
-      tier: 'CHAOTIC',
+      tier: 'DRACONIC',
       total_energy: 128000000,
     })
     .id('kubejs:infinity_4');

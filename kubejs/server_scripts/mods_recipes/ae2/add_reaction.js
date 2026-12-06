@@ -194,7 +194,7 @@ ServerEvents.recipes((event) => {
       energy: 200000,
       fluid: {
         fluidStack: {
-          Amount: 1600,
+          Amount: 16000,
           FluidName: 'advanced_ae:quantum_infusion_source',
         },
       },

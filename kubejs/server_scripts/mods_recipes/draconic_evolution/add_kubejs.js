@@ -32,8 +32,8 @@ ServerEvents.recipes((event) => {
   ];
 
   draconicItemsArray.forEach((item) => {
-    shapelessdraconic(event, item);
-    reverseshapelessdraconic(event, item);
+    event.shapeless(`draconicevolution:${item}`, `kubejs:${item}`);
+    event.shapeless(`kubejs:${item}`, `draconicevolution:${item}`);
   });
 
   const draconicAdditionsItemsArray = [
@@ -43,8 +43,8 @@ ServerEvents.recipes((event) => {
   ];
 
   draconicAdditionsItemsArray.forEach((item) => {
-    shapelessdraconicadditions(event, item);
-    reverseshapelessdraconicadditions(event, item);
+    event.shapeless(`draconicadditions:${item}`, `kubejs:${item}`);
+    event.shapeless(`kubejs:${item}`, `draconicadditions:${item}`);
   });
 
   shapeless(event, 'kubejs:chaotic_necklace', [

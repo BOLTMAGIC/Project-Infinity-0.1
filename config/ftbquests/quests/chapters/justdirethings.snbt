@@ -2539,6 +2539,45 @@
 			x: -1.5d
 			y: -4.0d
 		}
+		{
+			dependencies: ["31EC98FDFBC8F85C"]
+			description: [
+				"Time Crystals grow from Budding Time Crystal blocks."
+				""
+				"To make those blocks, you have to make Shadowpulse Goo eat a Budding Amethyst block."
+				""
+				"This will make a Budding Time Crystal block which is unnatuned."
+				""
+				"The unnatuned block needs to be attuned in all three vanilla dimensions."
+				""
+				"First the Overworld, then the Nether and finally the End."
+				""
+				"To attune the block to the dimension, just place it and wait, it will change color after some time."
+				""
+				"As with vanilla Budding Amethyst blocks, Budding Time Crystal blocks cannot be broken with silk touch meaning you need to ues other means of block transportation like the Cardboard Box from Mekanism, Spacial Storage from AE2 or the intended way: Block Swapers."
+			]
+			id: "4515344790C4BF67"
+			min_width: 250
+			rewards: [
+				{
+					id: "0D2169A7DC7D55A3"
+					item: "justdirethings:time_crystal"
+					type: "item"
+				}
+				{
+					id: "070F605E8773C423"
+					item: "kubejs:ascended_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0CF8B70B54DD8039"
+				item: "justdirethings:time_crystal"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.0d
+		}
 	]
 	title: "{ftbquests.chapter.justdirethings.title}"
 }

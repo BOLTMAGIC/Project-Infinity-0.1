@@ -101,12 +101,12 @@ ServerEvents.recipes((event) => {
           G: ['kubejs:blood_infused_blood_altar_tier_card_2_block'],
         },
         layers: [
-          ['A A B D D', 'A B E B D', 'B E E E B', 'D B E B A', 'D D B A A'],
-          ['A B E B D', 'B F F F B', 'E F F F E', 'B F F F B', 'D B E B A'],
+          ['A A B A A', 'A B E B A', 'B E E E B', 'A B E B A', 'A A B A A'],
+          ['A B E B A', 'B F F F B', 'E F F F E', 'B F F F B', 'A B E B A'],
           ['B E E E B', 'E F F F E', 'E F G F E', 'E F F F E', 'B E E E B'],
-          ['D B E B A', 'B F F F B', 'E F F F E', 'B F F F B', 'A B E B D'],
-          ['D D B A A', 'D B E B A', 'B E E E B', 'A B E B D', 'A A B D D'],
-        ]
+          ['D B E B D', 'B F F F B', 'E F F F E', 'B F F F B', 'D B E B D'],
+          ['D D B D D', 'D B E B D', 'B E E E B', 'D B E B D', 'D D B D D'],
+        ],
       },
     })
     .id('kubejs:ae2/crazy_entropy_cradle/blood_altar_tier_card_3_block');
@@ -127,12 +127,12 @@ ServerEvents.recipes((event) => {
           G: ['kubejs:blood_infused_blood_altar_tier_card_3_block'],
         },
         layers: [
-          ['A A B D D', 'A B E B D', 'B E E E B', 'D B E B A', 'D D B A A'],
-          ['A B E B D', 'B F F F B', 'E F F F E', 'B F F F B', 'D B E B A'],
+          ['A A B A A', 'A B E B A', 'B E E E B', 'A B E B A', 'A A B A A'],
+          ['A B E B A', 'B F F F B', 'E F F F E', 'B F F F B', 'A B E B A'],
           ['B E E E B', 'E F F F E', 'E F G F E', 'E F F F E', 'B E E E B'],
-          ['D B E B A', 'B F F F B', 'E F F F E', 'B F F F B', 'A B E B D'],
-          ['D D B A A', 'D B E B A', 'B E E E B', 'A B E B D', 'A A B D D'],
-        ]
+          ['D B E B D', 'B F F F B', 'E F F F E', 'B F F F B', 'D B E B D'],
+          ['D D B D D', 'D B E B D', 'B E E E B', 'D B E B D', 'D D B D D'],
+        ],
       },
     })
     .id('kubejs:ae2/crazy_entropy_cradle/blood_altar_tier_card_4_block');
@@ -153,12 +153,12 @@ ServerEvents.recipes((event) => {
           G: ['kubejs:blood_infused_blood_altar_tier_card_4_block'],
         },
         layers: [
-          ['A A B D D', 'A B E B D', 'B E E E B', 'D B E B A', 'D D B A A'],
-          ['A B E B D', 'B F F F B', 'E F F F E', 'B F F F B', 'D B E B A'],
+          ['A A B A A', 'A B E B A', 'B E E E B', 'A B E B A', 'A A B A A'],
+          ['A B E B A', 'B F F F B', 'E F F F E', 'B F F F B', 'A B E B A'],
           ['B E E E B', 'E F F F E', 'E F G F E', 'E F F F E', 'B E E E B'],
-          ['D B E B A', 'B F F F B', 'E F F F E', 'B F F F B', 'A B E B D'],
-          ['D D B A A', 'D B E B A', 'B E E E B', 'A B E B D', 'A A B D D'],
-        ]
+          ['D B E B D', 'B F F F B', 'E F F F E', 'B F F F B', 'D B E B D'],
+          ['D D B D D', 'D B E B D', 'B E E E B', 'D B E B D', 'D D B D D'],
+        ],
       },
     })
     .id('kubejs:ae2/crazy_entropy_cradle/blood_altar_tier_card_5_block');

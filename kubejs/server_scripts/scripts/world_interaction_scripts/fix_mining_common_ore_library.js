@@ -43,12 +43,15 @@ BlockEvents.broken(
   const paxelTiers = {
     stone: [
       'mekanismtools:stone_paxel',
-      'mekanismtools:lapis_lazuli_paxel'
+      'mekanismtools:lapis_lazuli_paxel',
+      'actuallyadditions:stone_aiot',
     ],
     iron: [
       'mekanismtools:iron_paxel',
       'mekanismtools:bronze_paxel',
-      'mekanismtools:osmium_paxel'
+      'mekanismtools:osmium_paxel',
+      'actuallyadditions:iron_aiot',
+      'actuallyadditions:gold_aiot',
     ],
     diamond: [
       'mekanismtools:diamond_paxel',
@@ -68,14 +71,16 @@ BlockEvents.broken(
       'allthemodium:alloy_paxel',
       'ender_dragon_loot:dragon_paxel',
       'mekanism:atomic_disassembler',
+      'actuallyadditions:diamond_aiot',
+      'actuallyadditions:netherite_aiot',
     ]
   };
 
   function meetsTierRequirement(paxelId, requiredTier) {
-    const tierOrder = ['stone', 'iron', 'diamond'];
+    let tierOrder = ['stone', 'iron', 'diamond'];
     let foundTier = null;
     
-    for (const [tier, items] of Object.entries(paxelTiers)) {
+    for (let [tier, items] of Object.entries(paxelTiers)) {
       if (items.includes(paxelId)) {
         foundTier = tier;
         break;
@@ -95,9 +100,6 @@ BlockEvents.broken(
   let dropAmount = 1;
   const bonus = Math.floor(Math.random() * (fortuneLevel + 1));
   dropAmount += bonus;
-  
-  const ItemEntity = Java.loadClass('net.minecraft.world.entity.item.ItemEntity');
-  const droppedItem = Item.of(config.drop, dropAmount);
-  const itemEntity = new ItemEntity(level, block.x + 0.5, block.y + 0.5, block.z + 0.5, droppedItem);
-  level.addFreshEntity(itemEntity);
+
+  block.popItem(Item.of(config.drop, dropAmount));
 });

@@ -32,13 +32,6 @@ ServerEvents.recipes((event) => {
         },
         //ATM Varient Hammers
         {
-            id: 'netherite_hammer',
-            output: 'exdeorum:netherite_hammer',
-            template: 'minecraft:netherite_upgrade_smithing_template',
-            base_item: 'exdeorum:diamond_hammer',
-            addition_item: 'minecraft:netherite_block'
-        },
-        {
             id: 'allthemodium_hammer',
             output: 'kubejs:allthemodium_hammer',
             template: 'allthemodium:allthemodium_upgrade_smithing_template',

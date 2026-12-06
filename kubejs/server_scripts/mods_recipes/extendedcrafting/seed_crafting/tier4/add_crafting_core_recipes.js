@@ -1,32 +1,4 @@
 ServerEvents.recipes((event) => {
-  combinationcraft1(event, [
-    1,
-    'draconicevolution:awakened_core',
-    1000000,
-    1000000,
-    'minecraft:nether_star',
-    'draconicevolution:awakened_draconium_ingot',
-    'draconicevolution:wyvern_core',
-  ]);
-  combinationcraft2(event, [
-    4,
-    'solarflux:sp_de.chaotic',
-    256000000,
-    256000000,
-    'draconicevolution:chaotic_core',
-    'draconicevolution:awakened_core',
-    'solarflux:sp_de.draconic',
-  ]);
-  combinationcraft3(event, [
-    1,
-    'draconicevolution:chaotic_core',
-    100000000,
-    100000000,
-    'draconicevolution:large_chaos_frag',
-    'draconicevolution:large_chaos_frag',
-    'draconicevolution:awakened_core',
-    'draconicevolution:awakened_draconium_ingot',
-  ]);
   mobseedcraftingtier4(event, [
     'mysticalagriculture:blaze_seeds',
     'mysticalagriculture:soul_jar',

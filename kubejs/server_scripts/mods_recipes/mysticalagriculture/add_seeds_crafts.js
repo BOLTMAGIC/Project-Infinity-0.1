@@ -73,6 +73,15 @@ ServerEvents.recipes((event) => {
   ]);
 
   //mystical seed crafting tier1
+  function seedtiercrafting1 (event, output, input) {
+    debugLog('seedtiercrafting1', output, input);
+    event.shaped(output, ['121', '202', '121'], {
+      0: 'kubejs:tier1_crafting_seed',
+      1: input[0],
+      2: 'mysticalagriculture:inferium_essence',
+    });
+  }
+
   seedtiercrafting1(event, 'mysticalagriculture:stone_seeds', [
     'minecraft:stone',
   ]);
@@ -108,6 +117,23 @@ ServerEvents.recipes((event) => {
   ]);
 
   //mystical seed crafting tier2
+    function seedtiercrafting2 (event, output, input) {
+    event.shaped(output, ['121', '202', '121'], {
+      0: 'kubejs:tier2_crafting_seed',
+      1: input[0],
+      2: 'mysticalagriculture:prudentium_essence',
+    });
+  }
+
+  function seedtiercrafting2extra (event, output, input) {
+    event.shaped(output, ['123', '202', '321'], {
+      0: 'kubejs:tier2_crafting_seed',
+      1: input[0],
+      2: 'mysticalagriculture:prudentium_essence',
+      3: input[1],
+    });
+  }
+
   seedtiercrafting2(event, 'mysticalagriculture:niter_seeds', [
     'thermal:niter',
   ]);
@@ -184,6 +210,14 @@ ServerEvents.recipes((event) => {
   seedtiercrafting2(event, 'mysticalagriculture:menril_seeds', [
     'integrateddynamics:crystalized_menril_block',
   ]);
+
+  function seedtiermobcrafting2 (event, output, input) {
+    event.shaped(output, ['121', '202', '121'], {
+      0: 'mysticalagriculture:soulium_seed_base',
+      1: input[0].weakNBT(),
+      2: 'mysticalagriculture:prudentium_essence',
+    });
+  }
 
   seedtiermobcrafting2(event, 'mysticalagriculture:pig_seeds', [
     Item.of(

@@ -78,6 +78,51 @@ MMEvents.createProcesses((event) => {
       chance: 0.2,
       ingredient: {
         type: 'mm:item',
+        item: 'thermal:niter',
+        count: 1,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      chance: 0.2,
+      ingredient: {
+        type: 'mm:item',
+        item: 'thermal:cinnabar',
+        count: 1,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      chance: 0.2,
+      ingredient: {
+        type: 'mm:item',
+        item: 'thermal:apatite',
+        count: 1,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      chance: 0.2,
+      ingredient: {
+        type: 'mm:item',
+        item: 'thermal:ruby',
+        count: 1,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      chance: 0.2,
+      ingredient: {
+        type: 'mm:item',
+        item: 'thermal:sapphire',
+        count: 1,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      chance: 0.2,
+      ingredient: {
+        type: 'mm:item',
         item: 'minecraft:prismarine_shard',
         count: 1,
       },
@@ -189,6 +234,51 @@ MMEvents.createProcesses((event) => {
       ingredient: {
         type: 'mm:item',
         item: 'thermal:sulfur',
+        count: 4,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      chance: 0.3,
+      ingredient: {
+        type: 'mm:item',
+        item: 'thermal:niter',
+        count: 4,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      chance: 0.3,
+      ingredient: {
+        type: 'mm:item',
+        item: 'thermal:cinnabar',
+        count: 4,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      chance: 0.3,
+      ingredient: {
+        type: 'mm:item',
+        item: 'thermal:apatite',
+        count: 4,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      chance: 0.3,
+      ingredient: {
+        type: 'mm:item',
+        item: 'thermal:ruby',
+        count: 4,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      chance: 0.3,
+      ingredient: {
+        type: 'mm:item',
+        item: 'thermal:sapphire',
         count: 4,
       },
     })
@@ -313,6 +403,51 @@ MMEvents.createProcesses((event) => {
     })
     .output({
       type: 'mm:output/simple',
+      chance: 0.35,
+      ingredient: {
+        type: 'mm:item',
+        item: 'thermal:niter',
+        count: 16,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      chance: 0.35,
+      ingredient: {
+        type: 'mm:item',
+        item: 'thermal:cinnabar',
+        count: 16,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      chance: 0.35,
+      ingredient: {
+        type: 'mm:item',
+        item: 'thermal:apatite',
+        count: 16,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      chance: 0.35,
+      ingredient: {
+        type: 'mm:item',
+        item: 'thermal:ruby',
+        count: 16,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      chance: 0.35,
+      ingredient: {
+        type: 'mm:item',
+        item: 'thermal:sapphire',
+        count: 16,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
       chance: 0.2,
       ingredient: {
         type: 'mm:item',
@@ -421,12 +556,57 @@ MMEvents.createProcesses((event) => {
         count: 64,
       },
     })
-        .output({
+    .output({
       type: 'mm:output/simple',
       chance: 0.35,
       ingredient: {
         type: 'mm:item',
         item: 'thermal:sulfur',
+        count: 64,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      chance: 0.35,
+      ingredient: {
+        type: 'mm:item',
+        item: 'thermal:niter',
+        count: 64,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      chance: 0.35,
+      ingredient: {
+        type: 'mm:item',
+        item: 'thermal:cinnabar',
+        count: 64,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      chance: 0.35,
+      ingredient: {
+        type: 'mm:item',
+        item: 'thermal:apatite',
+        count: 64,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      chance: 0.35,
+      ingredient: {
+        type: 'mm:item',
+        item: 'thermal:ruby',
+        count: 64,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      chance: 0.35,
+      ingredient: {
+        type: 'mm:item',
+        item: 'thermal:sapphire',
         count: 64,
       },
     })

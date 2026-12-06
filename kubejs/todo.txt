@@ -101,6 +101,7 @@ Recipe changes and fixes:
 - made a Mekanism Extra's Creative Upgrade craft with Fluid Tank Tokens
 - gate Mekanism Gravitational Modulation Unit behind Infinity 4
 - removed Draconic Evolution crafts from Crafting Core
+- fixed Flux Infused Oil recipe not working in all fluid input configurations
 
 Quests changes:
 - added a draconic evolution questline (thx to zeteeny22 and alphawuff!)

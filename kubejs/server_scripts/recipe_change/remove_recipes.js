@@ -624,7 +624,7 @@ const removeRecipebyRecipeID = [
   'justdirethings:celestigem_hoe',
   'justdirethings:eclipsealloy_hoe',
   'mm:pattern_port',
-  '',
+  'thermal_extra:machine/fluid_mixer/flux_infused_oil',
   '',
   '',
   '',

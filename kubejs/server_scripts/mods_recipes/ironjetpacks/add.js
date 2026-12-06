@@ -1,4 +1,14 @@
 ServerEvents.recipes((event) => {
+  function create3x3jetpack (event, output, input) {
+    event.shaped(output, ['010', '020', '343'], {
+      0: input[0],
+      1: input[1].weakNBT(),
+      2: input[2],
+      3: input[3].weakNBT(),
+      4: 'minecraft:air',
+    });
+  }
+
   create3x3jetpack(
     event,
     Item.of('ironjetpacks:jetpack', '{Id:"ironjetpacks:wood"}'),

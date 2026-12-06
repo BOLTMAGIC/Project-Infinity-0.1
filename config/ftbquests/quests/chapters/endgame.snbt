@@ -106,7 +106,7 @@
 				item: "kubejs:infinity_1"
 				type: "item"
 			}]
-			x: -15.0d
+			x: -17.0d
 			y: 0.0d
 		}
 		{
@@ -114,8 +114,6 @@
 				"39DCFBD8A110EB53"
 				"195A8D5F6476876A"
 				"5675CF73AF40A9D8"
-				"3F546D112F96CB64"
-				"03358A21E22401B0"
 			]
 			description: ["{ftbquests.chapter.endgame.quest3.description1}"]
 			id: "3C7ABEC92AFECACE"
@@ -274,7 +272,7 @@
 		{
 			dependencies: [
 				"06F8F31942E7741C"
-				"3E447967CBE2DAE2"
+				"6B5FA0A7B13FB222"
 			]
 			description: ["{ftbquests.chapter.endgame.quest8.description1}"]
 			id: "7B5143F86F4FAC74"
@@ -466,8 +464,11 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["3F546D112F96CB64"]
-			hide_dependency_lines: true
+			dependencies: [
+				"3F546D112F96CB64"
+				"03358A21E22401B0"
+				"317EDDB3727E8BCA"
+			]
 			id: "39DCFBD8A110EB53"
 			tasks: [{
 				id: "47A52E5267795785"
@@ -475,31 +476,37 @@
 				type: "item"
 			}]
 			x: -15.0d
-			y: -1.5d
+			y: -1.0d
 		}
 		{
-			dependencies: ["3F546D112F96CB64"]
-			hide_dependency_lines: true
+			dependencies: [
+				"3F546D112F96CB64"
+				"03358A21E22401B0"
+				"317EDDB3727E8BCA"
+			]
 			id: "195A8D5F6476876A"
 			tasks: [{
 				id: "71FFD42398C89BA6"
 				item: "kubejs:infinity_1_666666"
 				type: "item"
 			}]
-			x: -14.0d
-			y: -1.5d
+			x: -15.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["3F546D112F96CB64"]
-			hide_dependency_lines: true
+			dependencies: [
+				"3F546D112F96CB64"
+				"03358A21E22401B0"
+				"317EDDB3727E8BCA"
+			]
 			id: "5675CF73AF40A9D8"
 			tasks: [{
 				id: "3BAE5BF57E8F12C5"
 				item: "kubejs:infinity_1_999999"
 				type: "item"
 			}]
-			x: -13.0d
-			y: -1.5d
+			x: -15.0d
+			y: 1.0d
 		}
 		{
 			description: ["{ftbquests.chapter.endgame.quest17.description1}"]
@@ -533,6 +540,17 @@
 			}]
 			x: -10.0d
 			y: -1.5d
+		}
+		{
+			description: ["{ftbquests.chapter.endgame.quest21.description1}"]
+			id: "6B5FA0A7B13FB222"
+			tasks: [{
+				id: "18477D920D568DC6"
+				item: "pneumaticcraft:assembly_controller"
+				type: "item"
+			}]
+			x: -9.0d
+			y: 1.5d
 		}
 		{
 			description: ["{ftbquests.chapter.endgame.quest22.description1}"]
@@ -1474,16 +1492,20 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["3F546D112F96CB64"]
-			description: ["{ftbquests.chapter.endgame.quest68.description1}"]
-			hide_dependency_lines: true
 			id: "03358A21E22401B0"
-			tasks: [{
-				id: "52EEE36F6D50BC51"
-				item: "thermal:machine_bottler"
-				type: "item"
-			}]
-			x: -14.0d
+			tasks: [
+				{
+					id: "52EEE36F6D50BC51"
+					item: "thermal:machine_bottler"
+					type: "item"
+				}
+				{
+					id: "79A586DDE73DFAFB"
+					item: "nuclearcraft:fluid_infuser"
+					type: "item"
+				}
+			]
+			x: -15.0d
 			y: -2.5d
 		}
 		{
@@ -1505,14 +1527,28 @@
 			y: -3.5d
 		}
 		{
-			id: "3E447967CBE2DAE2"
-			tasks: [{
-				id: "73D0B08C0AD287BA"
-				item: "mythicbotany:central_rune_holder"
-				type: "item"
-			}]
-			x: -9.0d
-			y: 1.5d
+			description: [
+				"Infinity 2 requires you to get Blizz, Blitz, and Basalz Rods."
+				""
+				"Blizz spawns in Snowy biomes"
+				"Blitz spawns in Savannas, Badlands and sandy biomes"
+				"Basalz spawns Basalt Deltas, Stony Peaks, Dripstone Caves and Lush Caves"
+			]
+			id: "317EDDB3727E8BCA"
+			tasks: [
+				{
+					id: "56A6B90F047143BD"
+					item: "nuclearcraft:melter"
+					type: "item"
+				}
+				{
+					id: "3597B2910AE6AF68"
+					item: "thermal:machine_crucible"
+					type: "item"
+				}
+			]
+			x: -15.0d
+			y: 2.5d
 		}
 	]
 	title: "{ftbquests.chapter.endgame.title}"

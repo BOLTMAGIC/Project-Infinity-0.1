@@ -83,7 +83,6 @@ Recipe changes and fixes:
 - infinity 4 recipe change. needs draconic evolution fusion crafting and uses awakened supremium ingot (thx to DidaS)
 - infinity 5 recipe change. uses enderio octadic capacitor (thx to DidaS)
 - infinity 6 recipe change. uses redstone ingot and lapis singularity (thx to DidaS)
-- infinity 7 recipe change. uses ultimate stew and cosmic meatballs now
 - infinity 8 recipe got removed and replaced with a WIP recipe
 - infinity 9 research change. you need 3 Infinity Blocks to research inf9 (it was 8 before)
 - changed recipe for extendedcrafting compressor from Inf 8 to inf 5 (thx to DidaS)

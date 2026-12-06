@@ -588,7 +588,5 @@
   "item.armorplus.en_gold": "Enhanced: Golden Ingot",
   "item.armorplus.en_iron": "Enhanced: Iron Ingot",
   "item.armorplus.en_diamond": "Enhanced: Diamond",
-  "item.armorplus.en_netherite": "Enhanced: Netherite Ingot",
-
-  "item.ifeu.creative_chance_addon": "Creative Addon: Chance"
+  "item.armorplus.en_netherite": "Enhanced: Netherite Ingot"
 }

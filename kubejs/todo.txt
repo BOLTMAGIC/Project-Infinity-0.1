@@ -102,7 +102,7 @@ Recipe changes and fixes:
 - gate Mekanism Gravitational Modulation Unit behind Infinity 4
 
 Quests changes:
-- added a draconic evolution questline (thx to zeteeny22!)
+- added a draconic evolution questline (thx to zeteeny22 and alphawuff!)
 - changed Woot questline (thx to Clood!)
 
 Other changes:

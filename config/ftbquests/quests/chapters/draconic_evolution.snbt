@@ -4,6 +4,26 @@
 	filename: "draconic_evolution"
 	group: "5255C8D5C49409ED"
 	id: "29C5AB5D4E58060D"
+	images: [
+		{
+			alpha: 200
+			height: 8.0d
+			image: "kubejs:block/screen/draconic_energycore"
+			rotation: 0.0d
+			width: 8.15d
+			x: -1.5d
+			y: -15.5d
+		}
+		{
+			alpha: 200
+			height: 8.5d
+			image: "kubejs:block/screen/draconic_portal"
+			rotation: 0.0d
+			width: 8.0d
+			x: -10.0d
+			y: -13.5d
+		}
+	]
 	order_index: 9
 	quest_links: [ ]
 	quests: [
@@ -117,9 +137,9 @@
 			]
 			size: 1.5d
 			tasks: [{
-				count: 6L
+				count: 8L
 				id: "7A55ACD0E130F66D"
-				item: { Count: 6, id: "draconicevolution:basic_crafting_injector" }
+				item: "draconicevolution:basic_crafting_injector"
 				type: "item"
 			}]
 			x: -7.0d
@@ -153,238 +173,6 @@
 		}
 		{
 			dependencies: ["7BCC894DA5269252"]
-			description: ["A massive leap over standard Diamond or Netherite. Wyvern gear is powered by Forge Energy (FE) and boasts modular upgradeability. As long as it has power, it will vastly outperform vanilla equipment."]
-			id: "11AED7801592BBCF"
-			rewards: [{
-				id: "4689B88770AAACF9"
-				type: "xp"
-				xp: 15
-			}]
-			tasks: [{
-				id: "7FB1963D3D42219E"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: { }
-								provider_id: [I;
-									1487501393
-									-1302837428
-									-1334622806
-									2018695644
-								]
-							}
-						}
-					}
-					id: "draconicevolution:wyvern_sword"
-				}
-				type: "item"
-			}]
-			x: -5.0d
-			y: -9.0d
-		}
-		{
-			dependencies: ["7BCC894DA5269252"]
-			id: "33975F25725855BF"
-			rewards: [{
-				id: "7F920193C7DE0DFB"
-				type: "xp"
-				xp: 15
-			}]
-			tasks: [{
-				id: "517810397C2C9B97"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: {
-									mining_speed: {
-										hud: 1b
-										value: 1.0d
-									}
-								}
-								provider_id: [I;
-									662321982
-									-1168617633
-									-1474392295
-									-683371572
-								]
-							}
-						}
-					}
-					id: "draconicevolution:wyvern_pickaxe"
-				}
-				type: "item"
-			}]
-			x: -5.0d
-			y: -10.0d
-		}
-		{
-			dependencies: ["7BCC894DA5269252"]
-			id: "22B7DBDB45CFE080"
-			rewards: [{
-				id: "4EEC19830C26FD59"
-				type: "xp"
-				xp: 15
-			}]
-			tasks: [{
-				id: "1ED862028F5EC08E"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: {
-									mining_speed: {
-										hud: 1b
-										value: 1.0d
-									}
-								}
-								provider_id: [I;
-									2028588195
-									-767998426
-									-1718128702
-									1588768227
-								]
-							}
-						}
-					}
-					id: "draconicevolution:wyvern_axe"
-				}
-				type: "item"
-			}]
-			x: -6.0d
-			y: -10.0d
-		}
-		{
-			dependencies: ["7BCC894DA5269252"]
-			id: "15F76E3BCD8A5071"
-			rewards: [{
-				id: "0972BB3FC7F50705"
-				type: "xp"
-				xp: 15
-			}]
-			tasks: [{
-				id: "5B8999625E409EA0"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: {
-									mining_speed: {
-										hud: 1b
-										value: 1.0d
-									}
-								}
-								provider_id: [I;
-									-1455786741
-									414664197
-									-1403895280
-									725376956
-								]
-							}
-						}
-					}
-					id: "draconicevolution:wyvern_shovel"
-				}
-				type: "item"
-			}]
-			x: -4.0d
-			y: -10.0d
-		}
-		{
-			dependencies: ["7BCC894DA5269252"]
-			id: "1FB84A9DA7A9C653"
-			rewards: [{
-				id: "6B515FE7CF309B3C"
-				type: "xp"
-				xp: 15
-			}]
-			tasks: [{
-				id: "0097E6333288EA05"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: { }
-								provider_id: [I;
-									1903043653
-									-618380331
-									-1550480345
-									212958
-								]
-							}
-						}
-					}
-					id: "draconicevolution:wyvern_hoe"
-				}
-				type: "item"
-			}]
-			x: -6.0d
-			y: -11.0d
-		}
-		{
-			dependencies: ["7BCC894DA5269252"]
-			id: "61D293ADC1971A33"
-			rewards: [{
-				id: "2AF3C3DCBDC3A6E3"
-				type: "xp"
-				xp: 30
-			}]
-			tasks: [{
-				id: "26DBBF25797BC098"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: { }
-								provider_id: [I;
-									-132432136
-									-757120377
-									-1942069797
-									-606252899
-								]
-							}
-						}
-					}
-					id: "draconicevolution:wyvern_chestpiece"
-				}
-				type: "item"
-			}]
-			x: -5.0d
-			y: -11.0d
-		}
-		{
-			dependencies: ["7BCC894DA5269252"]
 			id: "2AE3B57CD501B8EF"
 			rewards: [{
 				count: 3
@@ -398,60 +186,7 @@
 				type: "item"
 			}]
 			x: -5.0d
-			y: -6.0d
-		}
-		{
-			dependencies: ["7BCC894DA5269252"]
-			description: ["A portable battery that passively charges FE-powered items in your inventory or hotbar. Shift-right-click to configure its charging modes. It is essential for keeping your early-tier Draconic gear operational while away from your base."]
-			id: "32E8B169937AF6C3"
-			rewards: [{
-				id: "3401EAB9B8BD6823"
-				type: "xp"
-				xp: 25
-			}]
-			tasks: [{
-				id: "672B1AB30C7E2FED"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: {
-									charge_armor: {
-										hud: 1b
-									}
-									charge_curios: {
-										hud: 1b
-									}
-									charge_held_item: {
-										hud: 1b
-									}
-									charge_hot_bar: {
-										hud: 1b
-									}
-									charge_main: {
-										hud: 1b
-									}
-								}
-								provider_id: [I;
-									-1293360130
-									-1552268389
-									-1111360215
-									1080212848
-								]
-							}
-						}
-					}
-					id: "draconicevolution:wyvern_capacitor"
-				}
-				type: "item"
-			}]
-			x: -5.0d
-			y: -5.0d
+			y: -5.5d
 		}
 		{
 			dependencies: ["7BCC894DA5269252"]
@@ -468,7 +203,7 @@
 				type: "item"
 			}]
 			x: -4.0d
-			y: -5.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["7BCC894DA5269252"]
@@ -485,311 +220,7 @@
 				type: "item"
 			}]
 			x: -6.0d
-			y: -5.5d
-		}
-		{
-			dependencies: ["3AE7FE6B1A238DF8"]
-			description: ["The armor of gods. Draconic gear provides an energy-based shield that grants near-invulnerability, provided your power reserves hold out. The tools offer immense area-of-effect mining capabilities."]
-			id: "6DB823F66A78E474"
-			rewards: [{
-				id: "79BE7A32D3021E72"
-				type: "xp"
-				xp: 25
-			}]
-			tasks: [{
-				id: "4790E862C4D3A761"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: { }
-								provider_id: [I;
-									-324380907
-									888096556
-									-2127797356
-									-1984132111
-								]
-							}
-						}
-					}
-					id: "draconicevolution:draconic_sword"
-				}
-				type: "item"
-			}]
-			x: -1.5d
-			y: -9.0d
-		}
-		{
-			dependencies: ["7BCC894DA5269252"]
-			id: "5FD6FC46747910CB"
-			rewards: [{
-				id: "3239744F63D60952"
-				type: "xp"
-				xp: 15
-			}]
-			tasks: [{
-				id: "0FEF49F1F0597420"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: { }
-								provider_id: [I;
-									-349108416
-									-1181595244
-									-2087173978
-									604710747
-								]
-							}
-						}
-					}
-					id: "draconicevolution:wyvern_bow"
-				}
-				type: "item"
-			}]
-			x: -4.0d
-			y: -11.0d
-		}
-		{
-			dependencies: ["3AE7FE6B1A238DF8"]
-			id: "148C5C8FE2C0D1EA"
-			rewards: [{
-				id: "65B0F139AE94B252"
-				type: "xp"
-				xp: 25
-			}]
-			tasks: [{
-				id: "44BAA7A57CA85223"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: {
-									mining_speed: {
-										hud: 1b
-										value: 1.0d
-									}
-								}
-								provider_id: [I;
-									1232760223
-									1898398709
-									-1186216024
-									1567533961
-								]
-							}
-						}
-					}
-					id: "draconicevolution:draconic_pickaxe"
-				}
-				type: "item"
-			}]
-			x: -1.5d
-			y: -10.0d
-		}
-		{
-			dependencies: ["3AE7FE6B1A238DF8"]
-			id: "2DDD74F684D058EB"
-			rewards: [{
-				id: "11CD628CD04A6F41"
-				type: "xp"
-				xp: 25
-			}]
-			tasks: [{
-				id: "2E771763E5C208D9"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: { }
-								provider_id: [I;
-									-1600954757
-									-1855173033
-									-2110547437
-									1548092940
-								]
-							}
-						}
-					}
-					id: "draconicevolution:draconic_hoe"
-				}
-				type: "item"
-			}]
-			x: -2.5d
-			y: -11.0d
-		}
-		{
-			dependencies: ["3AE7FE6B1A238DF8"]
-			id: "3EFCE755147B0520"
-			rewards: [{
-				id: "155C71E39721C23E"
-				type: "xp"
-				xp: 25
-			}]
-			tasks: [{
-				id: "216653A71777E256"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: {
-									mining_speed: {
-										hud: 1b
-										value: 1.0d
-									}
-								}
-								provider_id: [I;
-									1027330381
-									-1902689816
-									-2146462987
-									-450673042
-								]
-							}
-						}
-					}
-					id: "draconicevolution:draconic_axe"
-				}
-				type: "item"
-			}]
-			x: -2.5d
-			y: -10.0d
-		}
-		{
-			dependencies: ["3AE7FE6B1A238DF8"]
-			id: "1BD239A2093856B6"
-			rewards: [{
-				id: "1FBC1C29CF8BB5E2"
-				type: "xp"
-				xp: 50
-			}]
-			tasks: [{
-				id: "59E8317DD0FDE03F"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: { }
-								provider_id: [I;
-									-2060828130
-									1780696528
-									-1875895929
-									-458920533
-								]
-							}
-						}
-					}
-					id: "draconicevolution:draconic_chestpiece"
-				}
-				type: "item"
-			}]
-			x: -1.5d
-			y: -11.0d
-		}
-		{
-			dependencies: ["3AE7FE6B1A238DF8"]
-			id: "0DED93E4F00C4759"
-			rewards: [{
-				id: "1741E662331658F7"
-				type: "xp"
-				xp: 25
-			}]
-			tasks: [{
-				id: "4785985290F5D01B"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: { }
-								provider_id: [I;
-									-639230374
-									-1011332204
-									-2016093634
-									-777073565
-								]
-							}
-						}
-					}
-					id: "draconicevolution:draconic_bow"
-				}
-				type: "item"
-			}]
-			x: -0.5d
-			y: -11.0d
-		}
-		{
-			dependencies: ["3AE7FE6B1A238DF8"]
-			id: "6C0C03CD27FDF4F0"
-			rewards: [{
-				id: "2433B4D3E112EABC"
-				type: "xp"
-				xp: 25
-			}]
-			tasks: [{
-				id: "4E83F7EC85AC1012"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: {
-									mining_speed: {
-										hud: 1b
-										value: 1.0d
-									}
-								}
-								provider_id: [I;
-									-971703515
-									2065386019
-									-1617471684
-									2096135726
-								]
-							}
-						}
-					}
-					id: "draconicevolution:draconic_shovel"
-				}
-				type: "item"
-			}]
-			x: -0.5d
-			y: -10.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["3AE7FE6B1A238DF8"]
@@ -813,8 +244,8 @@
 				item: "draconicevolution:chaotic_core"
 				type: "item"
 			}]
-			x: -1.5d
-			y: -6.0d
+			x: -0.5d
+			y: -9.0d
 		}
 		{
 			dependencies: ["3AE7FE6B1A238DF8"]
@@ -831,60 +262,7 @@
 				type: "item"
 			}]
 			x: -2.5d
-			y: -5.5d
-		}
-		{
-			dependencies: ["3AE7FE6B1A238DF8"]
-			description: ["A massive upgrade to your personal power storage. This capacitor holds vastly more FE than the Wyvern variant, ensuring your energy-hungry Draconic-tier shields and tools do not run dry during extended combat or mining sessions."]
-			id: "0A4086EF08C0A05C"
-			rewards: [{
-				id: "61F122FDFA817236"
-				type: "xp"
-				xp: 50
-			}]
-			tasks: [{
-				id: "4F3175C1F106DE0D"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: {
-									charge_armor: {
-										hud: 1b
-									}
-									charge_curios: {
-										hud: 1b
-									}
-									charge_held_item: {
-										hud: 1b
-									}
-									charge_hot_bar: {
-										hud: 1b
-									}
-									charge_main: {
-										hud: 1b
-									}
-								}
-								provider_id: [I;
-									1558974973
-									-1063892850
-									-1290472270
-									-678367041
-								]
-							}
-						}
-					}
-					id: "draconicevolution:draconic_capacitor"
-				}
-				type: "item"
-			}]
-			x: -0.5d
-			y: -5.5d
+			y: -9.0d
 		}
 		{
 			dependencies: ["3AE7FE6B1A238DF8"]
@@ -912,462 +290,12 @@
 			y: -7.5d
 		}
 		{
-			dependencies: ["3AE7FE6B1A238DF8"]
-			id: "6839980BA57C544E"
-			rewards: [{
-				id: "40F1972C8ADD1534"
-				type: "xp"
-				xp: 50
-			}]
-			tasks: [{
-				id: "4C106EFDE7D301AF"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: {
-									mining_speed: {
-										hud: 1b
-										value: 1.0d
-									}
-								}
-								provider_id: [I;
-									2140306099
-									-1685828693
-									-1559295892
-									-1562702662
-								]
-							}
-						}
-					}
-					id: "draconicevolution:draconic_staff"
-				}
-				type: "item"
-			}]
-			x: -1.5d
-			y: -12.0d
-		}
-		{
-			dependencies: ["55F66076BD2DD956"]
-			description: ["The ultimate end-game equipment. Forged with Chaos Shards, this gear makes you effectively immortal and deals catastrophic damage. Managing its monstrous energy consumption is your only real challenge."]
-			id: "36E9C80ED3095E83"
-			rewards: [{
-				id: "2FC5ED63628D62FD"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "2101B404F72466EF"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: { }
-								provider_id: [I;
-									-1897340663
-									974800377
-									-2085379750
-									-1588165521
-								]
-							}
-						}
-					}
-					id: "draconicevolution:chaotic_sword"
-				}
-				type: "item"
-			}]
-			x: 2.0d
-			y: -9.0d
-		}
-		{
-			dependencies: ["55F66076BD2DD956"]
-			id: "5EB8EFE6B142EE8C"
-			rewards: [{
-				id: "5F4C3CA06D998238"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "73B9AAE84DB4E189"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: {
-									mining_speed: {
-										hud: 1b
-										value: 1.0d
-									}
-								}
-								provider_id: [I;
-									1109423118
-									154223598
-									-1669769454
-									-204047212
-								]
-							}
-						}
-					}
-					id: "draconicevolution:chaotic_pickaxe"
-				}
-				type: "item"
-			}]
-			x: 2.0d
-			y: -10.0d
-		}
-		{
-			dependencies: ["55F66076BD2DD956"]
-			id: "4A10F2806C42AF5E"
-			rewards: [{
-				id: "0773EA5354819843"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "3CBD54F6CD389F3B"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: {
-									mining_speed: {
-										hud: 1b
-										value: 1.0d
-									}
-								}
-								provider_id: [I;
-									-1798394849
-									-1287893668
-									-1970597452
-									1422467539
-								]
-							}
-						}
-					}
-					id: "draconicevolution:chaotic_axe"
-				}
-				type: "item"
-			}]
-			x: 1.0d
-			y: -10.0d
-		}
-		{
-			dependencies: ["55F66076BD2DD956"]
-			id: "010A9286D0C3B464"
-			rewards: [{
-				id: "30800D8A34E66421"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "6C970F4399A78008"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: { }
-								provider_id: [I;
-									-89921553
-									-365933080
-									-1937834324
-									695405774
-								]
-							}
-						}
-					}
-					id: "draconicevolution:chaotic_hoe"
-				}
-				type: "item"
-			}]
-			x: 1.0d
-			y: -11.0d
-		}
-		{
-			dependencies: ["55F66076BD2DD956"]
-			id: "22BAA1E4D6E87C89"
-			rewards: [{
-				id: "25BE22BBB76BE971"
-				type: "xp"
-				xp: 150
-			}]
-			tasks: [{
-				id: "35106CCFA82E38C9"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: { }
-								provider_id: [I;
-									-1637229563
-									1534279734
-									-1429708745
-									-1120331926
-								]
-							}
-						}
-					}
-					id: "draconicevolution:chaotic_chestpiece"
-				}
-				type: "item"
-			}]
-			x: 2.0d
-			y: -11.0d
-		}
-		{
-			dependencies: ["55F66076BD2DD956"]
-			id: "7754890CC827DD08"
-			rewards: [{
-				id: "7EFF8DFE23929EFB"
-				type: "xp"
-				xp: 150
-			}]
-			tasks: [{
-				id: "2EC4069ADCCB8257"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: {
-									mining_speed: {
-										hud: 1b
-										value: 1.0d
-									}
-								}
-								provider_id: [I;
-									1533639461
-									919683806
-									-1308695728
-									392530608
-								]
-							}
-						}
-					}
-					id: "draconicevolution:chaotic_staff"
-				}
-				type: "item"
-			}]
-			x: 2.0d
-			y: -12.0d
-		}
-		{
-			dependencies: ["55F66076BD2DD956"]
-			id: "0F15ED9179D4E655"
-			rewards: [{
-				id: "274297248801DDF6"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "2A537BF6FEB599D4"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: { }
-								provider_id: [I;
-									-2054264955
-									1865959167
-									-1653628766
-									2123276117
-								]
-							}
-						}
-					}
-					id: "draconicevolution:chaotic_hoe"
-				}
-				type: "item"
-			}]
-			x: 3.0d
-			y: -10.0d
-		}
-		{
-			dependencies: ["55F66076BD2DD956"]
-			id: "0FD0BC413717DB88"
-			rewards: [{
-				id: "364FA04A0F2254FE"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "74A0CDE8D9FE1D15"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: { }
-								provider_id: [I;
-									1570802060
-									-383825678
-									-1368975548
-									360352333
-								]
-							}
-						}
-					}
-					id: "draconicevolution:chaotic_bow"
-				}
-				type: "item"
-			}]
-			x: 3.0d
-			y: -11.0d
-		}
-		{
-			dependencies: ["55F66076BD2DD956"]
-			description: ["The ultimate portable energy reserve. Storing an astronomical amount of power, this capacitor is virtually mandatory for sustaining the immense, continuous energy drain of end-game Chaotic-tier armor and weapons."]
-			id: "482F9F83572BDE34"
-			rewards: [{
-				id: "31B9A9DD5F1663F4"
-				type: "xp"
-				xp: 200
-			}]
-			tasks: [{
-				id: "7A0C40D1E34A1C45"
-				item: {
-					Count: 1
-					ForgeCaps: {
-						Parent: {
-							energy: {
-								energy: 0
-							}
-							module_host: {
-								modules: [ ]
-								properties: {
-									charge_armor: {
-										hud: 1b
-									}
-									charge_curios: {
-										hud: 1b
-									}
-									charge_held_item: {
-										hud: 1b
-									}
-									charge_hot_bar: {
-										hud: 1b
-									}
-									charge_main: {
-										hud: 1b
-									}
-								}
-								provider_id: [I;
-									1409464708
-									838486010
-									-2039238924
-									-305129999
-								]
-							}
-						}
-					}
-					id: "draconicevolution:chaotic_capacitor"
-				}
-				type: "item"
-			}]
-			x: 2.0d
-			y: -6.0d
-		}
-		{
-			dependencies: ["55F66076BD2DD956"]
-			description: ["Your primary tool for managing wireless energy networks. Use it to link Energy Relays and Transceivers to your machines, generators, and storage blocks. Shift-right-click to change its binding modes."]
-			id: "4ABAAE90495B31CA"
-			rewards: [{
-				id: "52E969AFBD450845"
-				type: "xp"
-				xp: 100
-			}]
-			size: 1.5d
-			tasks: [{
-				id: "425C0B5C22698435"
-				item: "draconicevolution:crystal_binder"
-				type: "item"
-			}]
-			x: 4.5d
-			y: -7.5d
-		}
-		{
-			dependencies: ["4ABAAE90495B31CA"]
-			description: ["The entry point for wireless energy transfer. Attach these directly to your machines, generators, or energy storage blocks to insert or extract Forge Energy (FE) from your Draconic crystal network. Link them together using the Crystal Binder."]
-			id: "7D30B636245E910B"
-			rewards: [{
-				id: "507CDD12553C210F"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "6AC5C36DA890EA4F"
-				item: "draconicevolution:basic_io_crystal"
-				type: "item"
-			}]
-			x: 6.0d
-			y: -8.5d
-		}
-		{
-			dependencies: ["4ABAAE90495B31CA"]
-			description: ["Say goodbye to messy cables. These crystals allow you to beam millions of FE across your base instantly."]
-			id: "444DF598C3278F6B"
-			rewards: [{
-				id: "03F1110C6068EA08"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "0B459FA59234038C"
-				item: "draconicevolution:energy_transfuser"
-				type: "item"
-			}]
-			x: 6.0d
-			y: -6.5d
-		}
-		{
 			description: ["Once you have beaten the ender dragon, you can go on your journey to find the Chaos Guardian. It can be found every 10000th block."]
 			id: "562790AC54FCC85A"
 			rewards: [{
-				id: "4B7C0802954844AC"
-				type: "xp"
-				xp: 1
+				id: "4BCAF5246B7724AB"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
 			}]
 			size: 1.75d
 			tasks: [{
@@ -1375,8 +303,8 @@
 				id: "63277E99446B0EC6"
 				type: "dimension"
 			}]
-			x: -11.0d
-			y: -2.0d
+			x: 5.25d
+			y: -7.5d
 		}
 		{
 			dependencies: ["562790AC54FCC85A"]
@@ -1398,19 +326,26 @@
 			]
 			icon: "minecraft:end_crystal"
 			id: "6239359A3F52851C"
-			rewards: [{
-				id: "343E70838B78D933"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "343E70838B78D933"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "60BB96608D5C171B"
+					item: "kubejs:ascended_coin"
+					type: "item"
+				}
+			]
 			size: 1.75d
 			tasks: [{
 				id: "736C625FF37930E7"
 				title: "Find The Chaos Guardian"
 				type: "checkmark"
 			}]
-			x: -9.0d
-			y: -2.0d
+			x: 7.25d
+			y: -7.5d
 		}
 		{
 			dependencies: ["6239359A3F52851C"]
@@ -1444,8 +379,8 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: -7.0d
-			y: -2.0d
+			x: 9.25d
+			y: -7.5d
 		}
 		{
 			dependencies: ["27742192512DF2D4"]
@@ -1454,153 +389,31 @@
 				"Break the crystal in the middle with a VANILLA pickaxe. Dont use paxels. Dont use any modded tools. "
 			]
 			id: "7980F1699C36C6AF"
-			rewards: [{
-				id: "6C4AB51F64701320"
-				type: "xp"
-				xp: 100
-			}]
+			rewards: [
+				{
+					id: "6C4AB51F64701320"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0416B3727F85AF6A"
+					item: "kubejs:ascended_coin"
+					type: "item"
+				}
+			]
 			size: 1.75d
 			tasks: [{
 				id: "3DE739A5C0ABE698"
 				item: "draconicevolution:chaos_shard"
 				type: "item"
 			}]
-			x: -5.0d
-			y: -2.0d
-		}
-		{
-			dependencies: ["55F66076BD2DD956"]
-			hide_dependency_lines: true
-			id: "5ABBC7A3C683E260"
-			rewards: [{
-				count: 3
-				id: "046CC810C4E1168C"
-				item: "draconicevolution:draconium_ingot"
-				type: "item"
-			}]
-			size: 2.0d
-			tasks: [{
-				id: "21F9DDC75A2812C0"
-				item: "draconicevolution:reactor_injector"
-				type: "item"
-			}]
-			x: 12.0d
-			y: -11.0d
-		}
-		{
-			dependencies: ["55F66076BD2DD956"]
-			hide_dependency_lines: true
-			id: "7B5B789F6EB35823"
-			rewards: [
-				{
-					count: 3
-					id: "4E6BAB1A7364E238"
-					item: "draconicevolution:draconium_ingot"
-					type: "item"
-				}
-				{
-					id: "233133A64F7ACAB4"
-					type: "xp"
-					xp: 150
-				}
-			]
-			size: 2.0d
-			tasks: [{
-				id: "4D26F38A200361AD"
-				item: "draconicevolution:reactor_stabilizer"
-				type: "item"
-			}]
-			x: 15.0d
-			y: -8.0d
-		}
-		{
-			dependencies: ["12673AD748A45608"]
-			hide_dependency_lines: true
-			id: "72BEFC194B40A61C"
-			rewards: [
-				{
-					count: 3
-					id: "3090044A0A909319"
-					item: "draconicevolution:draconium_ingot"
-					type: "item"
-				}
-				{
-					id: "3E270B2E3B045D88"
-					type: "xp"
-					xp: 150
-				}
-			]
-			size: 2.0d
-			tasks: [{
-				id: "072D18FBD8F38FE6"
-				item: "draconicevolution:reactor_prt_focus_ring"
-				type: "item"
-			}]
-			x: 12.0d
-			y: -5.0d
-		}
-		{
-			dependencies: ["2AE3B57CD501B8EF"]
-			hide_dependency_lines: true
-			id: "00EFB617FB81AA5B"
-			rewards: [
-				{
-					count: 3
-					id: "15D2DE2BAE5478ED"
-					item: "draconicevolution:draconium_ingot"
-					type: "item"
-				}
-				{
-					id: "6F3658A52055286C"
-					type: "xp"
-					xp: 150
-				}
-			]
-			size: 2.0d
-			tasks: [{
-				id: "6442F2E5636B731B"
-				item: "draconicevolution:reactor_prt_stab_frame"
-				type: "item"
-			}]
-			x: 9.0d
-			y: -8.0d
-		}
-		{
-			dependencies: [
-				"7B5B789F6EB35823"
-				"72BEFC194B40A61C"
-				"00EFB617FB81AA5B"
-				"5ABBC7A3C683E260"
-			]
-			description: ["The ultimate power source, and the ultimate bomb. The reactor generates mind-boggling amounts of energy but requires meticulous balancing of fuel, containment fields, and temperature. Warning: If you let the containment field drop to zero, the resulting explosion will obliterate your base and everything around it."]
-			id: "63FBD7103476B628"
-			rewards: [
-				{
-					count: 5
-					id: "57B3D5793A73195E"
-					item: "draconicevolution:small_chaos_frag"
-					type: "item"
-				}
-				{
-					id: "758B1D2C6E60DF25"
-					type: "xp"
-					xp: 500
-				}
-			]
-			size: 3.0d
-			tasks: [{
-				id: "1BFA1B5A53A612D8"
-				item: "draconicevolution:reactor_core"
-				type: "item"
-			}]
-			x: 12.0d
-			y: -8.0d
+			x: 11.25d
+			y: -7.5d
 		}
 		{
 			dependencies: [
 				"4EA04B67CF7776B5"
 				"33EF9B9431CDB72E"
-				"69F0BCC334454328"
 			]
 			description: ["A multi-block structure capable of storing unimaginable amounts of power. You will need to construct the core and surround it with stabilizers. Upgrade its tier to increase its capacity into the trillions."]
 			id: "6EB0B4666703605B"
@@ -1615,8 +428,8 @@
 				item: "draconicevolution:energy_core_stabilizer"
 				type: "item"
 			}]
-			x: 7.0d
-			y: -14.5d
+			x: -1.5d
+			y: -15.5d
 		}
 		{
 			description: ["Storing a few million units of energy is no longer impressive. Construct an Energy Core and begin building a power reserve worthy of Draconic technology."]
@@ -1631,8 +444,8 @@
 				item: "draconicevolution:energy_core"
 				type: "item"
 			}]
-			x: 8.5d
-			y: -14.5d
+			x: 0.0d
+			y: -16.5d
 		}
 		{
 			description: ["Connecting an Energy Core to the outside world requires precision. These pylons provide the bridge between your storage system and your machines."]
@@ -1647,24 +460,8 @@
 				item: "draconicevolution:energy_pylon"
 				type: "item"
 			}]
-			x: 7.0d
-			y: -16.0d
-		}
-		{
-			description: ["Say goodbye to messy cables. These crystals allow you to beam millions of FE across your base instantly."]
-			id: "69F0BCC334454328"
-			rewards: [{
-				id: "1BE1ABDC50ACAA6C"
-				type: "xp"
-				xp: 150
-			}]
-			tasks: [{
-				id: "73378B75F5E74BD4"
-				item: "draconicevolution:energy_transfuser"
-				type: "item"
-			}]
-			x: 5.5d
-			y: -14.5d
+			x: -3.0d
+			y: -16.5d
 		}
 		{
 			dependencies: ["153621F4EDB2B28A"]
@@ -1693,6 +490,13 @@
 			y: -7.5d
 		}
 		{
+			description: [
+				"Quest made from the work of:"
+				"- Valco"
+				"- Zeteeny"
+				""
+				"Thanks a lot!"
+			]
 			id: "2DECAA076C75E4CC"
 			optional: true
 			rewards: [{
@@ -1701,12 +505,13 @@
 				type: "item"
 			}]
 			secret: true
-			subtitle: "{ftbquests.chapter.solarflux_reborn.quest36.subtitle}"
+			subtitle: "Thank you a lot!"
 			tasks: [{
 				id: "677A4E0F1CC53E11"
-				title: "Quest added by zeteeny22."
+				title: "Credits"
 				type: "checkmark"
 			}]
+			title: "Credits"
 			x: -14.5d
 			y: -6.5d
 		}
@@ -1771,54 +576,379 @@
 				title: "Info"
 				type: "checkmark"
 			}]
-			x: 7.0d
-			y: -13.0d
+			x: -1.5d
+			y: -14.0d
 		}
 		{
-			dependencies: ["12673AD748A45608"]
-			description: [
-				"The Celestial Manipulator lets you change time and weather of the world."
-				""
-				"You can use a Rain Detector to automaticly active the celestial manipulator when its raining."
-			]
-			id: "6114A05232124324"
-			rewards: [
-				{
-					id: "3F850B3A48AEEA32"
-					item: "draconicevolution:draconium_core"
-					type: "item"
-				}
-				{
-					id: "265C740DD43BCD77"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [{
-				id: "23500B29234405DA"
-				item: "draconicevolution:celestial_manipulator"
-				type: "item"
-			}]
-			x: -11.25d
-			y: -9.0d
-		}
-		{
-			dependencies: ["12673AD748A45608"]
-			description: [
-				"The DE Necklaces can carry undying, feeding and night vision modules."
-				""
-				"&4WARNING:&r"
-				""
-				"When you want to place your necklaces in your Curio slot be sure your Draconic Evolution Chestpiece is IN the curio body slot. NOT the Universal slot. Otherwise the chestpiece will not work."
-			]
-			id: "3ED9A5E6A8242D55"
+			dependencies: ["77CDCC4872475ACF"]
+			description: ["Upgrades for your armor / weapons / tools."]
+			id: "1EDA6F4CDEB4C173"
 			rewards: [{
-				id: "3B8578B8572186DE"
-				item: "draconicevolution:draconium_core"
+				id: "0D1B6E4A97A28B40"
+				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
 			tasks: [{
-				id: "45AE6E23448814C0"
+				id: "4318E5C48F63CD76"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "draconicevolution:item_wyvern_proj_grav_comp"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_wyvern_proj_penetration"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_wyvern_shield_capacity"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_wyvern_aoe"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_wyvern_auto_feed"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_wyvern_shield_control"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_wyvern_shield_recovery"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_wyvern_damage"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_wyvern_energy"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_wyvern_proj_damage"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_wyvern_proj_accuracy"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_wyvern_large_shield_capacity"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_wyvern_undying"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_wyvern_jump"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_wyvern_flight"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_wyvern_tree_harvest"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_wyvern_speed"
+							}
+						]
+					}
+				}
+				title: "Any Wyvern Module"
+				type: "item"
+			}]
+			title: "Wyvern Modules"
+			x: -5.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["739593C975C2A6C9"]
+			description: ["Better upgrades for your armor / weapons / tools."]
+			id: "6F9F04C5294E93B8"
+			rewards: [{
+				id: "16FE4630912E0968"
+				item: "kubejs:infused_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "37441B4078F6F10B"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "draconicevolution:item_draconic_undying"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_draconic_large_shield_capacity"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_draconic_proj_damage"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_draconic_proj_grav_comp"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_draconic_proj_penetration"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_draconic_proj_velocity"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_draconic_shield_capacity"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_draconic_aoe"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_draconic_flight"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_draconic_tree_harvest"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_draconic_speed"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_draconic_energy"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_draconic_damage"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_draconic_shield_recovery"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_draconic_shield_control"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_draconic_auto_feed"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_draconic_jump"
+							}
+						]
+					}
+				}
+				title: "Any Draconic Module"
+				type: "item"
+			}]
+			title: "Draconic Modules"
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["63610BE6DDE69302"]
+			description: ["Best upgrades for your armor / weapons / tools."]
+			id: "2C111D02347B883D"
+			rewards: [{
+				id: "06E52D602A402B47"
+				item: "kubejs:ascended_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "28DD7320C8F79113"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "draconicevolution:item_chaotic_proj_velocity"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_chaotic_shield_capacity"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_chaotic_shield_control"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_chaotic_aoe"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_chaotic_shield_recovery"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_chaotic_speed"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_chaotic_energy"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_chaotic_flight"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_chaotic_tree_harvest"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_chaotic_proj_penetration"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_chaotic_proj_grav_comp"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_chaotic_proj_damage"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_chaotic_proj_accuracy"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_chaotic_large_shield_capacity"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_chaotic_jump"
+							}
+							{
+								Count: 1b
+								id: "draconicevolution:item_chaotic_undying"
+							}
+						]
+					}
+				}
+				title: "Any Chaotic Module"
+				type: "item"
+			}]
+			title: "Chaotic Modules"
+			x: 2.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["77CDCC4872475ACF"]
+			id: "4DC887B68409FE3A"
+			rewards: [{
+				id: "1D29AEEA1AC5898C"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "54ECD4D66FC3F34D"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: {
+									mining_speed: {
+										hud: 1b
+										value: 1.0d
+									}
+								}
+								provider_id: [I;
+									868926970
+									617891738
+									-1999396992
+									-350933701
+								]
+							}
+						}
+					}
+					id: "draconicevolution:wyvern_pickaxe"
+				}
+				type: "item"
+			}]
+			x: -4.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["77CDCC4872475ACF"]
+			id: "40FA8A16C0BF00C5"
+			rewards: [{
+				id: "35FD589070A69377"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "753A76C7BBA43ECF"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: {
+									mining_speed: {
+										hud: 1b
+										value: 1.0d
+									}
+								}
+								provider_id: [I;
+									-1703261668
+									-1634709649
+									-1781849877
+									-437921297
+								]
+							}
+						}
+					}
+					id: "draconicevolution:wyvern_shovel"
+				}
+				type: "item"
+			}]
+			x: -3.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["77CDCC4872475ACF"]
+			id: "2EB7F7D4DECD5408"
+			rewards: [{
+				id: "7A75987EFD3BED11"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0A75BD0CF84B98FD"
 				item: {
 					Count: 1
 					ForgeCaps: {
@@ -1830,21 +960,1095 @@
 								modules: [ ]
 								properties: { }
 								provider_id: [I;
-									-1391207842
-									-673099858
-									-2092787992
-									1409595646
+									778083252
+									1081559409
+									-1513939434
+									-1487772154
+								]
+							}
+						}
+					}
+					id: "draconicevolution:wyvern_sword"
+				}
+				type: "item"
+			}]
+			x: -4.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["77CDCC4872475ACF"]
+			description: [
+				"Draconic evolution chestplates are unique. All tiers of them can be equipped as a normal chest plate, but they can also be equipped as a curio, allowing you to fully equip any other preferred armor set without conflict."
+				""
+				"After crafting, this won't do anything at all. First, you'll need to make some modules for it. At minimum, an energy module is required, but the rest is completely up to you. Higher tiers of chestplates and tools give you larger module grids to slot upgrade modules."
+			]
+			id: "0FCD179212ABFA53"
+			rewards: [{
+				id: "234D040F64C0E38E"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			subtitle: "Armor, but also a curio?"
+			tasks: [{
+				id: "6E6F1F1D4E4201E4"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: { }
+								provider_id: [I;
+									-1084708940
+									2098349317
+									-1150358761
+									-567812513
+								]
+							}
+						}
+					}
+					id: "draconicevolution:wyvern_chestpiece"
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["77CDCC4872475ACF"]
+			id: "7BD5E1BCED3F58C6"
+			rewards: [{
+				id: "4EA034E9BB342478"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5D55AA4F844490A5"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: { }
+								provider_id: [I;
+									148289012
+									-494123501
+									-1307736081
+									-312260736
+								]
+							}
+						}
+					}
+					id: "draconicevolution:wyvern_bow"
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["77CDCC4872475ACF"]
+			description: ["A handheld battery which can discharge faster than most wireless charging methods generally allow (e.g. Flux Networks). Useful in drawn out boss fights when your armor isn't recharging quickly enough from wireless charging alone."]
+			id: "09A2F7B5F12C6BD2"
+			rewards: [{
+				id: "3134418DEA51261B"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "02C696BEC05F5ADD"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: {
+									charge_armor: {
+										hud: 1b
+									}
+									charge_curios: {
+										hud: 1b
+									}
+									charge_held_item: {
+										hud: 1b
+									}
+									charge_hot_bar: {
+										hud: 1b
+									}
+									charge_main: {
+										hud: 1b
+									}
+								}
+								provider_id: [I;
+									2030650705
+									-1886040771
+									-2027374175
+									-753851626
+								]
+							}
+						}
+					}
+					id: "draconicevolution:wyvern_capacitor"
+				}
+				type: "item"
+			}]
+			x: -6.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["7BCC894DA5269252"]
+			description: [
+				"Wyvern gear is a massive leap over standard Diamond or Netherite."
+				"It is powered by Forge Energy (FE) and boasts modular upgradeability."
+				"As long as it has power, it will vastly outperform vanilla equipment."
+			]
+			id: "77CDCC4872475ACF"
+			rewards: [{
+				id: "7ABEBB73E9193891"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "235D2957B710BF96"
+				item: "draconicevolution:wyvern_energy_core"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["77CDCC4872475ACF"]
+			description: [
+				"A simple curio accessory that gives a few extra module slots. Still requires an energy module. Allows you to slot that one last upgrade that wouldn't fit on your chestplate."
+				""
+				"It carry undying, feeding and night vision modules."
+				""
+				"&4WARNING:&r"
+				""
+				"When you want to place your necklaces in your Curio slot be sure your Draconic Evolution Chestpiece is IN the curio body slot. NOT the Universal slot. Otherwise the chestpiece will not work."
+			]
+			id: "0FA6AA2C14DF1FD9"
+			rewards: [{
+				id: "4E6FABC5C4A626FC"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0136414F4B15FA6A"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: { }
+								provider_id: [I;
+									-1298583679
+									1547847556
+									-1746091831
+									1016384598
 								]
 							}
 						}
 					}
 					id: "draconicadditions:wyvern_necklace"
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["739593C975C2A6C9"]
+			id: "1A648E985D5320EF"
+			rewards: [{
+				id: "7FDEFE0CD7EF31F8"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7F5674080D2DF2A4"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: {
+									mining_speed: {
+										hud: 1b
+										value: 1.0d
+									}
+								}
+								provider_id: [I;
+									-562778921
+									-380023657
+									-1923028854
+									1086072669
+								]
+							}
+						}
+					}
+					id: "draconicevolution:draconic_shovel"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["739593C975C2A6C9"]
+			id: "389BE2EFFEB6E21E"
+			rewards: [{
+				id: "373CCEB63469309E"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0502620E01E6781A"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: {
+									mining_speed: {
+										hud: 1b
+										value: 1.0d
+									}
+								}
+								provider_id: [I;
+									-1925819898
+									1543195275
+									-1261910191
+									-890228572
+								]
+							}
+						}
+					}
+					id: "draconicevolution:draconic_pickaxe"
+				}
+				type: "item"
+			}]
+			x: -0.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["739593C975C2A6C9"]
+			id: "40B6741CC3F2ACA8"
+			rewards: [{
+				id: "7534B437EF27DCCC"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "081A3178DC14D160"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: { }
+								provider_id: [I;
+									1259035251
+									-1202435536
+									-1697358671
+									589124119
+								]
+							}
+						}
+					}
+					id: "draconicevolution:draconic_sword"
+				}
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"1A648E985D5320EF"
+				"40B6741CC3F2ACA8"
+				"389BE2EFFEB6E21E"
+			]
+			description: ["An all-in-one mining tool and weapon. Won't do anything on its own, but once upgraded with modules, can replace an entire hotbar's worth of tools. Plus it looks neat."]
+			id: "0B1B6A8639C7BC1F"
+			rewards: [{
+				id: "2F9EA41D702AE9C5"
+				item: "kubejs:infused_coin"
+				type: "item"
+			}]
+			subtitle: "A (very) sharp toothpick"
+			tasks: [{
+				id: "23F3790C0575EB7F"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: {
+									mining_speed: {
+										hud: 1b
+										value: 1.0d
+									}
+								}
+								provider_id: [I;
+									-1926732418
+									288115601
+									-1706107102
+									820849445
+								]
+							}
+						}
+					}
+					id: "draconicevolution:draconic_staff"
+				}
+				type: "item"
+			}]
+			x: 1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["739593C975C2A6C9"]
+			description: ["An upgraded version of the Wyvern chestplate with a much larger module grid to work with, allowing you to slot many more upgrades. "]
+			id: "6A5A891B28B2CAD7"
+			rewards: [{
+				id: "0347B1724C5105ED"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0ABF122453027DF9"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: { }
+								provider_id: [I;
+									2003724916
+									-2005319616
+									-1879481610
+									730277313
+								]
+							}
+						}
+					}
+					id: "draconicevolution:draconic_chestpiece"
+				}
+				type: "item"
+			}]
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["739593C975C2A6C9"]
+			id: "3EB44F471E88C052"
+			rewards: [{
+				id: "43952CA5650A8900"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0FF831CA5F7285E1"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: { }
+								provider_id: [I;
+									-203140803
+									-1225831596
+									-1697198118
+									-1272832311
+								]
+							}
+						}
+					}
+					id: "draconicevolution:draconic_bow"
+				}
+				type: "item"
+			}]
+			x: -2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["739593C975C2A6C9"]
+			description: ["A massive upgrade to your personal power storage. This capacitor holds vastly more FE than the Wyvern variant, ensuring your energy-hungry Draconic-tier shields and tools do not run dry during extended combat or mining sessions."]
+			id: "3731724352D90B4E"
+			rewards: [{
+				id: "0E501B33529DDC00"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3EAA91CB24285333"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: {
+									charge_armor: {
+										hud: 1b
+									}
+									charge_curios: {
+										hud: 1b
+									}
+									charge_held_item: {
+										hud: 1b
+									}
+									charge_hot_bar: {
+										hud: 1b
+									}
+									charge_main: {
+										hud: 1b
+									}
+								}
+								provider_id: [I;
+									-60210776
+									757613919
+									-1204794453
+									-1437943472
+								]
+							}
+						}
+					}
+					id: "draconicevolution:draconic_capacitor"
+				}
+				type: "item"
+			}]
+			x: -3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3AE7FE6B1A238DF8"]
+			description: [
+				"The armor of gods."
+				"Draconic gear provides an energy-based shield that grants near-invulnerability, provided your power reserves hold out."
+				"The tools offer immense area-of-effect mining capabilities."
+			]
+			id: "739593C975C2A6C9"
+			rewards: [{
+				id: "078A62D26F3A4ADB"
+				item: "kubejs:infused_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3044D086C8F2B442"
+				item: "draconicevolution:draconic_energy_core"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["739593C975C2A6C9"]
+			id: "7BCD60A42B50B3AF"
+			rewards: [{
+				id: "5ADA5AA2F5ACB51A"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "664798EFDAA596AD"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: { }
+								provider_id: [I;
+									165051265
+									-1332065920
+									-1466683821
+									1816552197
+								]
+							}
+						}
+					}
+					id: "draconicadditions:draconic_necklace"
+				}
+				type: "item"
+			}]
+			x: -2.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["63610BE6DDE69302"]
+			id: "0E469431EE5CA115"
+			rewards: [{
+				id: "67E80F110B7102C3"
+				item: "kubejs:infused_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3C11AB3BBD00DDEB"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: {
+									mining_speed: {
+										hud: 1b
+										value: 1.0d
+									}
+								}
+								provider_id: [I;
+									1193303115
+									-403159929
+									-1184474156
+									-1902031623
+								]
+							}
+						}
+					}
+					id: "draconicevolution:chaotic_shovel"
+				}
+				type: "item"
+			}]
+			x: 3.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["63610BE6DDE69302"]
+			id: "1B154674BAC22F77"
+			rewards: [{
+				id: "6BB064F42A6A868D"
+				item: "kubejs:infused_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "528275CC6ABCE610"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: {
+									mining_speed: {
+										hud: 1b
+										value: 1.0d
+									}
+								}
+								provider_id: [I;
+									173629382
+									-2104538309
+									-1173604708
+									13612135
+								]
+							}
+						}
+					}
+					id: "draconicevolution:chaotic_pickaxe"
+				}
+				type: "item"
+			}]
+			x: 3.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["63610BE6DDE69302"]
+			id: "104985D062115B9A"
+			rewards: [{
+				id: "0714899BC2EE9D43"
+				item: "kubejs:infused_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "24CB27EA73BDE1FC"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: { }
+								provider_id: [I;
+									1463521817
+									712066476
+									-2004127985
+									-631843529
+								]
+							}
+						}
+					}
+					id: "draconicevolution:chaotic_sword"
+				}
+				type: "item"
+			}]
+			x: 3.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["55F66076BD2DD956"]
+			description: [
+				"The ultimate end-game equipment."
+				"Forged with Chaos Shards, this gear makes you effectively immortal and deals catastrophic damage."
+				"Managing its monstrous energy consumption is your only real challenge."
+			]
+			id: "63610BE6DDE69302"
+			rewards: [{
+				id: "2E03B5F820309F03"
+				item: "kubejs:infused_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0E0C794C07FA1186"
+				item: "draconicevolution:chaotic_energy_core"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["63610BE6DDE69302"]
+			description: ["An even further upgraded chestplate, with an enormous module grid to work with."]
+			id: "3DF0FF5A2CE8945F"
+			rewards: [{
+				id: "57F99DF2F7498F25"
+				item: "kubejs:infused_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6CD399161D8DB045"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: { }
+								provider_id: [I;
+									328191702
+									-1603842182
+									-1173684100
+									255823790
+								]
+							}
+						}
+					}
+					id: "draconicevolution:chaotic_chestpiece"
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["63610BE6DDE69302"]
+			id: "07DA6B4D133425DE"
+			rewards: [{
+				id: "70F47CCA202BF1F1"
+				item: "kubejs:infused_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7705FCB2EBCCF6ED"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: { }
+								provider_id: [I;
+									789785311
+									-506247101
+									-2134908564
+									535439378
+								]
+							}
+						}
+					}
+					id: "draconicevolution:chaotic_bow"
+				}
+				type: "item"
+			}]
+			x: 1.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["63610BE6DDE69302"]
+			description: ["The ultimate portable energy reserve. Storing an astronomical amount of power, this capacitor is virtually mandatory for sustaining the immense, continuous energy drain of end-game Chaotic-tier armor and weapons."]
+			id: "11CA3EA4A4D97478"
+			rewards: [{
+				id: "44EB88B2B24512EE"
+				item: "kubejs:infused_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0CEA95A194525378"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: {
+									charge_armor: {
+										hud: 1b
+									}
+									charge_curios: {
+										hud: 1b
+									}
+									charge_held_item: {
+										hud: 1b
+									}
+									charge_hot_bar: {
+										hud: 1b
+									}
+									charge_main: {
+										hud: 1b
+									}
+								}
+								provider_id: [I;
+									-330144689
+									437865682
+									-1521855003
+									512995506
+								]
+							}
+						}
+					}
+					id: "draconicevolution:chaotic_capacitor"
+				}
+				type: "item"
+			}]
+			x: 0.5d
+			y: -10.5d
+		}
+		{
+			dependencies: [
+				"104985D062115B9A"
+				"1B154674BAC22F77"
+				"0E469431EE5CA115"
+			]
+			id: "572DC806D324FFF2"
+			rewards: [{
+				id: "63C0D95C1E090D4A"
+				item: "kubejs:ascended_coin"
+				type: "item"
+			}]
+			subtitle: "The sharpest of toothpicks"
+			tasks: [{
+				id: "75E0F5BEBC35B69A"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: {
+									mining_speed: {
+										hud: 1b
+										value: 1.0d
+									}
+								}
+								provider_id: [I;
+									-1995189466
+									-1952428272
+									-1576136943
+									-908271316
+								]
+							}
+						}
+					}
+					id: "draconicevolution:chaotic_staff"
+				}
+				type: "item"
+			}]
+			x: 5.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["63610BE6DDE69302"]
+			id: "0C1BE61BF5084B75"
+			rewards: [{
+				id: "702FEF3E4E287BD1"
+				item: "kubejs:infused_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6E74533852CE1F43"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							energy: {
+								energy: 0
+							}
+							module_host: {
+								modules: [ ]
+								properties: { }
+								provider_id: [I;
+									-232511892
+									-1505670057
+									-1359354964
+									496027167
+								]
+							}
+						}
+					}
+					id: "draconicadditions:chaotic_necklace"
+				}
+				type: "item"
+			}]
+			x: 1.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["1A54418B01D96CC2"]
+			description: ["Dislocators are simple. Right click to bind it to your current location, and then reactivate it to return to that location at any time. Useful to get home in a pinch."]
+			id: "53CD5CCAA0A07A0E"
+			rewards: [{
+				id: "67DE2C2B6D797D5D"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			subtitle: "Better than an ender pearl"
+			tasks: [{
+				id: "1A0708C3027B11A6"
+				item: {
+					Count: 1
+					id: "draconicevolution:dislocator"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -11.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["53CD5CCAA0A07A0E"]
+			id: "517638D4FB2A0657"
+			rewards: [{
+				id: "1651827A889872B0"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			subtitle: "The ultimate magnet"
+			tasks: [{
+				id: "6C3C3DF197BE5236"
+				item: "draconicevolution:magnet"
+				type: "item"
+			}]
+			x: -11.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["517638D4FB2A0657"]
+			id: "2C6FA84043ABDFFD"
+			rewards: [{
+				id: "693EDD255DFADE43"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			subtitle: "An even more ultimate magnet"
+			tasks: [{
+				id: "14144CAC8DDFE397"
+				item: "draconicevolution:advanced_magnet"
+				type: "item"
+			}]
+			x: -9.5d
+			y: -16.0d
+		}
+		{
+			dependencies: ["53CD5CCAA0A07A0E"]
+			description: ["Quite possibly one of the most game-warping items in the history of modded minecraft, for the simple fact that it allows you to set an unlimited number of homes or warps. Charge it with ender pearls (up to 1024 at a time), and teleport freely between any number of set coordinates, even across dimensions. "]
+			id: "5291F3F69D71F500"
+			rewards: [{
+				id: "2E21F92287CD85D0"
+				item: "kubejs:infused_coin"
+				type: "item"
+			}]
+			subtitle: "Literally game changing"
+			tasks: [{
+				id: "4AF29E3D3CA22D17"
+				item: {
+					Count: 1
+					id: "draconicevolution:advanced_dislocator"
 					tag: { }
 				}
 				type: "item"
 			}]
-			x: -11.25d
-			y: -6.0d
+			x: -10.0d
+			y: -14.5d
+		}
+		{
+			dependencies: ["53CD5CCAA0A07A0E"]
+			description: [
+				"The dislocator can do some funny stuff when slotted into a receptacle. Create a portal of virtually any size and shape with draconium infused obsidian, and place a portal receptacle in the shape, and suddenly, you have a portal that links directly to the bound coordinates of your dislocator."
+				""
+				"This can be used in a variety of ways, but one of the most common is for mob farms. Teleporting mobs to a specific location away from the spawner allows the spawner to continue to produce mobs without hitting its entity limit."
+			]
+			id: "72927B42E4669981"
+			rewards: [{
+				id: "0BE44478F057CCAC"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			subtitle: "Now we're portin' with thinkles"
+			tasks: [
+				{
+					id: "7DCD33D9FB048BAF"
+					item: "draconicevolution:dislocator_receptacle"
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "26234D095C27EF86"
+					item: { Count: 9, id: "draconicevolution:infused_obsidian" }
+					type: "item"
+				}
+			]
+			title: "Dislocator Portals"
+			x: -8.5d
+			y: -14.5d
+		}
+		{
+			hide_dependency_lines: true
+			id: "1A54418B01D96CC2"
+			tasks: [{
+				id: "039CA046496CFB31"
+				title: "Useful items"
+				type: "checkmark"
+			}]
+			title: "Useful items and gadgets"
+			x: -11.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["1A54418B01D96CC2"]
+			description: [
+				"The Celestial Manipulator lets you change time and weather of the world."
+				""
+				"You can control it using redstone !"
+			]
+			id: "090BF1302F2A5365"
+			rewards: [{
+				id: "1581FDC1331687D0"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			subtitle: "The skies, at your beck and call"
+			tasks: [{
+				id: "23E14D4A2C99AFC9"
+				item: "draconicevolution:celestial_manipulator"
+				type: "item"
+			}]
+			x: -9.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["1A54418B01D96CC2"]
+			description: [
+				"The Potentiometer is similar to a redstone torch, although it doesn't output a signal by default."
+				""
+				"If you right click it, it will emit a signal strength of 1. Continue to increase the signal strength, all the way up to 15. Sneak while right clicking to reduce the signal strength. "
+			]
+			id: "7AEAC28F28D193B4"
+			rewards: [{
+				id: "1C3659617D4EAE84"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "75BF641EA66034C9"
+				item: "draconicevolution:potentiometer"
+				type: "item"
+			}]
+			x: -12.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["1A54418B01D96CC2"]
+			description: ["Outputs a redstone signal immediately if it begins to rain or storm. Great for use with the celestial manipulator."]
+			id: "1A98F798F2158E5F"
+			rewards: [{
+				id: "305BD03638A61D23"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4474351BA08E3671"
+				item: "draconicevolution:rain_sensor"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -10.0d
 		}
 	]
 	title: "Draconic Evolution"

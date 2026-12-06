@@ -506,7 +506,7 @@ MMEvents.createProcesses((event) => {
       ingredient: {
         type: 'mm:item',
         item: 'kubejs:fake_philosophers_stone',
-        count: 64,
+        count: 256,
       },
     });
 });

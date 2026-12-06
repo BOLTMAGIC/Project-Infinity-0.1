@@ -420,8 +420,10 @@ MMEvents.createProcesses((event) => {
       type: 'mm:input/consume',
       ingredient: {
         type: 'mm:item',
-        item: 'projecte:soul_stone',
+        item: 'minecraft:potion',
         count: 1,
+        nbt: '{Potion:"mutantmonsters:chemical_x"}',
+        nbt_match: 'weak',
       },
     })
     .input({

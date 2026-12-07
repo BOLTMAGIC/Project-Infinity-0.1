@@ -1575,6 +1575,22 @@
 			x: 3.0d
 			y: 4.0d
 		}
+		{
+			description: [
+				"We know descriptions are broken, will be fixed next update, don't have enough time until 0.0.53.0."
+				""
+				"Please don't report it, thanks !"
+			]
+			id: "6A5D75423A7C3083"
+			size: 2.0d
+			tasks: [{
+				id: "7E84E8CA3F42D399"
+				title: "Yes we know"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: -0.5d
+		}
 	]
 	title: "{ftbquests.chapter.woot.title}"
 }

@@ -13,6 +13,6 @@
 		{ item: "powah:solar_panel_hardened" }
 		{ item: "powah:energized_steel_block" }
 	]
-	title: "{ftbquests.loot_table_323217218064538611.title}"
+	title: "{ftbquests.loot_table.323217218064538611.title}"
 	use_title: true
 }

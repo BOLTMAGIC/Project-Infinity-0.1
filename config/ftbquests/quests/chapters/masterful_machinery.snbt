@@ -149,12 +149,8 @@
 	quests: [
 		{
 			description: [
-				"{ftbquests.chapter.masterful_machinery.quest1.description1}"
 				""
-				"{ftbquests.chapter.masterful_machinery.quest1.description2}"
-				"{ftbquests.chapter.masterful_machinery.quest1.description3}"
 				""
-				"{ftbquests.chapter.masterful_machinery.quest1.description4}"
 			]
 			hide_dependent_lines: true
 			id: "4402587B0EAC4EEC"
@@ -174,20 +170,16 @@
 			size: 2.0d
 			tasks: [{
 				id: "141F2705D423F3AF"
-				title: "{ftbquests.chapter.masterful_machinery.quest1.task_1449920511024034735.title}"
+				title: "{ftbquests.chapter.masterful_machinery.quest4402587B0EAC4EEC.task.1449920511024034735.title}"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.masterful_machinery.quest1.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest4402587B0EAC4EEC.title}"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["4402587B0EAC4EEC"]
-			description: [
-				"{ftbquests.chapter.masterful_machinery.quest2.description1}"
-				""
-				"{ftbquests.chapter.masterful_machinery.quest2.description2}"
-			]
+			description: [""]
 			id: "363152D3E6DCCBA7"
 			rewards: [{
 				id: "173002EC4F14C6FE"
@@ -273,7 +265,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest2.task_9179189341109988298.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest363152D3E6DCCBA7.task.9179189341109988298.title}"
 					type: "item"
 				}
 				{
@@ -307,23 +299,17 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest2.task_4926921050469696268.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest363152D3E6DCCBA7.task.4926921050469696268.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest2.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest363152D3E6DCCBA7.title}"
 			x: 4.0d
 			y: 1.5d
 		}
 		{
 			dependencies: ["4402587B0EAC4EEC"]
-			description: [
-				"{ftbquests.chapter.masterful_machinery.quest3.description1}"
-				""
-				"{ftbquests.chapter.masterful_machinery.quest3.description2}"
-				"{ftbquests.chapter.masterful_machinery.quest3.description3}"
-				"{ftbquests.chapter.masterful_machinery.quest3.description4}"
-			]
+			description: [""]
 			id: "3F6F01364D47157D"
 			rewards: [{
 				id: "6C1CB9A679130F97"
@@ -376,7 +362,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest3.task_5908068302926552106.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest3F6F01364D47157D.task.5908068302926552106.title}"
 					type: "item"
 				}
 				{
@@ -429,7 +415,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest3.task_8448606096061364950.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest3F6F01364D47157D.task.8448606096061364950.title}"
 					type: "item"
 				}
 				{
@@ -482,7 +468,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest3.task_3202758509875062602.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest3F6F01364D47157D.task.3202758509875062602.title}"
 					type: "item"
 				}
 				{
@@ -515,7 +501,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest3.task_1272389418802652823.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest3F6F01364D47157D.task.1272389418802652823.title}"
 					type: "item"
 				}
 				{
@@ -548,21 +534,17 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest3.task_8075826063782438849.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest3F6F01364D47157D.task.8075826063782438849.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest3.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest3F6F01364D47157D.title}"
 			x: 0.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["3F6F01364D47157D"]
-			description: [
-				"{ftbquests.chapter.masterful_machinery.quest4.description1}"
-				""
-				"{ftbquests.chapter.masterful_machinery.quest4.description2}"
-			]
+			description: [""]
 			id: "11A1BCC8C45E26A9"
 			rewards: [{
 				id: "4934A75F738FC2A2"
@@ -631,7 +613,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest4.task_1301244928586560374.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest11A1BCC8C45E26A9.task.1301244928586560374.title}"
 					type: "item"
 				}
 				{
@@ -684,11 +666,11 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest4.task_620608253478046912.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest11A1BCC8C45E26A9.task.620608253478046912.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest4.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest11A1BCC8C45E26A9.title}"
 			x: 0.0d
 			y: 5.25d
 		}
@@ -698,11 +680,8 @@
 				"45FD2226287B545E"
 			]
 			description: [
-				"{ftbquests.chapter.masterful_machinery.quest5.description1}"
 				""
-				"{ftbquests.chapter.masterful_machinery.quest5.description2}"
 				""
-				"{ftbquests.chapter.masterful_machinery.quest5.description3}"
 			]
 			id: "74D33264B4291BCB"
 			rewards: [{
@@ -829,7 +808,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest5.task_4976510332332534034.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest74D33264B4291BCB.task.4976510332332534034.title}"
 					type: "item"
 				}
 				{
@@ -882,17 +861,16 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest5.task_589405069317548174.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest74D33264B4291BCB.task.589405069317548174.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest5.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest74D33264B4291BCB.title}"
 			x: -4.0d
 			y: -1.5d
 		}
 		{
 			dependencies: ["74D33264B4291BCB"]
-			description: ["{ftbquests.chapter.masterful_machinery.quest6.description1}"]
 			id: "05DACDD9D82ED9A2"
 			rewards: [{
 				id: "3D360861EEC4F1A1"
@@ -974,7 +952,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest6.task_1036253372104691824.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest5DACDD9D82ED9A2.task.1036253372104691824.title}"
 					type: "item"
 				}
 				{
@@ -983,7 +961,7 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest6.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest5DACDD9D82ED9A2.title}"
 			x: -5.17d
 			y: -1.94d
 		}
@@ -992,11 +970,7 @@
 				"4402587B0EAC4EEC"
 				"33B09B78983BA676"
 			]
-			description: [
-				"{ftbquests.chapter.masterful_machinery.quest7.description1}"
-				""
-				"{ftbquests.chapter.masterful_machinery.quest7.description2}"
-			]
+			description: [""]
 			id: "59290400D20A1EB2"
 			rewards: [
 				{
@@ -1115,7 +1089,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest7.task_4291571471735693905.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest59290400D20A1EB2.task.4291571471735693905.title}"
 					type: "item"
 				}
 				{
@@ -1169,21 +1143,17 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest7.task_7579736580128724705.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest59290400D20A1EB2.task.7579736580128724705.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest7.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest59290400D20A1EB2.title}"
 			x: -3.0d
 			y: -3.0d
 		}
 		{
 			dependencies: ["59290400D20A1EB2"]
-			description: [
-				"{ftbquests.chapter.masterful_machinery.quest8.description1}"
-				""
-				"{ftbquests.chapter.masterful_machinery.quest8.description2}"
-			]
+			description: [""]
 			id: "30FEA8AED1C0A7D0"
 			rewards: [{
 				id: "450D1E8F59A68CC2"
@@ -1248,7 +1218,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest8.task_3168377534157726295.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest30FEA8AED1C0A7D0.task.3168377534157726295.title}"
 					type: "item"
 				}
 				{
@@ -1302,21 +1272,17 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest8.task_5737328512743030562.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest30FEA8AED1C0A7D0.task.5737328512743030562.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest8.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest30FEA8AED1C0A7D0.title}"
 			x: -3.88d
 			y: -3.88d
 		}
 		{
 			dependencies: ["4402587B0EAC4EEC"]
-			description: [
-				"{ftbquests.chapter.masterful_machinery.quest9.description1}"
-				""
-				"{ftbquests.chapter.masterful_machinery.quest9.description2}"
-			]
+			description: [""]
 			id: "1E051F9FF87E7F6C"
 			rewards: [{
 				id: "47E29F470F023E44"
@@ -1445,7 +1411,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest9.task_7244997443651945292.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest1E051F9FF87E7F6C.task.7244997443651945292.title}"
 					type: "item"
 				}
 				{
@@ -1454,13 +1420,12 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest9.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest1E051F9FF87E7F6C.title}"
 			x: -1.5d
 			y: -4.0d
 		}
 		{
 			dependencies: ["4402587B0EAC4EEC"]
-			description: ["{ftbquests.chapter.masterful_machinery.quest10.description1}"]
 			id: "76B341B45BB5DBB0"
 			rewards: [{
 				id: "7433E993F86550E8"
@@ -1519,7 +1484,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest10.task_7986744118150446109.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest76B341B45BB5DBB0.task.7986744118150446109.title}"
 					type: "item"
 				}
 				{
@@ -1572,7 +1537,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest10.task_5918425606735301400.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest76B341B45BB5DBB0.task.5918425606735301400.title}"
 					type: "item"
 				}
 				{
@@ -1605,7 +1570,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest10.task_1540570423460421171.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest76B341B45BB5DBB0.task.1540570423460421171.title}"
 					type: "item"
 				}
 				{
@@ -1658,17 +1623,16 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest10.task_6962039638426785239.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest76B341B45BB5DBB0.task.6962039638426785239.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest10.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest76B341B45BB5DBB0.title}"
 			x: 3.0d
 			y: 3.0d
 		}
 		{
 			dependencies: ["76B341B45BB5DBB0"]
-			description: ["{ftbquests.chapter.masterful_machinery.quest11.description1}"]
 			id: "2B2CEF4C08F11968"
 			rewards: [{
 				id: "20BC97DC6A00CC80"
@@ -1716,7 +1680,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest11.task_754069934949549306.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest2B2CEF4C08F11968.task.754069934949549306.title}"
 					type: "item"
 				}
 				{
@@ -1769,11 +1733,11 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest11.task_7254229453416606585.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest2B2CEF4C08F11968.task.7254229453416606585.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest11.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest2B2CEF4C08F11968.title}"
 			x: 3.88d
 			y: 3.88d
 		}
@@ -1782,11 +1746,7 @@
 				"4402587B0EAC4EEC"
 				"07CB0C4388DEBCA3"
 			]
-			description: [
-				"{ftbquests.chapter.masterful_machinery.quest12.description1}"
-				""
-				"{ftbquests.chapter.masterful_machinery.quest12.description2}"
-			]
+			description: [""]
 			id: "50F61B9BCC25618F"
 			rewards: [{
 				id: "63125DABE0327203"
@@ -1888,7 +1848,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest12.task_2408909923920260894.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest50F61B9BCC25618F.task.2408909923920260894.title}"
 					type: "item"
 				}
 				{
@@ -1925,7 +1885,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest12.task_4558487694986436997.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest50F61B9BCC25618F.task.4558487694986436997.title}"
 					type: "item"
 				}
 				{
@@ -1979,7 +1939,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest12.task_4682836474546514695.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest50F61B9BCC25618F.task.4682836474546514695.title}"
 					type: "item"
 				}
 				{
@@ -2013,22 +1973,19 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest12.task_1162296598317333526.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest50F61B9BCC25618F.task.1162296598317333526.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest12.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest50F61B9BCC25618F.title}"
 			x: -3.0d
 			y: 3.0d
 		}
 		{
 			dependencies: ["50F61B9BCC25618F"]
 			description: [
-				"{ftbquests.chapter.masterful_machinery.quest13.description1}"
 				""
-				"{ftbquests.chapter.masterful_machinery.quest13.description2}"
 				""
-				"{ftbquests.chapter.masterful_machinery.quest13.description3}"
 			]
 			id: "6A822759C2F21490"
 			rewards: [{
@@ -2106,7 +2063,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest13.task_5833668176492949445.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest6A822759C2F21490.task.5833668176492949445.title}"
 					type: "item"
 				}
 				{
@@ -2143,7 +2100,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest13.task_4286009458095470020.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest6A822759C2F21490.task.4286009458095470020.title}"
 					type: "item"
 				}
 				{
@@ -2197,17 +2154,16 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest13.task_7393782585098419271.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest6A822759C2F21490.task.7393782585098419271.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest13.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest6A822759C2F21490.title}"
 			x: -3.88d
 			y: 3.88d
 		}
 		{
 			dependencies: ["50F61B9BCC25618F"]
-			description: ["{ftbquests.chapter.masterful_machinery.quest14.description1}"]
 			id: "68505A4507846109"
 			rewards: [{
 				id: "32243AA156356065"
@@ -2287,7 +2243,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest14.task_1935864751678615153.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest68505A4507846109.task.1935864751678615153.title}"
 					type: "item"
 				}
 				{
@@ -2324,7 +2280,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest14.task_2872447221798877450.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest68505A4507846109.task.2872447221798877450.title}"
 					type: "item"
 				}
 				{
@@ -2378,17 +2334,16 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest14.task_6019282679908084068.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest68505A4507846109.task.6019282679908084068.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest14.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest68505A4507846109.title}"
 			x: -3.03d
 			y: 4.58d
 		}
 		{
 			dependencies: ["68505A4507846109"]
-			description: ["{ftbquests.chapter.masterful_machinery.quest15.description1}"]
 			id: "1F8A2B2DEF6BC924"
 			rewards: [{
 				id: "4D0D88A3B4FAE569"
@@ -2468,7 +2423,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest15.task_6010979299258136235.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest1F8A2B2DEF6BC924.task.6010979299258136235.title}"
 					type: "item"
 				}
 				{
@@ -2505,11 +2460,11 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest15.task_4442882857837728685.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest1F8A2B2DEF6BC924.task.4442882857837728685.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest15.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest1F8A2B2DEF6BC924.title}"
 			x: -4.77d
 			y: 4.77d
 		}
@@ -2518,7 +2473,6 @@
 				"4402587B0EAC4EEC"
 				"07CB0C4388DEBCA3"
 			]
-			description: ["{ftbquests.chapter.masterful_machinery.quest16.description1}"]
 			id: "3174B21A62F4B32C"
 			rewards: [{
 				id: "3FBB1DD3929DA0A3"
@@ -2616,7 +2570,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest16.task_6489611365137600660.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest3174B21A62F4B32C.task.6489611365137600660.title}"
 					type: "item"
 				}
 				{
@@ -2670,7 +2624,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest16.task_2356434845475497520.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest3174B21A62F4B32C.task.2356434845475497520.title}"
 					type: "item"
 				}
 				{
@@ -2708,17 +2662,16 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest16.task_192162108917689478.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest3174B21A62F4B32C.task.192162108917689478.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest16.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest3174B21A62F4B32C.title}"
 			x: -4.0d
 			y: 1.5d
 		}
 		{
 			dependencies: ["3174B21A62F4B32C"]
-			description: ["{ftbquests.chapter.masterful_machinery.quest17.description1}"]
 			id: "2AA1E6D577029E24"
 			rewards: [{
 				id: "7399A91B81C779C2"
@@ -2767,17 +2720,16 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest17.task_3733231164703773394.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest2AA1E6D577029E24.task.3733231164703773394.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest17.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest2AA1E6D577029E24.title}"
 			x: -5.17d
 			y: 1.94d
 		}
 		{
 			dependencies: ["2AA1E6D577029E24"]
-			description: ["{ftbquests.chapter.masterful_machinery.quest18.description1}"]
 			id: "17F974450AE9DDCA"
 			rewards: [{
 				id: "45F53E79544C73EC"
@@ -2790,13 +2742,12 @@
 				item: "voidminers:amethystine_block"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.masterful_machinery.quest18.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest17F974450AE9DDCA.title}"
 			x: -6.34d
 			y: 2.38d
 		}
 		{
 			dependencies: ["17F974450AE9DDCA"]
-			description: ["{ftbquests.chapter.masterful_machinery.quest19.description1}"]
 			id: "5E09629EAF13A7AC"
 			rewards: [{
 				id: "4887A3BD13E3C6F2"
@@ -2845,21 +2796,17 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest19.task_6173385576237717418.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest5E09629EAF13A7AC.task.6173385576237717418.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest19.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest5E09629EAF13A7AC.title}"
 			x: -7.51d
 			y: 2.82d
 		}
 		{
 			dependencies: ["4402587B0EAC4EEC"]
-			description: [
-				"{ftbquests.chapter.masterful_machinery.quest20.description1}"
-				""
-				"{ftbquests.chapter.masterful_machinery.quest20.description2}"
-			]
+			description: [""]
 			id: "30DE5CFF66D40BB8"
 			rewards: [{
 				id: "23ED6F071697C7B6"
@@ -2937,7 +2884,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest20.task_8055970172681082305.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest30DE5CFF66D40BB8.task.8055970172681082305.title}"
 					type: "item"
 				}
 				{
@@ -2990,7 +2937,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest20.task_5052524520934008561.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest30DE5CFF66D40BB8.task.5052524520934008561.title}"
 					type: "item"
 				}
 				{
@@ -3043,17 +2990,16 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest20.task_6835974485620141085.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest30DE5CFF66D40BB8.task.6835974485620141085.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest20.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest30DE5CFF66D40BB8.title}"
 			x: 1.5d
 			y: -4.0d
 		}
 		{
 			dependencies: ["30DE5CFF66D40BB8"]
-			description: ["{ftbquests.chapter.masterful_machinery.quest21.description1}"]
 			id: "74FD52F505EF73C8"
 			rewards: [{
 				id: "1BFE2A76BBADAA0E"
@@ -3129,7 +3075,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest21.task_8993443966019817438.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest74FD52F505EF73C8.task.8993443966019817438.title}"
 					type: "item"
 				}
 				{
@@ -3182,21 +3128,17 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest21.task_8746061356396761551.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest74FD52F505EF73C8.task.8746061356396761551.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest21.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest74FD52F505EF73C8.title}"
 			x: 1.94d
 			y: -5.17d
 		}
 		{
 			dependencies: ["4402587B0EAC4EEC"]
-			description: [
-				"{ftbquests.chapter.masterful_machinery.quest22.description1}"
-				""
-				"{ftbquests.chapter.masterful_machinery.quest22.description2}"
-			]
+			description: [""]
 			id: "38B38D416DA41D43"
 			rewards: [{
 				id: "4D59DA5421A33BCE"
@@ -3261,7 +3203,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest22.task_3259907218096778320.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest38B38D416DA41D43.task.3259907218096778320.title}"
 					type: "item"
 				}
 				{
@@ -3295,17 +3237,16 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest22.task_1867883006517838132.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest38B38D416DA41D43.task.1867883006517838132.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest22.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest38B38D416DA41D43.title}"
 			x: 1.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["38B38D416DA41D43"]
-			description: ["{ftbquests.chapter.masterful_machinery.quest23.description1}"]
 			id: "7BD3F442AC83151E"
 			rewards: [{
 				id: "5D38E2BD91A0F1C6"
@@ -3354,17 +3295,16 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest23.task_1772676448667973806.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest7BD3F442AC83151E.task.1772676448667973806.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest23.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest7BD3F442AC83151E.title}"
 			x: 1.94d
 			y: 5.17d
 		}
 		{
 			dependencies: ["7BD3F442AC83151E"]
-			description: ["{ftbquests.chapter.masterful_machinery.quest24.description1}"]
 			id: "27EAC836DDE0A136"
 			rewards: [{
 				id: "79D7BB249388D5AD"
@@ -3415,11 +3355,11 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest24.task_8140302484480072809.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest27EAC836DDE0A136.task.8140302484480072809.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest24.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest27EAC836DDE0A136.title}"
 			x: 2.38d
 			y: 6.34d
 		}
@@ -3428,11 +3368,7 @@
 				"4402587B0EAC4EEC"
 				"586C269FAAC6D0AB"
 			]
-			description: [
-				"{ftbquests.chapter.masterful_machinery.quest25.description1}"
-				""
-				"{ftbquests.chapter.masterful_machinery.quest25.description2}"
-			]
+			description: [""]
 			id: "537E288F211B3167"
 			rewards: [
 				{
@@ -3567,7 +3503,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest25.task_4459314132312455306.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest537E288F211B3167.task.4459314132312455306.title}"
 					type: "item"
 				}
 				{
@@ -3605,7 +3541,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest25.task_6982254759346373458.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest537E288F211B3167.task.6982254759346373458.title}"
 					type: "item"
 				}
 				{
@@ -3659,17 +3595,16 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest25.task_5852138291751944166.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest537E288F211B3167.task.5852138291751944166.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest25.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest537E288F211B3167.title}"
 			x: 0.0d
 			y: -4.0d
 		}
 		{
 			dependencies: ["537E288F211B3167"]
-			description: ["{ftbquests.chapter.masterful_machinery.quest26.description1}"]
 			id: "5A68F0FBEB12F839"
 			rewards: [{
 				id: "4255F1B4E2E67DD8"
@@ -3691,7 +3626,7 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest26.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest5A68F0FBEB12F839.title}"
 			x: 0.0d
 			y: -5.25d
 		}
@@ -3701,11 +3636,8 @@
 				"7A822E0A7F810F44"
 			]
 			description: [
-				"{ftbquests.chapter.masterful_machinery.quest27.description1}"
 				""
-				"{ftbquests.chapter.masterful_machinery.quest27.description2}"
 				""
-				"{ftbquests.chapter.masterful_machinery.quest27.description3}"
 			]
 			id: "75229C9000F5B3AB"
 			rewards: [{
@@ -3794,7 +3726,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest27.task_4060707694732741980.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest75229C9000F5B3AB.task.4060707694732741980.title}"
 					type: "item"
 				}
 				{
@@ -3828,7 +3760,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest27.task_8388272417005116937.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest75229C9000F5B3AB.task.8388272417005116937.title}"
 					type: "item"
 				}
 				{
@@ -3866,7 +3798,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest27.task_9076053514062526508.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest75229C9000F5B3AB.task.9076053514062526508.title}"
 					type: "item"
 				}
 				{
@@ -3919,26 +3851,21 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest27.task_9040065541158102407.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest75229C9000F5B3AB.task.9040065541158102407.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest27.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest75229C9000F5B3AB.title}"
 			x: 4.0d
 			y: -1.5d
 		}
 		{
 			dependencies: ["4402587B0EAC4EEC"]
 			description: [
-				"{ftbquests.chapter.masterful_machinery.quest28.description1}"
 				""
-				"{ftbquests.chapter.masterful_machinery.quest28.description2}"
 				""
-				"{ftbquests.chapter.masterful_machinery.quest28.description3}"
 				""
-				"{ftbquests.chapter.masterful_machinery.quest28.description4}"
 				""
-				"{ftbquests.chapter.masterful_machinery.quest28.description5}"
 			]
 			id: "244180B3CF50DBD7"
 			rewards: [{
@@ -4018,7 +3945,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest28.task_8275673614446352509.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest244180B3CF50DBD7.task.8275673614446352509.title}"
 					type: "item"
 				}
 				{
@@ -4056,7 +3983,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest28.task_5395364589787167274.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest244180B3CF50DBD7.task.5395364589787167274.title}"
 					type: "item"
 				}
 				{
@@ -4109,7 +4036,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest28.task_4424713575353631355.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest244180B3CF50DBD7.task.4424713575353631355.title}"
 					type: "item"
 				}
 				{
@@ -4162,21 +4089,17 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest28.task_4601767132213178606.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest244180B3CF50DBD7.task.4601767132213178606.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest28.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest244180B3CF50DBD7.title}"
 			x: -1.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["244180B3CF50DBD7"]
-			description: [
-				"{ftbquests.chapter.masterful_machinery.quest29.description1}"
-				""
-				"{ftbquests.chapter.masterful_machinery.quest29.description2}"
-			]
+			description: [""]
 			id: "1B84D976F6DC4535"
 			rewards: [{
 				id: "3F4B4159BF720CA6"
@@ -4267,7 +4190,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest29.task_9101855893634253358.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest1B84D976F6DC4535.task.9101855893634253358.title}"
 					type: "item"
 				}
 				{
@@ -4320,21 +4243,17 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest29.task_4290297201832258070.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest1B84D976F6DC4535.task.4290297201832258070.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest29.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest1B84D976F6DC4535.title}"
 			x: -1.94d
 			y: 5.17d
 		}
 		{
 			dependencies: ["1B84D976F6DC4535"]
-			description: [
-				"{ftbquests.chapter.masterful_machinery.quest30.description1}"
-				""
-				"{ftbquests.chapter.masterful_machinery.quest30.description2}"
-			]
+			description: [""]
 			id: "45D9916070E1980F"
 			rewards: [{
 				id: "42B9FE3D48C66C56"
@@ -4390,17 +4309,13 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest30.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest45D9916070E1980F.title}"
 			x: -2.38d
 			y: 6.34d
 		}
 		{
 			dependencies: ["45D9916070E1980F"]
-			description: [
-				"{ftbquests.chapter.masterful_machinery.quest31.description1}"
-				""
-				"{ftbquests.chapter.masterful_machinery.quest31.description2}"
-			]
+			description: [""]
 			id: "1DC6EF989D6A594B"
 			rewards: [{
 				id: "1B6FFAFFF188711C"
@@ -4482,7 +4397,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest31.task_371726008310119652.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest1DC6EF989D6A594B.task.371726008310119652.title}"
 					type: "item"
 				}
 				{
@@ -4536,21 +4451,17 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest31.task_1956545606104731614.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest1DC6EF989D6A594B.task.1956545606104731614.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest31.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest1DC6EF989D6A594B.title}"
 			x: -2.82d
 			y: 7.51d
 		}
 		{
 			dependencies: ["4402587B0EAC4EEC"]
-			description: [
-				"{ftbquests.chapter.masterful_machinery.quest32.description1}"
-				""
-				"{ftbquests.chapter.masterful_machinery.quest32.description2}"
-			]
+			description: [""]
 			id: "49F7A2C0AB76A359"
 			rewards: [{
 				id: "04B580A8ABABB403"
@@ -4650,7 +4561,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest32.task_3983977383347841361.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest49F7A2C0AB76A359.task.3983977383347841361.title}"
 					type: "item"
 				}
 				{
@@ -4703,17 +4614,16 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest32.task_4981244275737940919.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest49F7A2C0AB76A359.task.4981244275737940919.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest32.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest49F7A2C0AB76A359.title}"
 			x: 3.0d
 			y: -3.0d
 		}
 		{
 			dependencies: ["4402587B0EAC4EEC"]
-			description: ["{ftbquests.chapter.masterful_machinery.quest33.description1}"]
 			id: "4BD5CD621782DFB8"
 			rewards: [{
 				id: "3CAC0D2EEA1538C3"
@@ -4836,7 +4746,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest33.task_2791785029746276629.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest4BD5CD621782DFB8.task.2791785029746276629.title}"
 					type: "item"
 				}
 				{
@@ -4870,7 +4780,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest33.task_7853410904155477861.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest4BD5CD621782DFB8.task.7853410904155477861.title}"
 					type: "item"
 				}
 				{
@@ -4924,19 +4834,16 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest33.task_8047989276279454302.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest4BD5CD621782DFB8.task.8047989276279454302.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest33.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest4BD5CD621782DFB8.title}"
 			x: 4.0d
 			y: 0.0d
 		}
 		{
-			description: [
-				"{ftbquests.chapter.masterful_machinery.quest34.description1}"
-				""
-			]
+			description: [""]
 			id: "7721ABD591D762C6"
 			invisible: true
 			optional: true
@@ -4944,13 +4851,12 @@
 				id: "0A182847E1718BB1"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.masterful_machinery.quest34.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest7721ABD591D762C6.title}"
 			x: 1.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["4402587B0EAC4EEC"]
-			description: ["{ftbquests.chapter.masterful_machinery.quest35.description1}"]
 			id: "1451DABE6CCAC3AD"
 			rewards: [{
 				id: "2E4A11590F5ED49A"
@@ -5077,7 +4983,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest35.task_4889807296641230891.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest1451DABE6CCAC3AD.task.4889807296641230891.title}"
 					type: "item"
 				}
 				{
@@ -5130,11 +5036,11 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest35.task_7594190132828208666.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest1451DABE6CCAC3AD.task.7594190132828208666.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest35.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest1451DABE6CCAC3AD.title}"
 			x: -4.0d
 			y: 0.0d
 		}
@@ -5188,7 +5094,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest36.task_5531497604096651032.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest30DD7FB3E1B98952.task.5531497604096651032.title}"
 					type: "item"
 				}
 				{
@@ -5241,7 +5147,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest36.task_9039835306781436102.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest30DD7FB3E1B98952.task.9039835306781436102.title}"
 					type: "item"
 				}
 				{
@@ -5294,7 +5200,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest36.task_72724061960197319.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest30DD7FB3E1B98952.task.72724061960197319.title}"
 					type: "item"
 				}
 				{
@@ -5327,7 +5233,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest36.task_1551329621726502504.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest30DD7FB3E1B98952.task.1551329621726502504.title}"
 					type: "item"
 				}
 				{
@@ -5360,11 +5266,11 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.masterful_machinery.quest36.task_5185878885268496755.title}"
+					title: "{ftbquests.chapter.masterful_machinery.quest30DD7FB3E1B98952.task.5185878885268496755.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.masterful_machinery.quest36.title}"
+			title: "{ftbquests.chapter.masterful_machinery.quest30DD7FB3E1B98952.title}"
 			x: 0.0d
 			y: -1.5d
 		}

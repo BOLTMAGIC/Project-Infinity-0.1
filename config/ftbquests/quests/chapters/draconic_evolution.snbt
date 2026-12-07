@@ -28,7 +28,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["The foundation of your journey to godhood. Smelted from Draconium Dust, this metal is highly conductive and capable of holding massive amounts of energy. You will need thousands of these, so start mining."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest6108516C1DCC0791.description1}"]
 			id: "6108516C1DCC0791"
 			rewards: [
 				{
@@ -55,7 +55,7 @@
 		{
 			dependencies: ["6108516C1DCC0791"]
 			dependency_requirement: "one_completed"
-			description: ["The baseline processing unit for Draconic technology. Crafted by infusing Draconium with gold and redstone, this core is required to build your first machines and basic power transfer systems."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest153621F4EDB2B28A.description1}"]
 			hide_dependency_lines: false
 			id: "153621F4EDB2B28A"
 			rewards: [{
@@ -75,7 +75,7 @@
 		}
 		{
 			dependencies: ["153621F4EDB2B28A"]
-			description: ["Conventional crafting has reached its limits. Use this core to fuse materials together with raw energy and create things that should not be possible."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest1E22CBAE8B9A42F1.description1}"]
 			id: "1E22CBAE8B9A42F1"
 			rewards: [{
 				count: 2
@@ -94,7 +94,7 @@
 		}
 		{
 			dependencies: ["542A4800E4E6A937"]
-			description: ["The basic injectors can no longer supply enough power for what you are attempting. Upgrade your setup and unlock more demanding fusion recipes."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest7BCC894DA5269252.description1}"]
 			id: "7BCC894DA5269252"
 			rewards: [
 				{
@@ -120,7 +120,7 @@
 		}
 		{
 			dependencies: ["1E22CBAE8B9A42F1"]
-			description: ["Fusion requires more than a core. These injectors provide the ingredients and energy needed to perform the first level of advanced crafting. "]
+			description: ["{ftbquests.chapter.draconic_evolution.quest542A4800E4E6A937.description1}"]
 			id: "542A4800E4E6A937"
 			rewards: [
 				{
@@ -147,7 +147,7 @@
 		}
 		{
 			dependencies: ["7BCC894DA5269252"]
-			description: ["The energy requirements are climbing rapidly. These injectors allow your Fusion Crafting setup to handle the next generation of Draconic creations."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest3AE7FE6B1A238DF8.description1}"]
 			id: "3AE7FE6B1A238DF8"
 			rewards: [
 				{
@@ -190,7 +190,7 @@
 		}
 		{
 			dependencies: ["7BCC894DA5269252"]
-			description: ["The advanced processing unit required for Draconic-tier technology. Forged using Awakened Draconium, this core handles the massive energy flow necessary to craft and operate high-tier armor, weapons, and complex multiblock components."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest42E8EC183C11489.description1}"]
 			id: "042E8EC183C11489"
 			rewards: [{
 				id: "59ADA90A5A7B0384"
@@ -207,7 +207,7 @@
 		}
 		{
 			dependencies: ["7BCC894DA5269252"]
-			description: ["Say goodbye to messy cables. These crystals allow you to beam millions of FE across your base instantly."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest49359AC1456F9444.description1}"]
 			id: "49359AC1456F9444"
 			rewards: [{
 				id: "239F0EF8DA0F5805"
@@ -224,7 +224,7 @@
 		}
 		{
 			dependencies: ["3AE7FE6B1A238DF8"]
-			description: ["The absolute pinnacle of Draconic crafting components. Infused with the highly unstable power of Chaos Shards harvested from the Chaos Guardian, this core is strictly required to build end-game Chaotic machinery and equipment."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest5B1393A4C5B646AE.description1}"]
 			id: "5B1393A4C5B646AE"
 			rewards: [
 				{
@@ -249,7 +249,7 @@
 		}
 		{
 			dependencies: ["3AE7FE6B1A238DF8"]
-			description: ["Say goodbye to messy cables. These crystals allow you to beam millions of FE across your base instantly."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest26E206C0706BD820.description1}"]
 			id: "26E206C0706BD820"
 			rewards: [{
 				id: "0BAFAA31D0F3C4F4"
@@ -266,7 +266,7 @@
 		}
 		{
 			dependencies: ["3AE7FE6B1A238DF8"]
-			description: ["You have reached the final tier of Fusion Crafting. At this level, the amount of energy involved is almost absurd."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest55F66076BD2DD956.description1}"]
 			id: "55F66076BD2DD956"
 			rewards: [
 				{
@@ -290,7 +290,7 @@
 			y: -7.5d
 		}
 		{
-			description: ["Once you have beaten the ender dragon, you can go on your journey to find the Chaos Guardian. It can be found every 10000th block."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest562790AC54FCC85A.description1}"]
 			id: "562790AC54FCC85A"
 			rewards: [{
 				id: "4BCAF5246B7724AB"
@@ -309,20 +309,20 @@
 		{
 			dependencies: ["562790AC54FCC85A"]
 			description: [
-				"Every 10.000 blocks in the same direction"
-				"X: 10.000     Z: 0"
-				"X: -10.000   Z: 0"
-				"X: 0           Z: 10.000"
-				"X: 0           Z: -10.000"
-				"X: 10.000     Z: 10.000"
-				"X: -10.000   Z: -10.000"
-				"X: 20.000     Z: 0"
-				"X: -20.000   Z: 0"
-				"X: 0           Z: 20.000"
-				"X: 0           Z: -20.000"
-				"X: 20.000     Z: 20.000"
-				"X: -20.000   Z: -20.000"
-				"..."
+				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description1}"
+				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description2}"
+				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description3}"
+				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description4}"
+				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description5}"
+				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description6}"
+				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description7}"
+				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description8}"
+				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description9}"
+				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description10}"
+				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description11}"
+				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description12}"
+				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description13}"
+				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description14}"
 			]
 			icon: "minecraft:end_crystal"
 			id: "6239359A3F52851C"
@@ -341,7 +341,7 @@
 			size: 1.75d
 			tasks: [{
 				id: "736C625FF37930E7"
-				title: "Find The Chaos Guardian"
+				title: "{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.task.8317130776092684519.title}"
 				type: "checkmark"
 			}]
 			x: 7.25d
@@ -349,7 +349,7 @@
 		}
 		{
 			dependencies: ["6239359A3F52851C"]
-			description: ["Congratulation. You have beaten one of the most powerful bosses in the entire game"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest27742192512DF2D4.description1}"]
 			icon: {
 				Count: 1
 				id: "hostilenetworks:data_model"
@@ -385,8 +385,8 @@
 		{
 			dependencies: ["27742192512DF2D4"]
 			description: [
-				"With the Chaos Shards, you can make end game items from this mod, and later on, it will be required for the ME Creative Cell as well."
-				"Break the crystal in the middle with a VANILLA pickaxe. Dont use paxels. Dont use any modded tools. "
+				"{ftbquests.chapter.draconic_evolution.quest7980F1699C36C6AF.description1}"
+				"{ftbquests.chapter.draconic_evolution.quest7980F1699C36C6AF.description2}"
 			]
 			id: "7980F1699C36C6AF"
 			rewards: [
@@ -415,7 +415,7 @@
 				"4EA04B67CF7776B5"
 				"33EF9B9431CDB72E"
 			]
-			description: ["A multi-block structure capable of storing unimaginable amounts of power. You will need to construct the core and surround it with stabilizers. Upgrade its tier to increase its capacity into the trillions."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest6EB0B4666703605B.description1}"]
 			id: "6EB0B4666703605B"
 			rewards: [{
 				id: "47089B45FA8D49D5"
@@ -432,7 +432,7 @@
 			y: -15.5d
 		}
 		{
-			description: ["Storing a few million units of energy is no longer impressive. Construct an Energy Core and begin building a power reserve worthy of Draconic technology."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest4EA04B67CF7776B5.description1}"]
 			id: "4EA04B67CF7776B5"
 			rewards: [{
 				id: "7215B899B9DC7936"
@@ -448,7 +448,7 @@
 			y: -16.5d
 		}
 		{
-			description: ["Connecting an Energy Core to the outside world requires precision. These pylons provide the bridge between your storage system and your machines."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest33EF9B9431CDB72E.description1}"]
 			id: "33EF9B9431CDB72E"
 			rewards: [{
 				id: "4CA9BED4A135ACB6"
@@ -465,7 +465,7 @@
 		}
 		{
 			dependencies: ["153621F4EDB2B28A"]
-			description: ["A significant step up in processing power. Infused with Nether Stars, the Wyvern Core handles the immense energy throughput required to break into mid-tier Draconic Evolution technology."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest12673AD748A45608.description1}"]
 			id: "12673AD748A45608"
 			rewards: [
 				{
@@ -491,11 +491,11 @@
 		}
 		{
 			description: [
-				"Quest made from the work of:"
-				"- Valco"
-				"- Zeteeny"
+				"{ftbquests.chapter.draconic_evolution.quest2DECAA076C75E4CC.description1}"
+				"{ftbquests.chapter.draconic_evolution.quest2DECAA076C75E4CC.description2}"
+				"{ftbquests.chapter.draconic_evolution.quest2DECAA076C75E4CC.description3}"
 				""
-				"Thanks a lot!"
+				"{ftbquests.chapter.draconic_evolution.quest2DECAA076C75E4CC.description4}"
 			]
 			id: "2DECAA076C75E4CC"
 			optional: true
@@ -505,75 +505,75 @@
 				type: "item"
 			}]
 			secret: true
-			subtitle: "Thank you a lot!"
+			subtitle: "{ftbquests.chapter.draconic_evolution.quest2DECAA076C75E4CC.subtitle}"
 			tasks: [{
 				id: "677A4E0F1CC53E11"
-				title: "Credits"
+				title: "{ftbquests.chapter.draconic_evolution.quest2DECAA076C75E4CC.task.7456357959879441937.title}"
 				type: "checkmark"
 			}]
-			title: "Credits"
+			title: "{ftbquests.chapter.draconic_evolution.quest2DECAA076C75E4CC.title}"
 			x: -14.5d
 			y: -6.5d
 		}
 		{
 			dependencies: ["6EB0B4666703605B"]
 			description: [
-				"&aTier 1&r"
-				"&b4 Energy Core Stabilizers&r"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description1}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description2}"
 				""
-				"FE storage - &645.5 Millions&r"
-				"-"
-				"&aTier 2&r"
-				"&b4 Energy Core Stabilizers&r"
-				"&56 Draconium Blocks&r"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description3}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description4}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description5}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description6}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description7}"
 				""
-				"FE storage - &6273 Millions&r"
-				"-"
-				"&aTier 3&r"
-				"&b4 Energy Core Stabilizers&r"
-				"&526 Draconium Blocks&r"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description8}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description9}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description10}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description11}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description12}"
 				""
-				"FE storage - &61.64 Billions&r"
-				"-"
-				"&aTier 4&r"
-				"&b4 Energy Core Stabilizers&r"
-				"&554 Draconium Blocks&r"
-				"&426 Blocks of Redstone&r"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description13}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description14}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description15}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description16}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description17}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description18}"
 				""
-				"FE storage - &69.88 Billions&r"
-				"-"
-				"&aTier 5&r"
-				"&b36 Energy Core Stabilizers&r"
-				"&590 Draconium Blocks&r"
-				"&480 Blocks of Redstone&r"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description19}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description20}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description21}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description22}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description23}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description24}"
 				""
-				"FE storage - &659.3 Billions&r"
-				"-"
-				"&aTier 6&r"
-				"&b36 Energy Core Stabilizers&r"
-				"&5150 Draconium Blocks&r"
-				"&4178 Blocks of Redstone&r"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description25}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description26}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description27}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description28}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description29}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description30}"
 				""
-				"FE storage - &6356 Billions&r"
-				"-"
-				"&aTier 7&r"
-				"&b36 Energy Core Stabilizers&r"
-				"&5210 Draconium Blocks&r"
-				"&4328 Blocks of Redstone&r"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description31}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description32}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description33}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description34}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description35}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description36}"
 				""
-				"FE storage - &62.14 Trillions&r"
-				"-"
-				"&aTier 8&r"
-				"&b36 Energy Core Stabilizers&r"
-				"&5786 Draconium Blocks&r"
-				"&4378 Awakened Draconium Blocks&r"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description37}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description38}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description39}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description40}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description41}"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description42}"
 				""
-				"FE storage - &6∞&r"
+				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description43}"
 			]
 			id: "0325F35E6E9D78B3"
 			tasks: [{
 				id: "771E687FB890CC24"
-				title: "Info"
+				title: "{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.task.8583412837581376548.title}"
 				type: "checkmark"
 			}]
 			x: -1.5d
@@ -581,7 +581,7 @@
 		}
 		{
 			dependencies: ["77CDCC4872475ACF"]
-			description: ["Upgrades for your armor / weapons / tools."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest1EDA6F4CDEB4C173.description1}"]
 			id: "1EDA6F4CDEB4C173"
 			rewards: [{
 				id: "0D1B6E4A97A28B40"
@@ -666,16 +666,16 @@
 						]
 					}
 				}
-				title: "Any Wyvern Module"
+				title: "{ftbquests.chapter.draconic_evolution.quest1EDA6F4CDEB4C173.task.4834866832364260726.title}"
 				type: "item"
 			}]
-			title: "Wyvern Modules"
+			title: "{ftbquests.chapter.draconic_evolution.quest1EDA6F4CDEB4C173.title}"
 			x: -5.0d
 			y: -13.5d
 		}
 		{
 			dependencies: ["739593C975C2A6C9"]
-			description: ["Better upgrades for your armor / weapons / tools."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest6F9F04C5294E93B8.description1}"]
 			id: "6F9F04C5294E93B8"
 			rewards: [{
 				id: "16FE4630912E0968"
@@ -760,16 +760,16 @@
 						]
 					}
 				}
-				title: "Any Draconic Module"
+				title: "{ftbquests.chapter.draconic_evolution.quest6F9F04C5294E93B8.task.3982337934223667467.title}"
 				type: "item"
 			}]
-			title: "Draconic Modules"
+			title: "{ftbquests.chapter.draconic_evolution.quest6F9F04C5294E93B8.title}"
 			x: -1.5d
 			y: -1.5d
 		}
 		{
 			dependencies: ["63610BE6DDE69302"]
-			description: ["Best upgrades for your armor / weapons / tools."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest2C111D02347B883D.description1}"]
 			id: "2C111D02347B883D"
 			rewards: [{
 				id: "06E52D602A402B47"
@@ -850,10 +850,10 @@
 						]
 					}
 				}
-				title: "Any Chaotic Module"
+				title: "{ftbquests.chapter.draconic_evolution.quest2C111D02347B883D.task.2944636316017987859.title}"
 				type: "item"
 			}]
-			title: "Chaotic Modules"
+			title: "{ftbquests.chapter.draconic_evolution.quest2C111D02347B883D.title}"
 			x: 2.0d
 			y: -13.5d
 		}
@@ -978,9 +978,9 @@
 		{
 			dependencies: ["77CDCC4872475ACF"]
 			description: [
-				"Draconic evolution chestplates are unique. All tiers of them can be equipped as a normal chest plate, but they can also be equipped as a curio, allowing you to fully equip any other preferred armor set without conflict."
+				"{ftbquests.chapter.draconic_evolution.questFCD179212ABFA53.description1}"
 				""
-				"After crafting, this won't do anything at all. First, you'll need to make some modules for it. At minimum, an energy module is required, but the rest is completely up to you. Higher tiers of chestplates and tools give you larger module grids to slot upgrade modules."
+				"{ftbquests.chapter.draconic_evolution.questFCD179212ABFA53.description2}"
 			]
 			id: "0FCD179212ABFA53"
 			rewards: [{
@@ -988,7 +988,7 @@
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
-			subtitle: "Armor, but also a curio?"
+			subtitle: "{ftbquests.chapter.draconic_evolution.questFCD179212ABFA53.subtitle}"
 			tasks: [{
 				id: "6E6F1F1D4E4201E4"
 				item: {
@@ -1055,7 +1055,7 @@
 		}
 		{
 			dependencies: ["77CDCC4872475ACF"]
-			description: ["A handheld battery which can discharge faster than most wireless charging methods generally allow (e.g. Flux Networks). Useful in drawn out boss fights when your armor isn't recharging quickly enough from wireless charging alone."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest9A2F7B5F12C6BD2.description1}"]
 			id: "09A2F7B5F12C6BD2"
 			rewards: [{
 				id: "3134418DEA51261B"
@@ -1109,9 +1109,9 @@
 		{
 			dependencies: ["7BCC894DA5269252"]
 			description: [
-				"Wyvern gear is a massive leap over standard Diamond or Netherite."
-				"It is powered by Forge Energy (FE) and boasts modular upgradeability."
-				"As long as it has power, it will vastly outperform vanilla equipment."
+				"{ftbquests.chapter.draconic_evolution.quest77CDCC4872475ACF.description1}"
+				"{ftbquests.chapter.draconic_evolution.quest77CDCC4872475ACF.description2}"
+				"{ftbquests.chapter.draconic_evolution.quest77CDCC4872475ACF.description3}"
 			]
 			id: "77CDCC4872475ACF"
 			rewards: [{
@@ -1130,13 +1130,13 @@
 		{
 			dependencies: ["77CDCC4872475ACF"]
 			description: [
-				"A simple curio accessory that gives a few extra module slots. Still requires an energy module. Allows you to slot that one last upgrade that wouldn't fit on your chestplate."
+				"{ftbquests.chapter.draconic_evolution.questFA6AA2C14DF1FD9.description1}"
 				""
-				"It carry undying, feeding and night vision modules."
+				"{ftbquests.chapter.draconic_evolution.questFA6AA2C14DF1FD9.description2}"
 				""
-				"&4WARNING:&r"
+				"{ftbquests.chapter.draconic_evolution.questFA6AA2C14DF1FD9.description3}"
 				""
-				"When you want to place your necklaces in your Curio slot be sure your Draconic Evolution Chestpiece is IN the curio body slot. NOT the Universal slot. Otherwise the chestpiece will not work."
+				"{ftbquests.chapter.draconic_evolution.questFA6AA2C14DF1FD9.description4}"
 			]
 			id: "0FA6AA2C14DF1FD9"
 			rewards: [{
@@ -1296,14 +1296,14 @@
 				"40B6741CC3F2ACA8"
 				"389BE2EFFEB6E21E"
 			]
-			description: ["An all-in-one mining tool and weapon. Won't do anything on its own, but once upgraded with modules, can replace an entire hotbar's worth of tools. Plus it looks neat."]
+			description: ["{ftbquests.chapter.draconic_evolution.questB1B6A8639C7BC1F.description1}"]
 			id: "0B1B6A8639C7BC1F"
 			rewards: [{
 				id: "2F9EA41D702AE9C5"
 				item: "kubejs:infused_coin"
 				type: "item"
 			}]
-			subtitle: "A (very) sharp toothpick"
+			subtitle: "{ftbquests.chapter.draconic_evolution.questB1B6A8639C7BC1F.subtitle}"
 			tasks: [{
 				id: "23F3790C0575EB7F"
 				item: {
@@ -1339,7 +1339,7 @@
 		}
 		{
 			dependencies: ["739593C975C2A6C9"]
-			description: ["An upgraded version of the Wyvern chestplate with a much larger module grid to work with, allowing you to slot many more upgrades. "]
+			description: ["{ftbquests.chapter.draconic_evolution.quest6A5A891B28B2CAD7.description1}"]
 			id: "6A5A891B28B2CAD7"
 			rewards: [{
 				id: "0347B1724C5105ED"
@@ -1412,7 +1412,7 @@
 		}
 		{
 			dependencies: ["739593C975C2A6C9"]
-			description: ["A massive upgrade to your personal power storage. This capacitor holds vastly more FE than the Wyvern variant, ensuring your energy-hungry Draconic-tier shields and tools do not run dry during extended combat or mining sessions."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest3731724352D90B4E.description1}"]
 			id: "3731724352D90B4E"
 			rewards: [{
 				id: "0E501B33529DDC00"
@@ -1466,9 +1466,9 @@
 		{
 			dependencies: ["3AE7FE6B1A238DF8"]
 			description: [
-				"The armor of gods."
-				"Draconic gear provides an energy-based shield that grants near-invulnerability, provided your power reserves hold out."
-				"The tools offer immense area-of-effect mining capabilities."
+				"{ftbquests.chapter.draconic_evolution.quest739593C975C2A6C9.description1}"
+				"{ftbquests.chapter.draconic_evolution.quest739593C975C2A6C9.description2}"
+				"{ftbquests.chapter.draconic_evolution.quest739593C975C2A6C9.description3}"
 			]
 			id: "739593C975C2A6C9"
 			rewards: [{
@@ -1641,9 +1641,9 @@
 		{
 			dependencies: ["55F66076BD2DD956"]
 			description: [
-				"The ultimate end-game equipment."
-				"Forged with Chaos Shards, this gear makes you effectively immortal and deals catastrophic damage."
-				"Managing its monstrous energy consumption is your only real challenge."
+				"{ftbquests.chapter.draconic_evolution.quest63610BE6DDE69302.description1}"
+				"{ftbquests.chapter.draconic_evolution.quest63610BE6DDE69302.description2}"
+				"{ftbquests.chapter.draconic_evolution.quest63610BE6DDE69302.description3}"
 			]
 			id: "63610BE6DDE69302"
 			rewards: [{
@@ -1661,7 +1661,7 @@
 		}
 		{
 			dependencies: ["63610BE6DDE69302"]
-			description: ["An even further upgraded chestplate, with an enormous module grid to work with."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest3DF0FF5A2CE8945F.description1}"]
 			id: "3DF0FF5A2CE8945F"
 			rewards: [{
 				id: "57F99DF2F7498F25"
@@ -1734,7 +1734,7 @@
 		}
 		{
 			dependencies: ["63610BE6DDE69302"]
-			description: ["The ultimate portable energy reserve. Storing an astronomical amount of power, this capacitor is virtually mandatory for sustaining the immense, continuous energy drain of end-game Chaotic-tier armor and weapons."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest11CA3EA4A4D97478.description1}"]
 			id: "11CA3EA4A4D97478"
 			rewards: [{
 				id: "44EB88B2B24512EE"
@@ -1797,7 +1797,7 @@
 				item: "kubejs:ascended_coin"
 				type: "item"
 			}]
-			subtitle: "The sharpest of toothpicks"
+			subtitle: "{ftbquests.chapter.draconic_evolution.quest572DC806D324FFF2.subtitle}"
 			tasks: [{
 				id: "75E0F5BEBC35B69A"
 				item: {
@@ -1869,14 +1869,14 @@
 		}
 		{
 			dependencies: ["1A54418B01D96CC2"]
-			description: ["Dislocators are simple. Right click to bind it to your current location, and then reactivate it to return to that location at any time. Useful to get home in a pinch."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest53CD5CCAA0A07A0E.description1}"]
 			id: "53CD5CCAA0A07A0E"
 			rewards: [{
 				id: "67DE2C2B6D797D5D"
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
-			subtitle: "Better than an ender pearl"
+			subtitle: "{ftbquests.chapter.draconic_evolution.quest53CD5CCAA0A07A0E.subtitle}"
 			tasks: [{
 				id: "1A0708C3027B11A6"
 				item: {
@@ -1899,7 +1899,7 @@
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
-			subtitle: "The ultimate magnet"
+			subtitle: "{ftbquests.chapter.draconic_evolution.quest517638D4FB2A0657.subtitle}"
 			tasks: [{
 				id: "6C3C3DF197BE5236"
 				item: "draconicevolution:magnet"
@@ -1916,7 +1916,7 @@
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
-			subtitle: "An even more ultimate magnet"
+			subtitle: "{ftbquests.chapter.draconic_evolution.quest2C6FA84043ABDFFD.subtitle}"
 			tasks: [{
 				id: "14144CAC8DDFE397"
 				item: "draconicevolution:advanced_magnet"
@@ -1927,14 +1927,14 @@
 		}
 		{
 			dependencies: ["53CD5CCAA0A07A0E"]
-			description: ["Quite possibly one of the most game-warping items in the history of modded minecraft, for the simple fact that it allows you to set an unlimited number of homes or warps. Charge it with ender pearls (up to 1024 at a time), and teleport freely between any number of set coordinates, even across dimensions. "]
+			description: ["{ftbquests.chapter.draconic_evolution.quest5291F3F69D71F500.description1}"]
 			id: "5291F3F69D71F500"
 			rewards: [{
 				id: "2E21F92287CD85D0"
 				item: "kubejs:infused_coin"
 				type: "item"
 			}]
-			subtitle: "Literally game changing"
+			subtitle: "{ftbquests.chapter.draconic_evolution.quest5291F3F69D71F500.subtitle}"
 			tasks: [{
 				id: "4AF29E3D3CA22D17"
 				item: {
@@ -1950,9 +1950,9 @@
 		{
 			dependencies: ["53CD5CCAA0A07A0E"]
 			description: [
-				"The dislocator can do some funny stuff when slotted into a receptacle. Create a portal of virtually any size and shape with draconium infused obsidian, and place a portal receptacle in the shape, and suddenly, you have a portal that links directly to the bound coordinates of your dislocator."
+				"{ftbquests.chapter.draconic_evolution.quest72927B42E4669981.description1}"
 				""
-				"This can be used in a variety of ways, but one of the most common is for mob farms. Teleporting mobs to a specific location away from the spawner allows the spawner to continue to produce mobs without hitting its entity limit."
+				"{ftbquests.chapter.draconic_evolution.quest72927B42E4669981.description2}"
 			]
 			id: "72927B42E4669981"
 			rewards: [{
@@ -1960,7 +1960,7 @@
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
-			subtitle: "Now we're portin' with thinkles"
+			subtitle: "{ftbquests.chapter.draconic_evolution.quest72927B42E4669981.subtitle}"
 			tasks: [
 				{
 					id: "7DCD33D9FB048BAF"
@@ -1974,7 +1974,7 @@
 					type: "item"
 				}
 			]
-			title: "Dislocator Portals"
+			title: "{ftbquests.chapter.draconic_evolution.quest72927B42E4669981.title}"
 			x: -8.5d
 			y: -14.5d
 		}
@@ -1983,19 +1983,19 @@
 			id: "1A54418B01D96CC2"
 			tasks: [{
 				id: "039CA046496CFB31"
-				title: "Useful items"
+				title: "{ftbquests.chapter.draconic_evolution.quest1A54418B01D96CC2.task.260259102220679985.title}"
 				type: "checkmark"
 			}]
-			title: "Useful items and gadgets"
+			title: "{ftbquests.chapter.draconic_evolution.quest1A54418B01D96CC2.title}"
 			x: -11.0d
 			y: -11.5d
 		}
 		{
 			dependencies: ["1A54418B01D96CC2"]
 			description: [
-				"The Celestial Manipulator lets you change time and weather of the world."
+				"{ftbquests.chapter.draconic_evolution.quest90BF1302F2A5365.description1}"
 				""
-				"You can control it using redstone !"
+				"{ftbquests.chapter.draconic_evolution.quest90BF1302F2A5365.description2}"
 			]
 			id: "090BF1302F2A5365"
 			rewards: [{
@@ -2003,7 +2003,7 @@
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
-			subtitle: "The skies, at your beck and call"
+			subtitle: "{ftbquests.chapter.draconic_evolution.quest90BF1302F2A5365.subtitle}"
 			tasks: [{
 				id: "23E14D4A2C99AFC9"
 				item: "draconicevolution:celestial_manipulator"
@@ -2015,9 +2015,9 @@
 		{
 			dependencies: ["1A54418B01D96CC2"]
 			description: [
-				"The Potentiometer is similar to a redstone torch, although it doesn't output a signal by default."
+				"{ftbquests.chapter.draconic_evolution.quest7AEAC28F28D193B4.description1}"
 				""
-				"If you right click it, it will emit a signal strength of 1. Continue to increase the signal strength, all the way up to 15. Sneak while right clicking to reduce the signal strength. "
+				"{ftbquests.chapter.draconic_evolution.quest7AEAC28F28D193B4.description2}"
 			]
 			id: "7AEAC28F28D193B4"
 			rewards: [{
@@ -2035,7 +2035,7 @@
 		}
 		{
 			dependencies: ["1A54418B01D96CC2"]
-			description: ["Outputs a redstone signal immediately if it begins to rain or storm. Great for use with the celestial manipulator."]
+			description: ["{ftbquests.chapter.draconic_evolution.quest1A98F798F2158E5F.description1}"]
 			id: "1A98F798F2158E5F"
 			rewards: [{
 				id: "305BD03638A61D23"
@@ -2051,5 +2051,5 @@
 			y: -10.0d
 		}
 	]
-	title: "Draconic Evolution"
+	title: "{ftbquests.chapter.draconic_evolution.title}"
 }

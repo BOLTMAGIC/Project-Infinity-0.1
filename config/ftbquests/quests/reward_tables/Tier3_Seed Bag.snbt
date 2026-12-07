@@ -35,6 +35,6 @@
 		{ item: "mysticalagradditions:tertium_coal", random_bonus: 3, weight: 5.0f }
 		{ item: "mysticalagradditions:tertium_coal_block", weight: 3.0f }
 	]
-	title: "{ftbquests.loot_table_7746042620417867758.title}"
+	title: "{ftbquests.loot_table.7746042620417867758.title}"
 	use_title: true
 }

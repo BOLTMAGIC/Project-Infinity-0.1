@@ -27,13 +27,9 @@
 	quests: [
 		{
 			description: [
-				"{ftbquests.chapter.industrial_foregoing.quest1.description1}"
 				""
-				"{ftbquests.chapter.industrial_foregoing.quest1.description2}"
 				""
-				"{ftbquests.chapter.industrial_foregoing.quest1.description3}"
 				""
-				"{ftbquests.chapter.industrial_foregoing.quest1.description4}"
 			]
 			hide_dependency_lines: false
 			icon: {
@@ -57,7 +53,7 @@
 			}]
 			tasks: [{
 				id: "048F1F00D1AB4688"
-				title: "{ftbquests.chapter.industrial_foregoing.quest1.task_328515386199459464.title}"
+				title: "{ftbquests.chapter.industrial_foregoing.quest27A669873F496EE9.task.328515386199459464.title}"
 				type: "checkmark"
 			}]
 			x: 1.0d
@@ -65,7 +61,6 @@
 		}
 		{
 			dependencies: ["646262D2E7B0BED0"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest2.description1}"]
 			id: "39D140E2665F48F6"
 			rewards: [{
 				id: "3793DE874CB27F53"
@@ -82,7 +77,6 @@
 		}
 		{
 			dependencies: ["245D0ECDD7B1EB51"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest3.description1}"]
 			id: "646262D2E7B0BED0"
 			require_sequential_tasks: false
 			rewards: [{
@@ -100,7 +94,6 @@
 		}
 		{
 			dependencies: ["39D140E2665F48F6"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest4.description1}"]
 			id: "719297D87561694C"
 			rewards: [{
 				id: "39D8147B5F47A225"
@@ -124,11 +117,7 @@
 		}
 		{
 			dependencies: ["719297D87561694C"]
-			description: [
-				"{ftbquests.chapter.industrial_foregoing.quest5.description1}"
-				""
-				"{ftbquests.chapter.industrial_foregoing.quest5.description2}"
-			]
+			description: [""]
 			id: "0C45879298C3753B"
 			rewards: [{
 				id: "7D240C264B898B24"
@@ -161,7 +150,6 @@
 		}
 		{
 			dependencies: ["34C32614F3458479"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest7.description1}"]
 			id: "5A52010F19E88B1D"
 			rewards: [{
 				id: "76D9AF5AD135DEBF"
@@ -178,7 +166,6 @@
 		}
 		{
 			dependencies: ["34C32614F3458479"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest8.description1}"]
 			id: "15A01AA997E561CB"
 			rewards: [{
 				id: "0E63FE0F78DE90F3"
@@ -230,7 +217,6 @@
 				"34C32614F3458479"
 				"0091DB2772579996"
 			]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest11.description1}"]
 			id: "1A5B1DA889D5A551"
 			rewards: [{
 				id: "2D5339FF487FC8DF"
@@ -298,11 +284,7 @@
 		}
 		{
 			dependencies: ["245D0ECDD7B1EB51"]
-			description: [
-				"{ftbquests.chapter.industrial_foregoing.quest15.description1}"
-				""
-				"{ftbquests.chapter.industrial_foregoing.quest15.description2}"
-			]
+			description: [""]
 			id: "6DF7B2E5786221A0"
 			rewards: [{
 				id: "2FC680DE20A79E69"
@@ -384,7 +366,6 @@
 		}
 		{
 			dependencies: ["16A14B37A649D493"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest20.description1}"]
 			id: "6D72ADBEC4B7DAFF"
 			rewards: [{
 				id: "65271DCAD58970C8"
@@ -401,7 +382,6 @@
 		}
 		{
 			dependencies: ["2F37F90D3F79EDBF"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest21.description1}"]
 			id: "2B00B8625330D207"
 			rewards: [{
 				id: "0D3C1612E0B18249"
@@ -418,7 +398,6 @@
 		}
 		{
 			dependencies: ["1831BA1692DCA05C"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest22.description1}"]
 			id: "5957171B0DC8BA75"
 			rewards: [{
 				id: "5F52652996ADDD30"
@@ -435,7 +414,6 @@
 		}
 		{
 			dependencies: ["1831BA1692DCA05C"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest23.description1}"]
 			id: "37079605B8805153"
 			rewards: [{
 				id: "66D5453E0927215C"
@@ -452,11 +430,7 @@
 		}
 		{
 			dependencies: ["1831BA1692DCA05C"]
-			description: [
-				"{ftbquests.chapter.industrial_foregoing.quest24.description1}"
-				""
-				"{ftbquests.chapter.industrial_foregoing.quest24.description2}"
-			]
+			description: [""]
 			id: "179C7CB4DECD8932"
 			rewards: [{
 				id: "2952EB94E5743F26"
@@ -485,7 +459,6 @@
 		}
 		{
 			dependencies: ["1831BA1692DCA05C"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest25.description1}"]
 			id: "4A9E8F1171C60460"
 			rewards: [{
 				id: "2EE2C9F23FDCA9B1"
@@ -502,7 +475,6 @@
 		}
 		{
 			dependencies: ["1831BA1692DCA05C"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest26.description1}"]
 			id: "5B6EC8BD14EAA0DF"
 			require_sequential_tasks: false
 			rewards: [{
@@ -543,7 +515,6 @@
 		}
 		{
 			dependencies: ["1831BA1692DCA05C"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest28.description1}"]
 			id: "712E27E930E0B947"
 			rewards: [{
 				id: "2D2241EFBBACE430"
@@ -561,10 +532,8 @@
 		{
 			dependencies: ["4A9E8F1171C60460"]
 			description: [
-				"{ftbquests.chapter.industrial_foregoing.quest29.description1}"
 				""
 				""
-				"{ftbquests.chapter.industrial_foregoing.quest29.description2}"
 			]
 			id: "6DCC301C875E60AE"
 			rewards: [{
@@ -589,11 +558,7 @@
 		}
 		{
 			dependencies: ["179C7CB4DECD8932"]
-			description: [
-				"{ftbquests.chapter.industrial_foregoing.quest30.description1}"
-				""
-				"{ftbquests.chapter.industrial_foregoing.quest30.description2}"
-			]
+			description: [""]
 			id: "4DE479CF689A5A65"
 			rewards: [{
 				id: "0983A8A3EAB3894F"
@@ -626,7 +591,6 @@
 		}
 		{
 			dependencies: ["162330DDC5F31327"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest32.description1}"]
 			id: "6BA8E70C6C81A16E"
 			rewards: [{
 				id: "4AEDA8A40C39B034"
@@ -643,7 +607,6 @@
 		}
 		{
 			dependencies: ["162330DDC5F31327"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest33.description1}"]
 			id: "5C56A7C7AD65B573"
 			require_sequential_tasks: false
 			rewards: [{
@@ -661,7 +624,6 @@
 		}
 		{
 			dependencies: ["162330DDC5F31327"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest34.description1}"]
 			id: "03937D26E98270EB"
 			rewards: [{
 				id: "4D240D196E986DCA"
@@ -678,7 +640,6 @@
 		}
 		{
 			dependencies: ["0C45879298C3753B"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest35.description1}"]
 			id: "52DB2F98E13DEBE1"
 			require_sequential_tasks: true
 			rewards: [{
@@ -704,7 +665,6 @@
 		}
 		{
 			dependencies: ["0C45879298C3753B"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest36.description1}"]
 			id: "6356A9AC7399BF9D"
 			rewards: [{
 				id: "31489A97748D6AFA"
@@ -729,7 +689,6 @@
 		}
 		{
 			dependencies: ["0C45879298C3753B"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest37.description1}"]
 			id: "345CEE2E4230E8EE"
 			rewards: [{
 				id: "6A5E08E8DE0CC056"
@@ -831,10 +790,6 @@
 				"41B5C39921492D67"
 			]
 			dependency_requirement: "one_completed"
-			description: [
-				"{ftbquests.chapter.industrial_foregoing.quest41.description1}"
-				"{ftbquests.chapter.industrial_foregoing.quest41.description2}"
-			]
 			id: "6B4467C6A0A2A553"
 			rewards: [{
 				id: "24B09D393F66D10F"
@@ -843,7 +798,7 @@
 			}]
 			tasks: [{
 				id: "3410C0A6332FCB01"
-				title: "{ftbquests.chapter.industrial_foregoing.quest41.task_3751710309655497473.title}"
+				title: "{ftbquests.chapter.industrial_foregoing.quest6B4467C6A0A2A553.task.3751710309655497473.title}"
 				type: "checkmark"
 			}]
 			x: 8.5d
@@ -851,7 +806,6 @@
 		}
 		{
 			dependencies: ["1831BA1692DCA05C"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest42.description1}"]
 			id: "3B57E2C5F6BFBD53"
 			rewards: [{
 				id: "4CFCDEC5B40C367A"
@@ -868,7 +822,6 @@
 		}
 		{
 			dependencies: ["1831BA1692DCA05C"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest43.description1}"]
 			id: "22F076317465C3B5"
 			rewards: [{
 				id: "3DD58EA93418D43A"
@@ -885,7 +838,6 @@
 		}
 		{
 			dependencies: ["1831BA1692DCA05C"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest44.description1}"]
 			id: "2271256624E2B5BE"
 			rewards: [{
 				id: "7F0BDF7A82B0F65C"
@@ -918,7 +870,6 @@
 		}
 		{
 			dependencies: ["5B6EC8BD14EAA0DF"]
-			description: ["{ftbquests.chapter.industrial_foregoing.quest46.description1}"]
 			id: "59A3F536B6B19309"
 			rewards: [{
 				id: "45574CC0DB88A393"
@@ -934,10 +885,6 @@
 			y: 2.5d
 		}
 		{
-			description: [
-				"{ftbquests.chapter.industrial_foregoing.quest47.description1}"
-				"{ftbquests.chapter.industrial_foregoing.quest47.description2}"
-			]
 			id: "4359EFAABC4AB32F"
 			invisible: true
 			optional: true
@@ -945,7 +892,7 @@
 				id: "7E39DDFA8955EA45"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.industrial_foregoing.quest47.title}"
+			title: "{ftbquests.chapter.industrial_foregoing.quest4359EFAABC4AB32F.title}"
 			x: 1.0d
 			y: -11.5d
 		}

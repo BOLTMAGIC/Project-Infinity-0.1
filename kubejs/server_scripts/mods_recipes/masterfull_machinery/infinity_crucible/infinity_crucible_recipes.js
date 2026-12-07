@@ -509,4 +509,317 @@ MMEvents.createProcesses((event) => {
         count: 256,
       },
     });
+
+  //Chaos Dragon data model
+  event
+    .create('mm:infinity_crucible_recipe8')
+    .structureId('mm:infinity_crucible_structure')
+    .ticks(600)
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'hostilenetworks:data_model',
+        count: 1,
+        nbt_snbt:
+          '{data_model:{data:1,id:"hostilenetworks:draconicevolution/draconic_guardian"}}',
+        nbt_match: 'weak',
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'kubejs:infinity_essence',
+        count: 4,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'kubejs:chaotic_essence',
+        count: 2,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'allthemodium:piglich_heart',
+        count: 16,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'kubejs:infinity_6',
+        count: 8,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'kubejs:year_1_cake',
+        count: 3,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'kubejs:ultimate_prediction',
+        count: 4,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'avaritia:blaze_cube_block',
+        count: 16,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:energy',
+        amount: 2147483647,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:mekanism/gas',
+        gas: 'mekanism:antimatter',
+        amount: 50000,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      ingredient: {
+        type: 'mm:item',
+        item: 'hostilenetworks:data_model',
+        count: 1,
+        nbt_snbt:
+          '{data_model:{data:12500,id:"hostilenetworks:draconicevolution/draconic_guardian"}}',
+        nbt_match: 'weak',
+      },
+    });
+
+  //Chaos Dragon data model
+  event
+    .create('mm:infinity_crucible_recipe9')
+    .structureId('mm:infinity_crucible_structure')
+    .ticks(600)
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'hostilenetworks:data_model',
+        count: 1,
+        nbt_snbt:
+          '{data_model:{data:12500,id:"hostilenetworks:draconicevolution/draconic_guardian"}}',
+        nbt_match: 'weak',
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'kubejs:infinity_essence',
+        count: 24,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'kubejs:chaotic_essence',
+        count: 8,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'allthemodium:piglich_heart',
+        count: 128,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'kubejs:infinity_8',
+        count: 8,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'avaritia:infinity_ingot',
+        count: 4,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'kubejs:ultimate_prediction',
+        count: 4,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'avaritia:blaze_cube_block',
+        count: 16,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'custom_capacitors:ultimate_capacitor',
+        count: 16,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:energy',
+        amount: 2147483647,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:mekanism/gas',
+        gas: 'mekanism:antimatter',
+        amount: 500000,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      ingredient: {
+        type: 'mm:item',
+        item: 'hostilenetworks:data_model',
+        count: 1,
+        nbt_snbt:
+          '{data_model:{data:25000,id:"hostilenetworks:draconicevolution/draconic_guardian"}}',
+        nbt_match: 'weak',
+      },
+    });
+
+  //Chaos Dragon data model
+  event
+    .create('mm:infinity_crucible_recipe10')
+    .structureId('mm:infinity_crucible_structure')
+    .ticks(600)
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'hostilenetworks:data_model',
+        count: 1,
+        nbt_snbt:
+          '{data_model:{data:25000,id:"hostilenetworks:draconicevolution/draconic_guardian"}}',
+        nbt_match: 'weak',
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'kubejs:infinity_essence',
+        count: 128,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'kubejs:chaotic_essence',
+        count: 16,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'allthemodium:piglich_heart',
+        count: 2048,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'kubejs:infinity_9',
+        count: 4,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'avaritia:infinity_ingot',
+        count: 9,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'kubejs:ultimate_prediction',
+        count: 4,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'avaritia:blaze_cube_block',
+        count: 16,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:item',
+        item: 'custom_capacitors:ultimate_capacitor',
+        count: 16,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:energy',
+        amount: 2147483647,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
+        type: 'mm:mekanism/gas',
+        gas: 'mekanism:antimatter',
+        amount: 5000000,
+      },
+    })
+    .output({
+      type: 'mm:output/simple',
+      ingredient: {
+        type: 'mm:item',
+        item: 'hostilenetworks:data_model',
+        count: 1,
+        nbt_snbt:
+          '{data_model:{data:32767,id:"hostilenetworks:draconicevolution/draconic_guardian"}}',
+        nbt_match: 'weak',
+      },
+    });
 });

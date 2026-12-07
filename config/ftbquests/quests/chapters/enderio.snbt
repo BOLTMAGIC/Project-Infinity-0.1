@@ -104,7 +104,6 @@
 			y: -4.5d
 		}
 		{
-			description: ["{ftbquests.chapter.enderio.quest7.description1}"]
 			id: "26081EF5CD6E826F"
 			rewards: [{
 				id: "78926E93D954C25D"
@@ -235,7 +234,7 @@
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
-			subtitle: "{ftbquests.chapter.enderio.quest14.subtitle}"
+			subtitle: "{ftbquests.chapter.enderio.quest4994F1ABF82A9278.subtitle}"
 			tasks: [{
 				id: "5B530D47BD213BE8"
 				item: "enderio:clear_glass"

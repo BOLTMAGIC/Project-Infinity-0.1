@@ -733,7 +733,6 @@
 			y: -8.0d
 		}
 		{
-			description: ["{ftbquests.chapter.justdirethings.quest39.image0}"]
 			icon: "justdirethings:gooblock_tier1"
 			id: "56D25A91F08C0C19"
 			rewards: [{
@@ -765,7 +764,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.justdirethings.quest39.task_5766238295861753475.title}"
+					title: "{ftbquests.chapter.justdirethings.quest56D25A91F08C0C19.task.5766238295861753475.title}"
 					type: "item"
 				}
 				{
@@ -778,10 +777,6 @@
 			y: -6.0d
 		}
 		{
-			description: [
-				"{ftbquests.chapter.justdirethings.quest40.image0}"
-				"{ftbquests.chapter.justdirethings.quest40.image2}"
-			]
 			id: "18D85621DF45BBF3"
 			rewards: [{
 				count: 3
@@ -2542,19 +2537,19 @@
 		{
 			dependencies: ["31EC98FDFBC8F85C"]
 			description: [
-				"Time Crystals grow from Budding Time Crystal blocks."
+				"{ftbquests.chapter.justdirethings.quest4515344790C4BF67.description1}"
 				""
-				"To make those blocks, you have to make Shadowpulse Goo eat a Budding Amethyst block."
+				"{ftbquests.chapter.justdirethings.quest4515344790C4BF67.description2}"
 				""
-				"This will make a Budding Time Crystal block which is unnatuned."
+				"{ftbquests.chapter.justdirethings.quest4515344790C4BF67.description3}"
 				""
-				"The unnatuned block needs to be attuned in all three vanilla dimensions."
+				"{ftbquests.chapter.justdirethings.quest4515344790C4BF67.description4}"
 				""
-				"First the Overworld, then the Nether and finally the End."
+				"{ftbquests.chapter.justdirethings.quest4515344790C4BF67.description5}"
 				""
-				"To attune the block to the dimension, just place it and wait, it will change color after some time."
+				"{ftbquests.chapter.justdirethings.quest4515344790C4BF67.description6}"
 				""
-				"As with vanilla Budding Amethyst blocks, Budding Time Crystal blocks cannot be broken with silk touch meaning you need to ues other means of block transportation like the Cardboard Box from Mekanism, Spacial Storage from AE2 or the intended way: Block Swapers."
+				"{ftbquests.chapter.justdirethings.quest4515344790C4BF67.description7}"
 			]
 			id: "4515344790C4BF67"
 			min_width: 250

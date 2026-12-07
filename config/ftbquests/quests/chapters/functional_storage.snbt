@@ -87,7 +87,7 @@
 				}
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.functional_storage.quest44585421ED625DAF.title}"
+			title: "{ftbquests.chapter.functional_storage.quest1.title}"
 			x: 1.5d
 			y: 0.5d
 		}
@@ -151,7 +151,7 @@
 				}
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.functional_storage.quest7EE6EE130340B0F5.title}"
+			title: "{ftbquests.chapter.functional_storage.quest2.title}"
 			x: 3.0d
 			y: 0.5d
 		}
@@ -215,7 +215,7 @@
 				}
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.functional_storage.quest4258424A4D66E294.title}"
+			title: "{ftbquests.chapter.functional_storage.quest3.title}"
 			x: 4.5d
 			y: 0.5d
 		}
@@ -563,15 +563,19 @@
 			optional: true
 			tasks: [{
 				id: "1310782AD60715DF"
-				title: "{ftbquests.chapter.functional_storage.quest7C990C0D5F95781.task.1373730011722749407.title}"
+				title: "{ftbquests.chapter.functional_storage.quest24.task_1373730011722749407.title}"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.functional_storage.quest7C990C0D5F95781.title}"
+			title: "{ftbquests.chapter.functional_storage.quest24.title}"
 			x: 4.5d
 			y: -2.5d
 		}
 		{
-			description: [""]
+			description: [
+				"{ftbquests.chapter.functional_storage.quest25.description1}"
+				""
+				"{ftbquests.chapter.functional_storage.quest25.description2}"
+			]
 			id: "691FEDF7BF8BF075"
 			rewards: [{
 				id: "56B74F78257C370D"
@@ -606,7 +610,7 @@
 				}
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.functional_storage.quest691FEDF7BF8BF075.title}"
+			title: "{ftbquests.chapter.functional_storage.quest25.title}"
 			x: 6.0d
 			y: 1.5d
 		}

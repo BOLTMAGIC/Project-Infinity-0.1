@@ -280,7 +280,7 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.extended_crafting.quest11E16D072634AAF5.title}"
+			title: "{ftbquests.chapter.extended_crafting.quest14.title}"
 			x: 9.0d
 			y: -12.5d
 		}
@@ -592,14 +592,14 @@
 			}]
 			shape: "hexagon"
 			size: 2.0d
-			subtitle: "{ftbquests.chapter.extended_crafting.quest3D9A982B63582765.subtitle}"
+			subtitle: "{ftbquests.chapter.extended_crafting.quest27.subtitle}"
 			tasks: [{
 				id: "187735BA60615F3A"
 				item: "extendedcrafting:ultimate_singularity"
 				match_nbt: true
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.extended_crafting.quest3D9A982B63582765.title}"
+			title: "{ftbquests.chapter.extended_crafting.quest27.title}"
 			x: 1.5d
 			y: -0.5d
 		}
@@ -757,13 +757,13 @@
 			}]
 			shape: "hexagon"
 			size: 2.0d
-			subtitle: "{ftbquests.chapter.extended_crafting.quest65FCFDB9AABCE966.subtitle}"
+			subtitle: "{ftbquests.chapter.extended_crafting.quest29.subtitle}"
 			tasks: [{
 				id: "4DA07334BF25E287"
 				item: "extendedcrafting:the_ultimate_ingot"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.extended_crafting.quest65FCFDB9AABCE966.title}"
+			title: "{ftbquests.chapter.extended_crafting.quest29.title}"
 			x: 6.5d
 			y: -0.5d
 		}
@@ -789,7 +789,7 @@
 				id: "02871F2050384194"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.extended_crafting.quest5530C0D8BF092FCA.title}"
+			title: "{ftbquests.chapter.extended_crafting.quest30.title}"
 			x: 4.0d
 			y: -13.5d
 		}
@@ -830,7 +830,7 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.extended_crafting.quest6E79797DBD8A54EA.title}"
+			title: "{ftbquests.chapter.extended_crafting.quest32.title}"
 			x: 9.0d
 			y: -14.5d
 		}

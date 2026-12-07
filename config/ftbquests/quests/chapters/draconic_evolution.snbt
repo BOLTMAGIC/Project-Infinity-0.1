@@ -28,7 +28,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["{ftbquests.chapter.draconic_evolution.quest6108516C1DCC0791.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest1.description1}"]
 			id: "6108516C1DCC0791"
 			rewards: [
 				{
@@ -55,7 +55,7 @@
 		{
 			dependencies: ["6108516C1DCC0791"]
 			dependency_requirement: "one_completed"
-			description: ["{ftbquests.chapter.draconic_evolution.quest153621F4EDB2B28A.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest2.description1}"]
 			hide_dependency_lines: false
 			id: "153621F4EDB2B28A"
 			rewards: [{
@@ -75,7 +75,7 @@
 		}
 		{
 			dependencies: ["153621F4EDB2B28A"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest1E22CBAE8B9A42F1.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest3.description1}"]
 			id: "1E22CBAE8B9A42F1"
 			rewards: [{
 				count: 2
@@ -94,7 +94,7 @@
 		}
 		{
 			dependencies: ["542A4800E4E6A937"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest7BCC894DA5269252.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest4.description1}"]
 			id: "7BCC894DA5269252"
 			rewards: [
 				{
@@ -120,7 +120,7 @@
 		}
 		{
 			dependencies: ["1E22CBAE8B9A42F1"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest542A4800E4E6A937.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest5.description1}"]
 			id: "542A4800E4E6A937"
 			rewards: [
 				{
@@ -147,7 +147,7 @@
 		}
 		{
 			dependencies: ["7BCC894DA5269252"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest3AE7FE6B1A238DF8.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest6.description1}"]
 			id: "3AE7FE6B1A238DF8"
 			rewards: [
 				{
@@ -190,7 +190,7 @@
 		}
 		{
 			dependencies: ["7BCC894DA5269252"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest42E8EC183C11489.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest8.description1}"]
 			id: "042E8EC183C11489"
 			rewards: [{
 				id: "59ADA90A5A7B0384"
@@ -207,7 +207,7 @@
 		}
 		{
 			dependencies: ["7BCC894DA5269252"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest49359AC1456F9444.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest9.description1}"]
 			id: "49359AC1456F9444"
 			rewards: [{
 				id: "239F0EF8DA0F5805"
@@ -224,7 +224,7 @@
 		}
 		{
 			dependencies: ["3AE7FE6B1A238DF8"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest5B1393A4C5B646AE.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest10.description1}"]
 			id: "5B1393A4C5B646AE"
 			rewards: [
 				{
@@ -249,7 +249,7 @@
 		}
 		{
 			dependencies: ["3AE7FE6B1A238DF8"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest26E206C0706BD820.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest11.description1}"]
 			id: "26E206C0706BD820"
 			rewards: [{
 				id: "0BAFAA31D0F3C4F4"
@@ -266,7 +266,7 @@
 		}
 		{
 			dependencies: ["3AE7FE6B1A238DF8"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest55F66076BD2DD956.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest12.description1}"]
 			id: "55F66076BD2DD956"
 			rewards: [
 				{
@@ -290,7 +290,7 @@
 			y: -7.5d
 		}
 		{
-			description: ["{ftbquests.chapter.draconic_evolution.quest562790AC54FCC85A.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest13.description1}"]
 			id: "562790AC54FCC85A"
 			rewards: [{
 				id: "4BCAF5246B7724AB"
@@ -309,20 +309,20 @@
 		{
 			dependencies: ["562790AC54FCC85A"]
 			description: [
-				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description1}"
-				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description2}"
-				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description3}"
-				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description4}"
-				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description5}"
-				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description6}"
-				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description7}"
-				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description8}"
-				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description9}"
-				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description10}"
-				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description11}"
-				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description12}"
-				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description13}"
-				"{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.description14}"
+				"{ftbquests.chapter.draconic_evolution.quest14.description1}"
+				"{ftbquests.chapter.draconic_evolution.quest14.description2}"
+				"{ftbquests.chapter.draconic_evolution.quest14.description3}"
+				"{ftbquests.chapter.draconic_evolution.quest14.description4}"
+				"{ftbquests.chapter.draconic_evolution.quest14.description5}"
+				"{ftbquests.chapter.draconic_evolution.quest14.description6}"
+				"{ftbquests.chapter.draconic_evolution.quest14.description7}"
+				"{ftbquests.chapter.draconic_evolution.quest14.description8}"
+				"{ftbquests.chapter.draconic_evolution.quest14.description9}"
+				"{ftbquests.chapter.draconic_evolution.quest14.description10}"
+				"{ftbquests.chapter.draconic_evolution.quest14.description11}"
+				"{ftbquests.chapter.draconic_evolution.quest14.description12}"
+				"{ftbquests.chapter.draconic_evolution.quest14.description13}"
+				"{ftbquests.chapter.draconic_evolution.quest14.description14}"
 			]
 			icon: "minecraft:end_crystal"
 			id: "6239359A3F52851C"
@@ -341,7 +341,7 @@
 			size: 1.75d
 			tasks: [{
 				id: "736C625FF37930E7"
-				title: "{ftbquests.chapter.draconic_evolution.quest6239359A3F52851C.task.8317130776092684519.title}"
+				title: "{ftbquests.chapter.draconic_evolution.quest14.task_8317130776092684519.title}"
 				type: "checkmark"
 			}]
 			x: 7.25d
@@ -349,7 +349,7 @@
 		}
 		{
 			dependencies: ["6239359A3F52851C"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest27742192512DF2D4.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest15.description1}"]
 			icon: {
 				Count: 1
 				id: "hostilenetworks:data_model"
@@ -385,8 +385,8 @@
 		{
 			dependencies: ["27742192512DF2D4"]
 			description: [
-				"{ftbquests.chapter.draconic_evolution.quest7980F1699C36C6AF.description1}"
-				"{ftbquests.chapter.draconic_evolution.quest7980F1699C36C6AF.description2}"
+				"{ftbquests.chapter.draconic_evolution.quest16.description1}"
+				"{ftbquests.chapter.draconic_evolution.quest16.description2}"
 			]
 			id: "7980F1699C36C6AF"
 			rewards: [
@@ -415,7 +415,7 @@
 				"4EA04B67CF7776B5"
 				"33EF9B9431CDB72E"
 			]
-			description: ["{ftbquests.chapter.draconic_evolution.quest6EB0B4666703605B.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest17.description1}"]
 			id: "6EB0B4666703605B"
 			rewards: [{
 				id: "47089B45FA8D49D5"
@@ -432,7 +432,7 @@
 			y: -15.5d
 		}
 		{
-			description: ["{ftbquests.chapter.draconic_evolution.quest4EA04B67CF7776B5.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest18.description1}"]
 			id: "4EA04B67CF7776B5"
 			rewards: [{
 				id: "7215B899B9DC7936"
@@ -448,7 +448,7 @@
 			y: -16.5d
 		}
 		{
-			description: ["{ftbquests.chapter.draconic_evolution.quest33EF9B9431CDB72E.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest19.description1}"]
 			id: "33EF9B9431CDB72E"
 			rewards: [{
 				id: "4CA9BED4A135ACB6"
@@ -465,7 +465,7 @@
 		}
 		{
 			dependencies: ["153621F4EDB2B28A"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest12673AD748A45608.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest20.description1}"]
 			id: "12673AD748A45608"
 			rewards: [
 				{
@@ -491,11 +491,11 @@
 		}
 		{
 			description: [
-				"{ftbquests.chapter.draconic_evolution.quest2DECAA076C75E4CC.description1}"
-				"{ftbquests.chapter.draconic_evolution.quest2DECAA076C75E4CC.description2}"
-				"{ftbquests.chapter.draconic_evolution.quest2DECAA076C75E4CC.description3}"
+				"{ftbquests.chapter.draconic_evolution.quest21.description1}"
+				"{ftbquests.chapter.draconic_evolution.quest21.description2}"
+				"{ftbquests.chapter.draconic_evolution.quest21.description3}"
 				""
-				"{ftbquests.chapter.draconic_evolution.quest2DECAA076C75E4CC.description4}"
+				"{ftbquests.chapter.draconic_evolution.quest21.description4}"
 			]
 			id: "2DECAA076C75E4CC"
 			optional: true
@@ -505,75 +505,75 @@
 				type: "item"
 			}]
 			secret: true
-			subtitle: "{ftbquests.chapter.draconic_evolution.quest2DECAA076C75E4CC.subtitle}"
+			subtitle: "{ftbquests.chapter.draconic_evolution.quest21.subtitle}"
 			tasks: [{
 				id: "677A4E0F1CC53E11"
-				title: "{ftbquests.chapter.draconic_evolution.quest2DECAA076C75E4CC.task.7456357959879441937.title}"
+				title: "{ftbquests.chapter.draconic_evolution.quest21.task_7456357959879441937.title}"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.draconic_evolution.quest2DECAA076C75E4CC.title}"
+			title: "{ftbquests.chapter.draconic_evolution.quest21.title}"
 			x: -14.5d
 			y: -6.5d
 		}
 		{
 			dependencies: ["6EB0B4666703605B"]
 			description: [
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description1}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description2}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description1}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description2}"
 				""
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description3}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description4}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description5}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description6}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description7}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description3}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description4}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description5}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description6}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description7}"
 				""
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description8}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description9}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description10}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description11}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description12}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description8}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description9}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description10}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description11}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description12}"
 				""
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description13}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description14}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description15}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description16}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description17}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description18}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description13}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description14}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description15}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description16}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description17}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description18}"
 				""
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description19}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description20}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description21}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description22}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description23}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description24}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description19}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description20}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description21}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description22}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description23}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description24}"
 				""
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description25}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description26}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description27}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description28}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description29}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description30}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description25}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description26}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description27}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description28}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description29}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description30}"
 				""
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description31}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description32}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description33}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description34}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description35}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description36}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description31}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description32}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description33}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description34}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description35}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description36}"
 				""
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description37}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description38}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description39}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description40}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description41}"
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description42}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description37}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description38}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description39}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description40}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description41}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description42}"
 				""
-				"{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.description43}"
+				"{ftbquests.chapter.draconic_evolution.quest22.description43}"
 			]
 			id: "0325F35E6E9D78B3"
 			tasks: [{
 				id: "771E687FB890CC24"
-				title: "{ftbquests.chapter.draconic_evolution.quest325F35E6E9D78B3.task.8583412837581376548.title}"
+				title: "{ftbquests.chapter.draconic_evolution.quest22.task_8583412837581376548.title}"
 				type: "checkmark"
 			}]
 			x: -1.5d
@@ -581,7 +581,7 @@
 		}
 		{
 			dependencies: ["77CDCC4872475ACF"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest1EDA6F4CDEB4C173.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest23.description1}"]
 			id: "1EDA6F4CDEB4C173"
 			rewards: [{
 				id: "0D1B6E4A97A28B40"
@@ -666,16 +666,16 @@
 						]
 					}
 				}
-				title: "{ftbquests.chapter.draconic_evolution.quest1EDA6F4CDEB4C173.task.4834866832364260726.title}"
+				title: "{ftbquests.chapter.draconic_evolution.quest23.task_4834866832364260726.title}"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.draconic_evolution.quest1EDA6F4CDEB4C173.title}"
+			title: "{ftbquests.chapter.draconic_evolution.quest23.title}"
 			x: -5.0d
 			y: -13.5d
 		}
 		{
 			dependencies: ["739593C975C2A6C9"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest6F9F04C5294E93B8.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest24.description1}"]
 			id: "6F9F04C5294E93B8"
 			rewards: [{
 				id: "16FE4630912E0968"
@@ -760,16 +760,16 @@
 						]
 					}
 				}
-				title: "{ftbquests.chapter.draconic_evolution.quest6F9F04C5294E93B8.task.3982337934223667467.title}"
+				title: "{ftbquests.chapter.draconic_evolution.quest24.task_3982337934223667467.title}"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.draconic_evolution.quest6F9F04C5294E93B8.title}"
+			title: "{ftbquests.chapter.draconic_evolution.quest24.title}"
 			x: -1.5d
 			y: -1.5d
 		}
 		{
 			dependencies: ["63610BE6DDE69302"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest2C111D02347B883D.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest25.description1}"]
 			id: "2C111D02347B883D"
 			rewards: [{
 				id: "06E52D602A402B47"
@@ -850,10 +850,10 @@
 						]
 					}
 				}
-				title: "{ftbquests.chapter.draconic_evolution.quest2C111D02347B883D.task.2944636316017987859.title}"
+				title: "{ftbquests.chapter.draconic_evolution.quest25.task_2944636316017987859.title}"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.draconic_evolution.quest2C111D02347B883D.title}"
+			title: "{ftbquests.chapter.draconic_evolution.quest25.title}"
 			x: 2.0d
 			y: -13.5d
 		}
@@ -978,9 +978,9 @@
 		{
 			dependencies: ["77CDCC4872475ACF"]
 			description: [
-				"{ftbquests.chapter.draconic_evolution.questFCD179212ABFA53.description1}"
+				"{ftbquests.chapter.draconic_evolution.quest29.description1}"
 				""
-				"{ftbquests.chapter.draconic_evolution.questFCD179212ABFA53.description2}"
+				"{ftbquests.chapter.draconic_evolution.quest29.description2}"
 			]
 			id: "0FCD179212ABFA53"
 			rewards: [{
@@ -988,7 +988,7 @@
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
-			subtitle: "{ftbquests.chapter.draconic_evolution.questFCD179212ABFA53.subtitle}"
+			subtitle: "{ftbquests.chapter.draconic_evolution.quest29.subtitle}"
 			tasks: [{
 				id: "6E6F1F1D4E4201E4"
 				item: {
@@ -1055,7 +1055,7 @@
 		}
 		{
 			dependencies: ["77CDCC4872475ACF"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest9A2F7B5F12C6BD2.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest31.description1}"]
 			id: "09A2F7B5F12C6BD2"
 			rewards: [{
 				id: "3134418DEA51261B"
@@ -1109,9 +1109,9 @@
 		{
 			dependencies: ["7BCC894DA5269252"]
 			description: [
-				"{ftbquests.chapter.draconic_evolution.quest77CDCC4872475ACF.description1}"
-				"{ftbquests.chapter.draconic_evolution.quest77CDCC4872475ACF.description2}"
-				"{ftbquests.chapter.draconic_evolution.quest77CDCC4872475ACF.description3}"
+				"{ftbquests.chapter.draconic_evolution.quest32.description1}"
+				"{ftbquests.chapter.draconic_evolution.quest32.description2}"
+				"{ftbquests.chapter.draconic_evolution.quest32.description3}"
 			]
 			id: "77CDCC4872475ACF"
 			rewards: [{
@@ -1130,13 +1130,13 @@
 		{
 			dependencies: ["77CDCC4872475ACF"]
 			description: [
-				"{ftbquests.chapter.draconic_evolution.questFA6AA2C14DF1FD9.description1}"
+				"{ftbquests.chapter.draconic_evolution.quest33.description1}"
 				""
-				"{ftbquests.chapter.draconic_evolution.questFA6AA2C14DF1FD9.description2}"
+				"{ftbquests.chapter.draconic_evolution.quest33.description2}"
 				""
-				"{ftbquests.chapter.draconic_evolution.questFA6AA2C14DF1FD9.description3}"
+				"{ftbquests.chapter.draconic_evolution.quest33.description3}"
 				""
-				"{ftbquests.chapter.draconic_evolution.questFA6AA2C14DF1FD9.description4}"
+				"{ftbquests.chapter.draconic_evolution.quest33.description4}"
 			]
 			id: "0FA6AA2C14DF1FD9"
 			rewards: [{
@@ -1296,14 +1296,14 @@
 				"40B6741CC3F2ACA8"
 				"389BE2EFFEB6E21E"
 			]
-			description: ["{ftbquests.chapter.draconic_evolution.questB1B6A8639C7BC1F.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest37.description1}"]
 			id: "0B1B6A8639C7BC1F"
 			rewards: [{
 				id: "2F9EA41D702AE9C5"
 				item: "kubejs:infused_coin"
 				type: "item"
 			}]
-			subtitle: "{ftbquests.chapter.draconic_evolution.questB1B6A8639C7BC1F.subtitle}"
+			subtitle: "{ftbquests.chapter.draconic_evolution.quest37.subtitle}"
 			tasks: [{
 				id: "23F3790C0575EB7F"
 				item: {
@@ -1339,7 +1339,7 @@
 		}
 		{
 			dependencies: ["739593C975C2A6C9"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest6A5A891B28B2CAD7.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest38.description1}"]
 			id: "6A5A891B28B2CAD7"
 			rewards: [{
 				id: "0347B1724C5105ED"
@@ -1412,7 +1412,7 @@
 		}
 		{
 			dependencies: ["739593C975C2A6C9"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest3731724352D90B4E.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest40.description1}"]
 			id: "3731724352D90B4E"
 			rewards: [{
 				id: "0E501B33529DDC00"
@@ -1466,9 +1466,9 @@
 		{
 			dependencies: ["3AE7FE6B1A238DF8"]
 			description: [
-				"{ftbquests.chapter.draconic_evolution.quest739593C975C2A6C9.description1}"
-				"{ftbquests.chapter.draconic_evolution.quest739593C975C2A6C9.description2}"
-				"{ftbquests.chapter.draconic_evolution.quest739593C975C2A6C9.description3}"
+				"{ftbquests.chapter.draconic_evolution.quest41.description1}"
+				"{ftbquests.chapter.draconic_evolution.quest41.description2}"
+				"{ftbquests.chapter.draconic_evolution.quest41.description3}"
 			]
 			id: "739593C975C2A6C9"
 			rewards: [{
@@ -1641,9 +1641,9 @@
 		{
 			dependencies: ["55F66076BD2DD956"]
 			description: [
-				"{ftbquests.chapter.draconic_evolution.quest63610BE6DDE69302.description1}"
-				"{ftbquests.chapter.draconic_evolution.quest63610BE6DDE69302.description2}"
-				"{ftbquests.chapter.draconic_evolution.quest63610BE6DDE69302.description3}"
+				"{ftbquests.chapter.draconic_evolution.quest46.description1}"
+				"{ftbquests.chapter.draconic_evolution.quest46.description2}"
+				"{ftbquests.chapter.draconic_evolution.quest46.description3}"
 			]
 			id: "63610BE6DDE69302"
 			rewards: [{
@@ -1661,7 +1661,7 @@
 		}
 		{
 			dependencies: ["63610BE6DDE69302"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest3DF0FF5A2CE8945F.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest47.description1}"]
 			id: "3DF0FF5A2CE8945F"
 			rewards: [{
 				id: "57F99DF2F7498F25"
@@ -1734,7 +1734,7 @@
 		}
 		{
 			dependencies: ["63610BE6DDE69302"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest11CA3EA4A4D97478.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest49.description1}"]
 			id: "11CA3EA4A4D97478"
 			rewards: [{
 				id: "44EB88B2B24512EE"
@@ -1797,7 +1797,7 @@
 				item: "kubejs:ascended_coin"
 				type: "item"
 			}]
-			subtitle: "{ftbquests.chapter.draconic_evolution.quest572DC806D324FFF2.subtitle}"
+			subtitle: "{ftbquests.chapter.draconic_evolution.quest50.subtitle}"
 			tasks: [{
 				id: "75E0F5BEBC35B69A"
 				item: {
@@ -1869,14 +1869,14 @@
 		}
 		{
 			dependencies: ["1A54418B01D96CC2"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest53CD5CCAA0A07A0E.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest52.description1}"]
 			id: "53CD5CCAA0A07A0E"
 			rewards: [{
 				id: "67DE2C2B6D797D5D"
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
-			subtitle: "{ftbquests.chapter.draconic_evolution.quest53CD5CCAA0A07A0E.subtitle}"
+			subtitle: "{ftbquests.chapter.draconic_evolution.quest52.subtitle}"
 			tasks: [{
 				id: "1A0708C3027B11A6"
 				item: {
@@ -1899,7 +1899,7 @@
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
-			subtitle: "{ftbquests.chapter.draconic_evolution.quest517638D4FB2A0657.subtitle}"
+			subtitle: "{ftbquests.chapter.draconic_evolution.quest53.subtitle}"
 			tasks: [{
 				id: "6C3C3DF197BE5236"
 				item: "draconicevolution:magnet"
@@ -1916,7 +1916,7 @@
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
-			subtitle: "{ftbquests.chapter.draconic_evolution.quest2C6FA84043ABDFFD.subtitle}"
+			subtitle: "{ftbquests.chapter.draconic_evolution.quest54.subtitle}"
 			tasks: [{
 				id: "14144CAC8DDFE397"
 				item: "draconicevolution:advanced_magnet"
@@ -1927,14 +1927,14 @@
 		}
 		{
 			dependencies: ["53CD5CCAA0A07A0E"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest5291F3F69D71F500.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest55.description1}"]
 			id: "5291F3F69D71F500"
 			rewards: [{
 				id: "2E21F92287CD85D0"
 				item: "kubejs:infused_coin"
 				type: "item"
 			}]
-			subtitle: "{ftbquests.chapter.draconic_evolution.quest5291F3F69D71F500.subtitle}"
+			subtitle: "{ftbquests.chapter.draconic_evolution.quest55.subtitle}"
 			tasks: [{
 				id: "4AF29E3D3CA22D17"
 				item: {
@@ -1950,9 +1950,9 @@
 		{
 			dependencies: ["53CD5CCAA0A07A0E"]
 			description: [
-				"{ftbquests.chapter.draconic_evolution.quest72927B42E4669981.description1}"
+				"{ftbquests.chapter.draconic_evolution.quest56.description1}"
 				""
-				"{ftbquests.chapter.draconic_evolution.quest72927B42E4669981.description2}"
+				"{ftbquests.chapter.draconic_evolution.quest56.description2}"
 			]
 			id: "72927B42E4669981"
 			rewards: [{
@@ -1960,7 +1960,7 @@
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
-			subtitle: "{ftbquests.chapter.draconic_evolution.quest72927B42E4669981.subtitle}"
+			subtitle: "{ftbquests.chapter.draconic_evolution.quest56.subtitle}"
 			tasks: [
 				{
 					id: "7DCD33D9FB048BAF"
@@ -1974,7 +1974,7 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.draconic_evolution.quest72927B42E4669981.title}"
+			title: "{ftbquests.chapter.draconic_evolution.quest56.title}"
 			x: -8.5d
 			y: -14.5d
 		}
@@ -1983,19 +1983,19 @@
 			id: "1A54418B01D96CC2"
 			tasks: [{
 				id: "039CA046496CFB31"
-				title: "{ftbquests.chapter.draconic_evolution.quest1A54418B01D96CC2.task.260259102220679985.title}"
+				title: "{ftbquests.chapter.draconic_evolution.quest57.task_260259102220679985.title}"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.draconic_evolution.quest1A54418B01D96CC2.title}"
+			title: "{ftbquests.chapter.draconic_evolution.quest57.title}"
 			x: -11.0d
 			y: -11.5d
 		}
 		{
 			dependencies: ["1A54418B01D96CC2"]
 			description: [
-				"{ftbquests.chapter.draconic_evolution.quest90BF1302F2A5365.description1}"
+				"{ftbquests.chapter.draconic_evolution.quest58.description1}"
 				""
-				"{ftbquests.chapter.draconic_evolution.quest90BF1302F2A5365.description2}"
+				"{ftbquests.chapter.draconic_evolution.quest58.description2}"
 			]
 			id: "090BF1302F2A5365"
 			rewards: [{
@@ -2003,7 +2003,7 @@
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
-			subtitle: "{ftbquests.chapter.draconic_evolution.quest90BF1302F2A5365.subtitle}"
+			subtitle: "{ftbquests.chapter.draconic_evolution.quest58.subtitle}"
 			tasks: [{
 				id: "23E14D4A2C99AFC9"
 				item: "draconicevolution:celestial_manipulator"
@@ -2015,9 +2015,9 @@
 		{
 			dependencies: ["1A54418B01D96CC2"]
 			description: [
-				"{ftbquests.chapter.draconic_evolution.quest7AEAC28F28D193B4.description1}"
+				"{ftbquests.chapter.draconic_evolution.quest59.description1}"
 				""
-				"{ftbquests.chapter.draconic_evolution.quest7AEAC28F28D193B4.description2}"
+				"{ftbquests.chapter.draconic_evolution.quest59.description2}"
 			]
 			id: "7AEAC28F28D193B4"
 			rewards: [{
@@ -2035,7 +2035,7 @@
 		}
 		{
 			dependencies: ["1A54418B01D96CC2"]
-			description: ["{ftbquests.chapter.draconic_evolution.quest1A98F798F2158E5F.description1}"]
+			description: ["{ftbquests.chapter.draconic_evolution.quest60.description1}"]
 			id: "1A98F798F2158E5F"
 			rewards: [{
 				id: "305BD03638A61D23"

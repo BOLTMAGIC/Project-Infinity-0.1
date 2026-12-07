@@ -10,9 +10,13 @@
 	quests: [
 		{
 			description: [
+				"{ftbquests.chapter.mob_grinding.quest1.description1}"
 				""
+				"{ftbquests.chapter.mob_grinding.quest1.description2}"
 				""
+				"{ftbquests.chapter.mob_grinding.quest1.description3}"
 				""
+				"{ftbquests.chapter.mob_grinding.quest1.description4}"
 			]
 			id: "7E200B1A028DF704"
 			min_width: 300
@@ -63,7 +67,11 @@
 			y: 6.0d
 		}
 		{
-			description: [""]
+			description: [
+				"{ftbquests.chapter.mob_grinding.quest3.description1}"
+				""
+				"{ftbquests.chapter.mob_grinding.quest3.description2}"
+			]
 			id: "6A752619712F23A1"
 			rewards: [
 				{
@@ -258,7 +266,7 @@
 				item: "cataclysm:abyssal_egg"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.mob_grinding.quest35A2FAE57A8C60C7.title}"
+			title: "{ftbquests.chapter.mob_grinding.quest10.title}"
 			x: -1.5d
 			y: -3.0d
 		}
@@ -317,7 +325,7 @@
 				type: "kill"
 				value: 1L
 			}]
-			title: "{ftbquests.chapter.mob_grinding.quest3D5F259F0263E4AD.title}"
+			title: "{ftbquests.chapter.mob_grinding.quest12.title}"
 			x: 6.5d
 			y: -2.5d
 		}
@@ -345,13 +353,17 @@
 				item: "cataclysm:witherite_ingot"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.mob_grinding.quest48E3CB3381D466E3.title}"
+			title: "{ftbquests.chapter.mob_grinding.quest13.title}"
 			x: 6.5d
 			y: -4.0d
 		}
 		{
 			dependencies: ["2EA2F770EFCD342B"]
-			description: [""]
+			description: [
+				"{ftbquests.chapter.mob_grinding.quest14.description1}"
+				""
+				"{ftbquests.chapter.mob_grinding.quest14.description2}"
+			]
 			id: "7904E7153115E60B"
 			rewards: [
 				{
@@ -380,7 +392,7 @@
 				item: "cataclysm:meat_shredder"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.mob_grinding.quest7904E7153115E60B.title}"
+			title: "{ftbquests.chapter.mob_grinding.quest14.title}"
 			x: 6.5d
 			y: -7.0d
 		}
@@ -412,7 +424,7 @@
 				}
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.mob_grinding.quest39DBEDCA587BA1E1.title}"
+			title: "{ftbquests.chapter.mob_grinding.quest15.title}"
 			x: 5.5d
 			y: -7.0d
 		}
@@ -438,7 +450,7 @@
 				item: "cataclysm:wither_assault_shoulder_weapon"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.mob_grinding.quest61FF844439FCBE0E.title}"
+			title: "{ftbquests.chapter.mob_grinding.quest16.title}"
 			x: 7.5d
 			y: -7.0d
 		}
@@ -463,7 +475,7 @@
 				item: "cataclysm:mechanical_fusion_anvil"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.mob_grinding.quest2EA2F770EFCD342B.title}"
+			title: "{ftbquests.chapter.mob_grinding.quest17.title}"
 			x: 6.5d
 			y: -5.5d
 		}
@@ -825,7 +837,14 @@
 			y: -5.5d
 		}
 		{
-			description: [""]
+			description: [
+				"{ftbquests.chapter.mob_grinding.quest37.description1}"
+				""
+				"{ftbquests.chapter.mob_grinding.quest37.description2}"
+				"{ftbquests.chapter.mob_grinding.quest37.description3}"
+				"{ftbquests.chapter.mob_grinding.quest37.description4}"
+				"{ftbquests.chapter.mob_grinding.quest37.description5}"
+			]
 			id: "2DECC405722071F7"
 			min_width: 300
 			rewards: [{
@@ -844,6 +863,10 @@
 			y: 8.0d
 		}
 		{
+			description: [
+				"{ftbquests.chapter.mob_grinding.quest38.description1}"
+				"{ftbquests.chapter.mob_grinding.quest38.description2}"
+			]
 			id: "1E621425409F2864"
 			rewards: [{
 				id: "67E1803471A55B9F"
@@ -916,8 +939,11 @@
 		}
 		{
 			description: [
+				"{ftbquests.chapter.mob_grinding.quest42.description1}"
 				""
+				"{ftbquests.chapter.mob_grinding.quest42.description2}"
 				""
+				"{ftbquests.chapter.mob_grinding.quest42.description3}"
 			]
 			id: "6DAA43F5088D6196"
 			min_width: 300
@@ -974,8 +1000,18 @@
 		}
 		{
 			description: [
+				"{ftbquests.chapter.mob_grinding.quest45.description1}"
+				"{ftbquests.chapter.mob_grinding.quest45.description2}"
+				"{ftbquests.chapter.mob_grinding.quest45.description3}"
 				""
 				""
+				"{ftbquests.chapter.mob_grinding.quest45.description4}"
+				"{ftbquests.chapter.mob_grinding.quest45.description5}"
+				"{ftbquests.chapter.mob_grinding.quest45.description6}"
+				"{ftbquests.chapter.mob_grinding.quest45.description7}"
+				"{ftbquests.chapter.mob_grinding.quest45.description8}"
+				"{ftbquests.chapter.mob_grinding.quest45.description9}"
+				"{ftbquests.chapter.mob_grinding.quest45.description10}"
 			]
 			id: "7D61929378EAC308"
 			min_width: 300
@@ -1097,6 +1133,7 @@
 			y: 10.0d
 		}
 		{
+			description: ["{ftbquests.chapter.mob_grinding.quest52.description1}"]
 			id: "56B496FCD6877FE6"
 			rewards: [{
 				id: "2F9F0E869EA1103E"
@@ -1114,6 +1151,7 @@
 		}
 		{
 			dependencies: ["7396DDBFF4D4ECC1"]
+			description: ["{ftbquests.chapter.mob_grinding.quest53.description1}"]
 			id: "6C0EB4981AA33466"
 			rewards: [{
 				id: "30D0618635C97406"
@@ -1131,6 +1169,10 @@
 		}
 		{
 			dependencies: ["56B496FCD6877FE6"]
+			description: [
+				"{ftbquests.chapter.mob_grinding.quest54.description1}"
+				"{ftbquests.chapter.mob_grinding.quest54.description2}"
+			]
 			id: "7396DDBFF4D4ECC1"
 			rewards: [{
 				id: "32DDAC08D0B63645"
@@ -1147,6 +1189,7 @@
 			y: 5.5d
 		}
 		{
+			description: ["{ftbquests.chapter.mob_grinding.quest55.description1}"]
 			id: "343154008E85BAE3"
 			rewards: [{
 				id: "5B83180AF1F3A918"
@@ -1164,6 +1207,10 @@
 		}
 		{
 			dependencies: ["7396DDBFF4D4ECC1"]
+			description: [
+				"{ftbquests.chapter.mob_grinding.quest56.description1}"
+				"{ftbquests.chapter.mob_grinding.quest56.description2}"
+			]
 			id: "4F4A0970FD4D5A3E"
 			rewards: [{
 				id: "75D394E2C77FD820"
@@ -1286,9 +1333,13 @@
 		{
 			dependencies: ["64F63DCDA106EC3B"]
 			description: [
+				"{ftbquests.chapter.mob_grinding.quest63.description1}"
 				""
+				"{ftbquests.chapter.mob_grinding.quest63.description2}"
 				""
+				"{ftbquests.chapter.mob_grinding.quest63.description3}"
 				""
+				"{ftbquests.chapter.mob_grinding.quest63.description4}"
 			]
 			id: "03C8AD5F473EA51D"
 			rewards: [{
@@ -1408,6 +1459,10 @@
 			y: 9.0d
 		}
 		{
+			description: [
+				"{ftbquests.chapter.mob_grinding.quest70.description1}"
+				"{ftbquests.chapter.mob_grinding.quest70.description2}"
+			]
 			id: "755178C0306F9ADF"
 			rewards: [{
 				id: "4AA0073BEDBAFDB8"
@@ -1424,6 +1479,10 @@
 			y: 7.0d
 		}
 		{
+			description: [
+				"{ftbquests.chapter.mob_grinding.quest71.description1}"
+				"{ftbquests.chapter.mob_grinding.quest71.description2}"
+			]
 			id: "03E6F3D025F933FD"
 			rewards: [{
 				id: "6A5B032CA764E7A7"
@@ -1474,6 +1533,10 @@
 			y: 3.0d
 		}
 		{
+			description: [
+				"{ftbquests.chapter.mob_grinding.quest74.description1}"
+				"{ftbquests.chapter.mob_grinding.quest74.description2}"
+			]
 			id: "163EEE264D1C12B2"
 			rewards: [{
 				id: "262EB4622116F97F"
@@ -1491,8 +1554,11 @@
 		}
 		{
 			description: [
+				"{ftbquests.chapter.mob_grinding.quest75.description1}"
 				""
+				"{ftbquests.chapter.mob_grinding.quest75.description2}"
 				""
+				"{ftbquests.chapter.mob_grinding.quest75.description3}"
 			]
 			id: "0E0367D5C2B35F37"
 			min_width: 300
@@ -1504,21 +1570,25 @@
 			size: 2.0d
 			tasks: [{
 				id: "2D63A9B90B940FA3"
-				title: "{ftbquests.chapter.mob_grinding.questE0367D5C2B35F37.task.3270644366629408675.title}"
+				title: "{ftbquests.chapter.mob_grinding.quest75.task_3270644366629408675.title}"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.mob_grinding.questE0367D5C2B35F37.title}"
+			title: "{ftbquests.chapter.mob_grinding.quest75.title}"
 			x: 4.0d
 			y: 3.0d
 		}
 		{
+			description: [
+				"{ftbquests.chapter.mob_grinding.quest76.description1}"
+				"{ftbquests.chapter.mob_grinding.quest76.description2}"
+			]
 			id: "32E906F55B0D9F31"
 			invisible: true
 			optional: true
 			shape: "circle"
 			tasks: [{
 				id: "111A6F2CA186260C"
-				title: "{ftbquests.chapter.mob_grinding.quest32E906F55B0D9F31.task.1232419685518419468.title}"
+				title: "{ftbquests.chapter.mob_grinding.quest76.task_1232419685518419468.title}"
 				type: "checkmark"
 			}]
 			x: 2.0d

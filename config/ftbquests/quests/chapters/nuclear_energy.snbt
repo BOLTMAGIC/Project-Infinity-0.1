@@ -1794,12 +1794,12 @@
 		{
 			dependencies: ["547037A1C1BBB81F"]
 			description: [
-				"The Fission Reactor Designer is used to create reactor designs without the use of external planners."
+				"{ftbquests.chapter.nuclear_energy.quest59.description1}"
 				""
-				"&lUse this in place of external planners!&r"
+				"{ftbquests.chapter.nuclear_energy.quest59.description2}"
 			]
 			id: "553B7781D5C3F599"
-			subtitle: "Internal Planner"
+			subtitle: "{ftbquests.chapter.nuclear_energy.quest59.subtitle}"
 			tasks: [{
 				id: "35B0BF3D627A1E81"
 				item: "nuclearcraft:fission_reactor_designer"

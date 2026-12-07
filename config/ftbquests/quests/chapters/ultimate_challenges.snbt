@@ -1267,7 +1267,7 @@
 			}]
 			tasks: [{
 				id: "592DD0B75BC13E1C"
-				title: "Click when in hardcore"
+				title: "{ftbquests.chapter.ultimate_challenges.quest42.task_6426021729264549404.title}"
 				type: "checkmark"
 			}]
 			x: 4.5d

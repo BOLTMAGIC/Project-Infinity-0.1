@@ -1,14 +1,14 @@
 ServerEvents.recipes((event) => {
-  // ---------- Einstellungen ----------
+  // ---------- Settings ----------
   const SOUL_AMOUNT = 12800;
-  const MAX_INPUTS = 12;
-  const RESEARCH_BASE_COST = 32;
   const RESEARCH_DURATION = 1200;
   const RESEARCH_POWER = 268435456;
   const CRAFT_TIME = 60;
-  const FIRST_PREREQUISITE = 'molecularmanipulator:research/ae_foundation';
 
-  // ---------- Helfer ----------
+  // Currently unused: one level per cell, kept for future research-level binding
+  const LEVEL_MAP = [1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 9];
+
+  // ---------- Helpers ----------
   const idOf = (key) => key.toLowerCase().replace(/ /g, '_');
   const ing = (item, count) => ({ ingredient: { item: item }, count: count });
   const fluid = (id, amount) => ({ '#t': 'ae2:f', id: id, '#': amount });
@@ -25,17 +25,21 @@ ServerEvents.recipes((event) => {
     tag: tagObj,
   });
 
+  // NBT of a Mekanism supreme fluid tank filled with the given fluid
   const TANK_NBT = (fluidId) => ({
     mekData: {
       FluidTanks: [{ stored: { Amount: 32768000, FluidName: fluidId } }],
     },
   });
 
+  // NBT of the custom fluid tank token
   const TOKEN_NBT = (fluidId) => ({
     fluid_id: fluidId,
     tank_level: 'supreme',
   });
 
+  // Research depths: parallel and material multiplier per level
+  // Strings are used on purpose (the last value exceeds JS number precision)
   function buildDepths () {
     const depths = [{ parallel: '1' }];
     const parallel = [
@@ -61,6 +65,7 @@ ServerEvents.recipes((event) => {
   }
   const DEPTHS = buildDepths();
 
+  // Items required by every infinity cell recipe
   const BASE_ITEMS = items([
     ['compressium:cobblestone_6', 1],
     ['neoecoae:eco_item_cell_housing', 1],
@@ -72,12 +77,15 @@ ServerEvents.recipes((event) => {
   const MAIN_FLUID = { id: 'insaneae2addons:research_fluid', amount: 320000 };
   const EXTRA_FLUID = fluid('advanced_ae:quantum_infusion_source', 320000);
 
+  // Shared extra items for all fluid cells
   const FLUID_CELL_BASE = [
     ['ae2:singularity', 128],
     ['advanced_ae:quantum_alloy_block', 64],
     ['industrialforegoing:pink_slime_ingot', 64],
   ];
 
+  // ---------- Cell definitions ----------
+  // type: 'i' = item cell, 'f' = fluid cell
   const cells = [
     {
       key: 'Cobblestone',
@@ -258,48 +266,101 @@ ServerEvents.recipes((event) => {
     },
   ];
 
-  cells.forEach((cell, index) => {
-    const stage = index + 1;
-    const id = idOf(cell.key);
-    const researchId = 'kubejs:infinity_cell_research/' + id;
-    const recipeId = 'kubejs:infinity_cell/' + id;
-    const previous =
-      stage === 1
-        ? FIRST_PREREQUISITE
-        : 'kubejs:infinity_cell_research/' + idOf(cells[index - 1].key);
-
-    const ingredients = BASE_ITEMS.concat(items(cell.extra));
-    const aeInputs = [EXTRA_FLUID, soul(SOUL_AMOUNT)].concat(
-      cell.aeItems || []
+  // Sanity check: LEVEL_MAP must match the number of cells
+  if (LEVEL_MAP.length !== cells.length) {
+    console.warn(
+      '[InfinityCells] LEVEL_MAP has ' +
+        LEVEL_MAP.length +
+        ' entries, but there are ' +
+        cells.length +
+        ' cells.'
     );
+  }
 
-    if (ingredients.length + aeInputs.length > MAX_INPUTS) {
-      console.warn(
-        '[InfinityCells] ' +
-          cell.key +
-          ' hat ' +
-          (ingredients.length + aeInputs.length) +
-          ' Inputs, erlaubt sind ' +
-          MAX_INPUTS
-      );
-    }
+  const recipeIdOf = (cell) => 'kubejs:infinity_cell/' + idOf(cell.key);
+
+  // ---------- One research for all cells ----------
+  function registerCellResearch () {
+    const allRecipes = cells.map(recipeIdOf);
 
     event
       .custom({
         type: 'molecularmanipulator:matter_research',
-        title: 'Infinity Cell: ' + cell.key,
-        stage: stage,
-        sort_order: 100 + stage,
-        prerequisites: [previous],
+        title: 'Infinity Cells',
+        stage: 1,
+        sort_order: 101,
+        prerequisites: [
+          'molecularmanipulator:research/ae_foundation',
+          'molecularmanipulator:research/event_horizon',
+          'molecularmanipulator:research/nomai_materials',
+          'molecularmanipulator:research/omni_computation',
+          'molecularmanipulator:research/sequence_array',
+        ],
         ingredients: [
-          ing('ae2:fluix_crystal', String(RESEARCH_BASE_COST * stage)),
+          ing('ae2:fluix_crystal', 4096),
+          ing('ae2:singularity', 256),
+          ing('advanced_ae:quantum_alloy_block', 256),
+          ing('minecraft:netherite_block', 128),
+          ing('insaneae2addons:super_singularity', 16),
         ],
         duration: RESEARCH_DURATION,
         ae_per_tick: RESEARCH_POWER,
-        unlocks: [recipeId],
+        // Unlocks every infinity cell recipe
+        unlocks: allRecipes,
         depths: DEPTHS,
       })
-      .id(researchId);
+      .id('kubejs:infinity_cell_research/all');
+  }
+  registerCellResearch();
+
+  // ---------- Singularity research ----------
+  function registerSingularityResearch () {
+    event
+      .custom({
+        type: 'molecularmanipulator:matter_research',
+        title: 'Singularity',
+        stage: 9,
+        sort_order: 102,
+        prerequisites: [
+          'molecularmanipulator:research/ae_foundation',
+          'molecularmanipulator:research/event_horizon',
+          'molecularmanipulator:research/nomai_materials',
+          'molecularmanipulator:research/omni_computation',
+          'molecularmanipulator:research/sequence_array',
+          'kubejs:infinity_cell_research/all',
+        ],
+        prerequisite_levels: {
+          'molecularmanipulator:research/ae_foundation': 9,
+          'molecularmanipulator:research/event_horizon': 9,
+          'molecularmanipulator:research/nomai_materials': 9,
+          'molecularmanipulator:research/omni_computation': 9,
+          'molecularmanipulator:research/sequence_array': 9,
+          'kubejs:infinity_cell_research/all': 9,
+        },
+        ingredients: [
+          ing('ae2omnicells:singularity_block', 4096),
+          ing('advanced_ae:shattered_singularity', 256),
+          ing('ae2omnicells:spent_nuclear_waste_singularity', 256),
+          ing('extendedae_plus:oblivion_singularity', 128),
+          ing('insaneae2addons:super_singularity', 16),
+        ],
+        duration: RESEARCH_DURATION,
+        ae_per_tick: RESEARCH_POWER,
+        // Unlocks the singularity recipe below
+        unlocks: ['kubejs:singularity'],
+        depths: DEPTHS,
+      })
+      // Research ID differs from the recipe ID to avoid a clash
+      .id('kubejs:singularity_research');
+  }
+  registerSingularityResearch();
+
+  // ---------- Infinity cell recipes ----------
+  cells.forEach((cell) => {
+    const ingredients = BASE_ITEMS.concat(items(cell.extra));
+    const aeInputs = [EXTRA_FLUID, soul(SOUL_AMOUNT)].concat(
+      cell.aeItems || []
+    );
 
     event
       .custom({
@@ -311,6 +372,7 @@ ServerEvents.recipes((event) => {
           {
             id: 'expatternprovider:infinity_cell',
             count: 1,
+            // Sets the cell's record (item or fluid) via NBT
             nbt:
               '{record:{"#c":"ae2:' +
               cell.type +
@@ -323,6 +385,36 @@ ServerEvents.recipes((event) => {
         ae_per_tick: cell.power,
         requires_research: true,
       })
-      .id(recipeId);
+      .id(recipeIdOf(cell));
   });
+
+  // ---------- Singularity recipe ----------
+  // Placeholder amounts: adjust to your balancing
+  event
+    .custom({
+      type: 'molecularmanipulator:matter_fabrication',
+      ingredients: [
+        ing('ae2:singularity', 64),
+        ing('insaneae2addons:super_singularity', 1),
+        ing('advanced_ae:quantum_alloy_block', 64),
+      ],
+      // Main fluid required by the recipe
+      fluid_input: {
+        id: 'molecularmanipulator:singularity_sequence_matter',
+        amount: 3000,
+      },
+      // Soul input, same as in the cell recipes (remove if not wanted)
+      ae_inputs: [soul(6400)],
+      results: [
+        {
+          id: 'ae2omnicells:singularity_block',
+          count: 256000,
+        },
+      ],
+      processing_time: CRAFT_TIME,
+      ae_per_tick: 65536,
+      // Unlocked by "kubejs:singularity_research"
+      requires_research: true,
+    })
+    .id('kubejs:singularity');
 });

@@ -106,7 +106,7 @@
 				item: "kubejs:infinity_1"
 				type: "item"
 			}]
-			x: -15.0d
+			x: -17.0d
 			y: 0.0d
 		}
 		{
@@ -114,8 +114,6 @@
 				"39DCFBD8A110EB53"
 				"195A8D5F6476876A"
 				"5675CF73AF40A9D8"
-				"3F546D112F96CB64"
-				"03358A21E22401B0"
 			]
 			description: ["{ftbquests.chapter.endgame.quest3.description1}"]
 			id: "3C7ABEC92AFECACE"
@@ -466,8 +464,11 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["3F546D112F96CB64"]
-			hide_dependency_lines: true
+			dependencies: [
+				"3F546D112F96CB64"
+				"03358A21E22401B0"
+				"317EDDB3727E8BCA"
+			]
 			id: "39DCFBD8A110EB53"
 			tasks: [{
 				id: "47A52E5267795785"
@@ -475,31 +476,37 @@
 				type: "item"
 			}]
 			x: -15.0d
-			y: -1.5d
+			y: -1.0d
 		}
 		{
-			dependencies: ["3F546D112F96CB64"]
-			hide_dependency_lines: true
+			dependencies: [
+				"3F546D112F96CB64"
+				"03358A21E22401B0"
+				"317EDDB3727E8BCA"
+			]
 			id: "195A8D5F6476876A"
 			tasks: [{
 				id: "71FFD42398C89BA6"
 				item: "kubejs:infinity_1_666666"
 				type: "item"
 			}]
-			x: -14.0d
-			y: -1.5d
+			x: -15.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["3F546D112F96CB64"]
-			hide_dependency_lines: true
+			dependencies: [
+				"3F546D112F96CB64"
+				"03358A21E22401B0"
+				"317EDDB3727E8BCA"
+			]
 			id: "5675CF73AF40A9D8"
 			tasks: [{
 				id: "3BAE5BF57E8F12C5"
 				item: "kubejs:infinity_1_999999"
 				type: "item"
 			}]
-			x: -13.0d
-			y: -1.5d
+			x: -15.0d
+			y: 1.0d
 		}
 		{
 			description: ["{ftbquests.chapter.endgame.quest17.description1}"]
@@ -513,7 +520,7 @@
 			y: 1.5d
 		}
 		{
-			description: ["{ftbquests.chapter.endgame.quest19.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest18.description1}"]
 			id: "60340E1C5D797B8B"
 			tasks: [{
 				id: "20A3269A481D47BA"
@@ -524,7 +531,7 @@
 			y: 1.5d
 		}
 		{
-			description: ["{ftbquests.chapter.endgame.quest20.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest19.description1}"]
 			id: "2FDE02E1D08FACF0"
 			tasks: [{
 				id: "375B8D43DAF3B812"
@@ -535,7 +542,7 @@
 			y: -1.5d
 		}
 		{
-			description: ["{ftbquests.chapter.endgame.quest21.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest20.description1}"]
 			id: "6B5FA0A7B13FB222"
 			tasks: [{
 				id: "18477D920D568DC6"
@@ -546,7 +553,7 @@
 			y: 1.5d
 		}
 		{
-			description: ["{ftbquests.chapter.endgame.quest22.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest21.description1}"]
 			id: "4E15BCE4E4C16522"
 			tasks: [{
 				id: "15D810B24CE24719"
@@ -557,7 +564,7 @@
 			y: 1.5d
 		}
 		{
-			description: ["{ftbquests.chapter.endgame.quest23.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest22.description1}"]
 			id: "19F5F1A98758644F"
 			tasks: [{
 				id: "045605A8ADBEA157"
@@ -568,7 +575,7 @@
 			y: 1.5d
 		}
 		{
-			description: ["{ftbquests.chapter.endgame.quest24.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest23.description1}"]
 			id: "6A5EA1F9F5A29562"
 			tasks: [{
 				id: "64AA0A4D4CDAE68E"
@@ -579,7 +586,7 @@
 			y: -1.5d
 		}
 		{
-			description: ["{ftbquests.chapter.endgame.quest25.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest24.description1}"]
 			id: "1C55B400F87F2E30"
 			tasks: [{
 				id: "364D694EB2729EA8"
@@ -590,7 +597,7 @@
 			y: -1.5d
 		}
 		{
-			description: ["{ftbquests.chapter.endgame.quest26.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest25.description1}"]
 			id: "0455DC33402F62ED"
 			tasks: [{
 				id: "4A9044C8D62C54BF"
@@ -602,7 +609,7 @@
 		}
 		{
 			dependencies: ["0655518D6121D895"]
-			description: ["{ftbquests.chapter.endgame.quest27.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest26.description1}"]
 			hide_dependency_lines: true
 			id: "4BA5F26B5B8EE166"
 			rewards: [{
@@ -620,7 +627,7 @@
 		}
 		{
 			dependencies: ["521A9A01B5164883"]
-			description: ["{ftbquests.chapter.endgame.quest28.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest27.description1}"]
 			hide_dependency_lines: true
 			id: "5517133471DC09BD"
 			rewards: [{
@@ -640,7 +647,7 @@
 		}
 		{
 			dependencies: ["5DFFD443320EFE05"]
-			description: ["{ftbquests.chapter.endgame.quest29.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest28.description1}"]
 			id: "0655518D6121D895"
 			rewards: [
 				{
@@ -655,13 +662,13 @@
 				}
 			]
 			size: 2.0d
-			subtitle: "{ftbquests.chapter.endgame.quest29.subtitle}"
+			subtitle: "{ftbquests.chapter.endgame.quest28.subtitle}"
 			tasks: [{
 				id: "4236DA7D93A05944"
 				item: "avaritia:infinity_ingot"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.endgame.quest29.title}"
+			title: "{ftbquests.chapter.endgame.quest28.title}"
 			x: 0.0d
 			y: -6.5d
 		}
@@ -674,11 +681,9 @@
 				"043E076A15FEA295"
 			]
 			description: [
-				"{ftbquests.chapter.endgame.quest30.description1}"
+				"{ftbquests.chapter.endgame.quest29.description1}"
 				""
-				"{ftbquests.chapter.endgame.quest30.description2}"
 				""
-				"{ftbquests.chapter.endgame.quest30.description3}"
 			]
 			hide_dependency_lines: false
 			id: "323A1A1FC1EFDB3C"
@@ -697,7 +702,7 @@
 		}
 		{
 			dependencies: ["521A9A01B5164883"]
-			description: ["{ftbquests.chapter.endgame.quest31.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest30.description1}"]
 			hide_dependency_lines: true
 			id: "4BBDF891BA7E80FA"
 			rewards: [{
@@ -718,9 +723,8 @@
 		{
 			dependencies: ["0655518D6121D895"]
 			description: [
-				"{ftbquests.chapter.endgame.quest32.description1}"
+				"{ftbquests.chapter.endgame.quest31.description1}"
 				""
-				"{ftbquests.chapter.endgame.quest32.description2}"
 			]
 			hide_dependency_lines: true
 			id: "7C99573295E44B39"
@@ -739,7 +743,7 @@
 		}
 		{
 			dependencies: ["521A9A01B5164883"]
-			description: ["{ftbquests.chapter.endgame.quest33.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest32.description1}"]
 			hide_dependency_lines: true
 			id: "43A9E1D20CBB7953"
 			rewards: [{
@@ -759,7 +763,7 @@
 		}
 		{
 			dependencies: ["0655518D6121D895"]
-			description: ["{ftbquests.chapter.endgame.quest34.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest33.description1}"]
 			hide_dependency_lines: true
 			id: "4A44BE9FEAD9C1FA"
 			rewards: [{
@@ -777,7 +781,7 @@
 		}
 		{
 			dependencies: ["0655518D6121D895"]
-			description: ["{ftbquests.chapter.endgame.quest35.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest34.description1}"]
 			hide_dependency_lines: true
 			id: "7886259DD0D4DE2E"
 			rewards: [{
@@ -795,7 +799,7 @@
 		}
 		{
 			dependencies: ["521A9A01B5164883"]
-			description: ["{ftbquests.chapter.endgame.quest36.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest35.description1}"]
 			hide_dependency_lines: true
 			id: "60818F9831A43098"
 			rewards: [{
@@ -816,9 +820,8 @@
 		{
 			dependencies: ["0655518D6121D895"]
 			description: [
-				"{ftbquests.chapter.endgame.quest37.description1}"
+				"{ftbquests.chapter.endgame.quest36.description1}"
 				""
-				"{ftbquests.chapter.endgame.quest37.description2}"
 			]
 			id: "7DE8DFF661A344B5"
 			rewards: [{
@@ -850,13 +853,13 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.endgame.quest37.title}"
+			title: "{ftbquests.chapter.endgame.quest36.title}"
 			x: 0.0d
 			y: -3.0d
 		}
 		{
 			dependencies: ["0655518D6121D895"]
-			description: ["{ftbquests.chapter.endgame.quest38.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest37.description1}"]
 			hide_dependency_lines: true
 			id: "13CD0F61D7641FB2"
 			rewards: [{
@@ -874,7 +877,7 @@
 		}
 		{
 			dependencies: ["0655518D6121D895"]
-			description: ["{ftbquests.chapter.endgame.quest39.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest38.description1}"]
 			hide_dependency_lines: true
 			id: "2B6C9F6B12829D8D"
 			rewards: [{
@@ -896,7 +899,7 @@
 				"0655518D6121D895"
 			]
 			dependency_requirement: "one_started"
-			description: ["{ftbquests.chapter.endgame.quest40.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest39.description1}"]
 			hide_dependency_lines: true
 			id: "235B2D5663AA3389"
 			rewards: [{
@@ -915,9 +918,8 @@
 		{
 			dependencies: ["0655518D6121D895"]
 			description: [
-				"{ftbquests.chapter.endgame.quest41.description1}"
+				"{ftbquests.chapter.endgame.quest40.description1}"
 				""
-				"{ftbquests.chapter.endgame.quest41.description2}"
 			]
 			hide_dependency_lines: true
 			id: "17C196960A05DCE9"
@@ -936,7 +938,7 @@
 		}
 		{
 			dependencies: ["0655518D6121D895"]
-			description: ["{ftbquests.chapter.endgame.quest42.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest41.description1}"]
 			hide_dependency_lines: true
 			id: "5472A8F5567A7169"
 			rewards: [{
@@ -954,7 +956,7 @@
 		}
 		{
 			dependencies: ["323A1A1FC1EFDB3C"]
-			description: ["{ftbquests.chapter.endgame.quest43.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest42.description1}"]
 			id: "44E129F742C860C1"
 			rewards: [{
 				id: "61A60B8637D628A3"
@@ -973,7 +975,7 @@
 		}
 		{
 			dependencies: ["0655518D6121D895"]
-			description: ["{ftbquests.chapter.endgame.quest44.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest43.description1}"]
 			hide_dependency_lines: true
 			id: "14F29286355F410F"
 			rewards: [{
@@ -990,7 +992,7 @@
 			y: -5.5d
 		}
 		{
-			description: ["{ftbquests.chapter.endgame.quest45.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest44.description1}"]
 			icon: {
 				Count: 1
 				id: "ftbquests:custom_icon"
@@ -1007,7 +1009,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "180DEF59CE3BA87E"
-				title: "{ftbquests.chapter.endgame.quest45.task_1733304600598653054.title}"
+				title: "{ftbquests.chapter.endgame.quest44.task_1733304600598653054.title}"
 				type: "checkmark"
 			}]
 			x: 0.0d
@@ -1015,7 +1017,7 @@
 		}
 		{
 			dependencies: ["521A9A01B5164883"]
-			description: ["{ftbquests.chapter.endgame.quest46.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest45.description1}"]
 			hide_dependency_lines: true
 			id: "0E35F825E5044891"
 			rewards: [{
@@ -1034,7 +1036,7 @@
 			y: 4.0d
 		}
 		{
-			description: ["{ftbquests.chapter.endgame.quest47.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest46.description1}"]
 			id: "2FD605E824063266"
 			tasks: [{
 				id: "337579850C099479"
@@ -1046,7 +1048,7 @@
 		}
 		{
 			dependencies: ["0655518D6121D895"]
-			description: ["{ftbquests.chapter.endgame.quest48.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest47.description1}"]
 			hide_dependency_lines: true
 			id: "0B6FF25ADFFB8D3C"
 			rewards: [{
@@ -1064,7 +1066,7 @@
 		}
 		{
 			dependencies: ["0655518D6121D895"]
-			description: ["{ftbquests.chapter.endgame.quest49.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest48.description1}"]
 			hide_dependency_lines: true
 			id: "22AEEC2C287F2E35"
 			rewards: [{
@@ -1100,9 +1102,8 @@
 		{
 			dependencies: ["22AEEC2C287F2E35"]
 			description: [
-				"{ftbquests.chapter.endgame.quest50.description1}"
+				"{ftbquests.chapter.endgame.quest49.description1}"
 				""
-				"{ftbquests.chapter.endgame.quest50.description2}"
 			]
 			id: "398C10075F942F86"
 			rewards: [{
@@ -1141,7 +1142,7 @@
 		}
 		{
 			dependencies: ["521A9A01B5164883"]
-			description: ["{ftbquests.chapter.endgame.quest51.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest50.description1}"]
 			hide_dependency_lines: true
 			id: "16774FB1B0A2DE27"
 			rewards: [{
@@ -1161,7 +1162,7 @@
 		}
 		{
 			dependencies: ["1993AC2EE12E3DA3"]
-			description: ["{ftbquests.chapter.endgame.quest52.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest51.description1}"]
 			hide_dependency_lines: true
 			id: "479F51AE1B57F3C7"
 			rewards: [{
@@ -1186,7 +1187,7 @@
 		}
 		{
 			dependencies: ["0655518D6121D895"]
-			description: ["{ftbquests.chapter.endgame.quest53.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest52.description1}"]
 			hide_dependency_lines: true
 			id: "77D4D49AC6394FBE"
 			rewards: [{
@@ -1204,7 +1205,7 @@
 		}
 		{
 			dependencies: ["0655518D6121D895"]
-			description: ["{ftbquests.chapter.endgame.quest54.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest53.description1}"]
 			hide_dependency_lines: true
 			id: "45E877F190233EB2"
 			rewards: [{
@@ -1221,7 +1222,7 @@
 			y: -6.5d
 		}
 		{
-			description: ["{ftbquests.chapter.endgame.quest55.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest54.description1}"]
 			id: "1993AC2EE12E3DA3"
 			rewards: [{
 				count: 2
@@ -1234,16 +1235,15 @@
 				item: "extendedcrafting:the_ultimate_ingot"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.endgame.quest55.title}"
+			title: "{ftbquests.chapter.endgame.quest54.title}"
 			x: 0.0d
 			y: -10.0d
 		}
 		{
 			dependencies: ["1993AC2EE12E3DA3"]
 			description: [
-				"{ftbquests.chapter.endgame.quest56.description1}"
+				"{ftbquests.chapter.endgame.quest55.description1}"
 				""
-				"{ftbquests.chapter.endgame.quest56.description2}"
 			]
 			id: "5DFFD443320EFE05"
 			rewards: [{
@@ -1256,13 +1256,13 @@
 				item: "avaritia:infinity_catalyst"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.endgame.quest56.title}"
+			title: "{ftbquests.chapter.endgame.quest55.title}"
 			x: 0.0d
 			y: -8.5d
 		}
 		{
 			dependencies: ["521A9A01B5164883"]
-			description: ["{ftbquests.chapter.endgame.quest57.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest56.description1}"]
 			hide_dependency_lines: true
 			id: "6B0714989098CFE0"
 			rewards: [{
@@ -1281,7 +1281,7 @@
 		}
 		{
 			dependencies: ["521A9A01B5164883"]
-			description: ["{ftbquests.chapter.endgame.quest58.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest57.description1}"]
 			hide_dependency_lines: true
 			id: "5355037DE32453B3"
 			rewards: [{
@@ -1300,7 +1300,7 @@
 		}
 		{
 			dependencies: ["0655518D6121D895"]
-			description: ["{ftbquests.chapter.endgame.quest59.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest58.description1}"]
 			hide_dependency_lines: true
 			id: "646F96E52932989E"
 			rewards: [{
@@ -1327,9 +1327,8 @@
 		{
 			dependencies: ["0655518D6121D895"]
 			description: [
-				"{ftbquests.chapter.endgame.quest60.description1}"
+				"{ftbquests.chapter.endgame.quest59.description1}"
 				""
-				"{ftbquests.chapter.endgame.quest60.description2}"
 			]
 			hide_dependency_lines: true
 			id: "161CBE22529FBB2A"
@@ -1348,7 +1347,7 @@
 		}
 		{
 			dependencies: ["521A9A01B5164883"]
-			description: ["{ftbquests.chapter.endgame.quest61.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest60.description1}"]
 			hide_dependency_lines: true
 			id: "3B0507DCBA7A29E1"
 			rewards: [{
@@ -1368,7 +1367,7 @@
 		}
 		{
 			dependencies: ["0655518D6121D895"]
-			description: ["{ftbquests.chapter.endgame.quest62.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest61.description1}"]
 			hide_dependency_lines: true
 			id: "043E076A15FEA295"
 			rewards: [{
@@ -1386,7 +1385,7 @@
 		}
 		{
 			dependencies: ["0655518D6121D895"]
-			description: ["{ftbquests.chapter.endgame.quest63.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest62.description1}"]
 			hide_dependency_lines: true
 			id: "2459E23270787AF4"
 			rewards: [{
@@ -1404,7 +1403,7 @@
 		}
 		{
 			dependencies: ["0655518D6121D895"]
-			description: ["{ftbquests.chapter.endgame.quest64.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest63.description1}"]
 			hide_dependency_lines: true
 			id: "59878736F7247783"
 			rewards: [{
@@ -1422,7 +1421,7 @@
 		}
 		{
 			dependencies: ["0655518D6121D895"]
-			description: ["{ftbquests.chapter.endgame.quest65.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest64.description1}"]
 			hide_dependency_lines: true
 			id: "7047436B7D697695"
 			rewards: [{
@@ -1440,7 +1439,7 @@
 		}
 		{
 			dependencies: ["521A9A01B5164883"]
-			description: ["{ftbquests.chapter.endgame.quest66.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest65.description1}"]
 			hide_dependency_lines: true
 			id: "635928E30BAF5016"
 			rewards: [{
@@ -1459,7 +1458,6 @@
 		}
 		{
 			dependencies: ["521A9A01B5164883"]
-			description: ["{ftbquests.chapter.endgame.quest67.description1}"]
 			hide_dependency_lines: true
 			id: "17D5B951D96F9098"
 			rewards: [{
@@ -1480,26 +1478,30 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.endgame.quest67.title}"
+			title: "{ftbquests.chapter.endgame.quest66.title}"
 			x: -3.0d
 			y: 3.0d
 		}
 		{
-			dependencies: ["3F546D112F96CB64"]
-			description: ["{ftbquests.chapter.endgame.quest68.description1}"]
-			hide_dependency_lines: true
 			id: "03358A21E22401B0"
-			tasks: [{
-				id: "52EEE36F6D50BC51"
-				item: "thermal:machine_bottler"
-				type: "item"
-			}]
-			x: -14.0d
+			tasks: [
+				{
+					id: "52EEE36F6D50BC51"
+					item: "thermal:machine_bottler"
+					type: "item"
+				}
+				{
+					id: "79A586DDE73DFAFB"
+					item: "nuclearcraft:fluid_infuser"
+					type: "item"
+				}
+			]
+			x: -15.0d
 			y: -2.5d
 		}
 		{
 			dependencies: ["0655518D6121D895"]
-			description: ["{ftbquests.chapter.endgame.quest69.description1}"]
+			description: ["{ftbquests.chapter.endgame.quest68.description1}"]
 			hide_dependency_lines: true
 			id: "6493E47A8BC02704"
 			rewards: [{
@@ -1514,6 +1516,30 @@
 			}]
 			x: -6.0d
 			y: -3.5d
+		}
+		{
+			description: [
+				"{ftbquests.chapter.endgame.quest69.description1}"
+				""
+				"{ftbquests.chapter.endgame.quest69.description2}"
+				"{ftbquests.chapter.endgame.quest69.description3}"
+				"{ftbquests.chapter.endgame.quest69.description4}"
+			]
+			id: "317EDDB3727E8BCA"
+			tasks: [
+				{
+					id: "56A6B90F047143BD"
+					item: "nuclearcraft:melter"
+					type: "item"
+				}
+				{
+					id: "3597B2910AE6AF68"
+					item: "thermal:machine_crucible"
+					type: "item"
+				}
+			]
+			x: -15.0d
+			y: 2.5d
 		}
 	]
 	title: "{ftbquests.chapter.endgame.title}"

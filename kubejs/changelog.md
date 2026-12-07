@@ -1,3 +1,119 @@
+%#red%**Version 0.0.53.0**%#%
+MAKE A BACKUP AND UPDATE TO A NEW INSTANCE!!!
+
+Known issues:
+- Omnisequence and NeoEco JEI tabs will show 2 number values. This will be fixed soon
+
+Mod Info:
+- MODS UPDATED:
+    - Too many to fully list, see Please see https://github.com/BOLTMAGIC/Project-Infinity-0.1/blob/main/mods_info.md
+    - CrazyAE2 from 2.6.2 to 3.2.5 and added Insane AE2 Addons 3.2.3 !
+- MODS ADDED:
+    - Mods adding new mobs:
+        - Aether Dragon (1 new Boss, 1 new structure)
+        - Thunder Relics (1 new Boss, 1 new structure)
+        - Void Lords (5 new Bosses, 2 new structures, 8 new mobs)
+    - Mods changing bosses:
+        - Wither Plus (three stage boss, 12 skills, new model, hits harder, more hp.)
+        - Ender Dragon Plus (three stage boss, 12 skills, hits harder, more hp, needs new crystals to spawn.)
+        - More Warden Plus (three stage boss, 12 skills, new model, hits harder, more hp. normal warden still killable. right click the warden with a ender pearl)
+        - Twilight Forest Plus (all bosses got new skills, are tougher and harder to kill)
+    - Mods changing structures:
+        - Twilight Forest: Reviving Ancient Buildings (changes every arena! finally! and added a new final boss, the END CUBE. he spawns in the basement of the Final Castle)
+    - Mods fixing something:
+        - Night Config Fixes (Hopefully fixes some crashes)
+        - Reliable Replacer (replaces blocks in world to another blocks. added because of CrazyAE2 update)
+        - Sleepium
+        - Polycore
+        - Packaged Exact Input (thx to Knozy)
+        - Draconic Evolution Fixes (thx to Knozy)
+        - Lattice for AE2
+        - HPSlib (Lib from the Boss mods above)
+        - Applied Pneumatics (testing it)
+----------
+- MODS REMOVED:
+    - Born in Chaos
+    - Born In Configuration
+    - Refined Storage
+    - Cable Tiers
+    - Extra Storage
+    - Refined Polymorphism
+    - Refined Storage Addons
+    - RSRequestify
+    - RS Insert Export Upgrade
+    - RSInfinityBooster
+    - Dimensional Pockets II
+    - Cosmos Library (for Dim Pockets II)
+    - Dynamic Dungeons
+    - RFTools Dim
+    - RFTools Power
+    - RFTools Storage
+    - RFTools Control
+----------
+Recipe changes and fixes:
+- changed heat values for ExDeorum Crucible again
+- changed restonia crystal block recipe in mechanical empowerer tier 2
+- changed fake philosophers stone recipe
+- fixed crying obsidian and azure electrum ingot recipes (thx to iSithin)
+- changed recipe for soulstone and repair talisman from mazarine to crimson (easier)
+- remove recipes for the Super Assembler Matrix blocks (it's buggy and shouldn't be used)
+- Sequence Array Controller and Omni-Computation Core requires Infinity 4 (thx to DidaS!)
+- added most reaction chamber crafts to the Matter Fabrication Well Controller (thx to KYO297)
+- removed Assembler Matrix blocks recipes from the Matter Fabrication Well
+- removed Cyclic generators recipes
+- removed Curvy Energy pipes
+- changed recipes of all compressed Wind Generator (Thx to KYO297!)
+- changed recipes of Packaged Auto Crafters; it now uses the correct components instead of crystaltine component (thx to DidaS!)
+- changed Legendary Crafting Table recipe (thx to DidaS!)
+- epic crafting table (tier 5) uses ultimate table (tier 4) and not elite table (tier 3) in the recipe (thx to DidaS!)
+- infinity 1 recipe change. uses supremium ingot instead of awakened supremium ingot
+- infinity 1.3333, 1.6666, 1.9999 recipe change. uses 1000 mB of fluid not 500 mB (thx to DidaS!)
+- infinity 2 recipe change. uses diamond lattice block (thx to DidaS!)
+- infinity 3 recipe change. uses nitro crystal block
+- infinity 4 recipe change. needs draconic evolution fusion crafting and uses awakened supremium ingot (thx to DidaS)
+- infinity 5 recipe change. uses enderio octadic capacitor (thx to DidaS)
+- infinity 6 recipe change. uses redstone ingot and lapis singularity (thx to DidaS)
+- infinity 8 recipe got removed and replaced with a WIP recipe
+- infinity 9 research change. you need 3 Infinity Blocks to research inf9 (it was 8 before)
+- changed recipe for extendedcrafting compressor from Inf 8 to inf 5 (thx to DidaS)
+- changed philosophers stone recipe from octadic capacitor to cobalt capacitor (thx to DidaS)
+- insanium essence needs awakened supremium essence instead of supremium essence (thx to DidaS)
+- added a recipe for soul lava
+- removed dense, denser and densest neutronium collector recipes (thx to DidaS!)
+- added a way to get neutronium (thx to DidaS!)
+- removed tag "glass" from managlass and alfglass
+- removed unused co processing units from MEGA
+- removed all auto tables from extendedcrafting
+- removed everlsatingabilities combined totem craft
+- changed Bunny Steel Ingot to use 2 Rabbit's foot
+- removed neutronium seeds (thx to DidaS!)
+- removed lifedrain scepter
+- removed JDT hoes and farmland
+- removed Infinity Cell Multiblock
+- added a recipe to get singularity blocks
+- changed recipe for Blood Altar Tier Cards so it's 4 way symetrical and the Cradle always work
+- added niter, cinnabar, apatite, ruby and sapphire to Sand sieving
+- removed Reaction Chamber crafts from Mechanical Empowerer Tier 2, use the Omnisequence Matter Fabrication Well
+- made Mekanism Extra's Creative Upgrade craft use Fluid Tanks instead of buckets
+- made a Mekanism Extra's Creative Upgrade craft with Fluid Tank Tokens
+- gate Mekanism Gravitational Modulation Unit behind Infinity 4
+- fixed Flux Infused Oil recipe not working in all fluid input configurations
+
+Quests changes:
+- added a draconic evolution questline (thx to zeteeny22 and alphawuff!)
+- changed Woot questline (thx to Clood!)
+
+Other changes:
+- added compressium dirt 1x - 9x the correct tags (thx to luminosity)
+- changed botany pots upgrades from 2x, 6x, 10x to 2x, 3x, 5x
+- added Fake Creative Jetpack to fix nbt issues
+- changed geckolib model for the infinity crucible (thx to Ketchup)
+- Blood Magic Addon now has ME Cells to hold Life Essence(Blood)
+- added aurora.fsh from twilight iris xe fix to fix twilight forest crash on startup
+- added minecraft:*snowy* and nuclearcraft:wasteland to skyblock builder biome ban list
+----------
+----------
+----------
 %#red%**Version 0.0.52.0**%#%
 
 MAKE A BACKUP AND UPDATE TO A NEW INSTANCE!!!
@@ -248,33 +364,3 @@ Recipe changes and fixes:
 Mod changes and fixes:
 - Masterful Machinery fixed priority setter and improved energy consumption handling
 - reenabled entity acceleration card 1-4 for the ECO - Integrated Working Station
-----------
-----------
-----------
-%#red%**Version 0.0.51.2**%#%
-
-MAKE A BACKUP AND UPDATE TO A NEW INSTANCE!!!
-
-If you want the new EnchantmentLimiter settings you need to place the "enchantlimiter-server.toml" from defaultconfig into your saves serverconfig folder
-
-Mod Info:
-- MODS ADDED:
-    - ProjectCell (will replace AppliedE)
-    - OmniSequence Transfinite (AE2 Addon with big endgame multiblocks)
-    - Nolijium (thx to DSans404) (you now can disabled particles again)
-    - Fastvancements (removed Icterine last update over 2.5 years ago)
-    - Collections Of Optimizations (thats really the name)
-----------
-Recipe changes and fixes:
-- fixed ur-ghast HNN model, need to kill him 2 times not 6 times
-- fixed cobblestone and water recipe in the Inf Cell factory (thx to s n.)
-- fixed Applied Flux portable FE cell recipes
-- fixed cryotheum solution
-- fixed ultimate seed recipe (put the phil stone more in the mid)
-- changed recipe for reaction chamber
-- changed recipe for blood generator so there is no NBT
-- removed all appliedE recipes
-    - use the new ProjectCell Item
-- added loot fabrication plant tier 2
-- fix prediction chamber NBT
-- added a recipe for time crystals

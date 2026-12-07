@@ -1,4 +1,19 @@
 ServerEvents.recipes((event) => {
+  function create_conduit_craft (event, output, input) {
+    event.shaped(output, ['000', '111', '000'], {
+      0: input[0],
+      1: input[1],
+    });
+  }
+
+  function create_conduit_craft2 (event, output, input) {
+    event.shaped(output, ['000', '121', '000'], {
+      0: input[0],
+      1: input[1],
+      2: input[2],
+    });
+  }
+
   create_conduit_craft(event, '8x enderio:conductive_conduit', [
     'enderio:conduit_binder',
     'minecraft:iron_ingot',

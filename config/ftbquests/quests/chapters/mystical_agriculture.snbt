@@ -4624,10 +4624,10 @@
 		}
 		{
 			description: [
-				"Kill the Mutated Enderman. "
-				"While his death animation he throws purple crystals in the air. Rightclick them with a empty hand. "
-				"Then throw a eye of ender on the purple crystals to spawn a Endersoul Hand. "
-				"It will not be full. Then kill the Mutated Enderman again and throw the Endersoul Hand on the purple crystals. "
+				"{ftbquests.chapter.mystical_agriculture.quest202.description1}"
+				"{ftbquests.chapter.mystical_agriculture.quest202.description2}"
+				"{ftbquests.chapter.mystical_agriculture.quest202.description3}"
+				"{ftbquests.chapter.mystical_agriculture.quest202.description4}"
 			]
 			id: "76729738389C5C5F"
 			min_width: 350

@@ -85,7 +85,7 @@
 			click: "https://www.youtube.com/watch?v=VvgBHT97HtM"
 			height: 0.5d
 			hover: ["ftbquests.chapter.crazy_ae2.image.hovertext2"]
-			image: "jei:textures/jei/atlas/gui/icons/info.png"
+			image: "ftbquests:textures/gui/info.png"
 			rotation: 0.0d
 			width: 0.5d
 			x: 1.5d
@@ -95,7 +95,7 @@
 			click: "https://www.youtube.com/watch?v=tP8O12OYQlQ"
 			height: 0.5d
 			hover: ["ftbquests.chapter.crazy_ae2.image.hovertext3"]
-			image: "jei:textures/jei/atlas/gui/icons/info.png"
+			image: "ftbquests:textures/gui/info.png"
 			rotation: 0.0d
 			width: 0.5d
 			x: -5.0d
@@ -832,40 +832,18 @@
 		{
 			dependencies: ["6BED74AB906CBFE5"]
 			description: [
-				"{ftbquests.chapter.crazy_ae2.quest18.description1}"
+				"{ftbquests.chapter.crazy_ae2.quest16.description1}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest18.description2}"
+				"{ftbquests.chapter.crazy_ae2.quest16.description2}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest18.description3}"
-				"{ftbquests.chapter.crazy_ae2.quest18.description4}"
-				"{ftbquests.chapter.crazy_ae2.quest18.description5}"
-				"{ftbquests.chapter.crazy_ae2.quest18.description6}"
+				"{ftbquests.chapter.crazy_ae2.quest16.description3}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest18.description7}"
-				"{ftbquests.chapter.crazy_ae2.quest18.description8}"
-				"{ftbquests.chapter.crazy_ae2.quest18.description9}"
-				"{ftbquests.chapter.crazy_ae2.quest18.description10}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest18.description11}"
-				"{ftbquests.chapter.crazy_ae2.quest18.description12}"
-				"{ftbquests.chapter.crazy_ae2.quest18.description13}"
-				"{ftbquests.chapter.crazy_ae2.quest18.description14}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest18.description15}"
-				"{ftbquests.chapter.crazy_ae2.quest18.description16}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest18.description17}"
-				"{ftbquests.chapter.crazy_ae2.quest18.description18}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest18.description19}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest18.description20}"
-				"{ftbquests.chapter.crazy_ae2.quest18.description21}"
-				"{ftbquests.chapter.crazy_ae2.quest18.description22}"
-				"{ftbquests.chapter.crazy_ae2.quest18.description23}"
-				"{ftbquests.chapter.crazy_ae2.quest18.description24}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest18.description25}"
 			]
 			id: "405242D9880E42A7"
 			min_width: 300
@@ -879,34 +857,34 @@
 				item: "insaneae2addons:entity_ticker"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.crazy_ae2.quest18.title}"
+			title: "{ftbquests.chapter.crazy_ae2.quest16.title}"
 			x: 15.0d
 			y: -4.0d
 		}
 		{
 			dependencies: ["6BED74AB906CBFE5"]
 			description: [
-				"{ftbquests.chapter.crazy_ae2.quest20.description1}"
+				"{ftbquests.chapter.crazy_ae2.quest17.description1}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest20.description2}"
+				"{ftbquests.chapter.crazy_ae2.quest17.description2}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest20.description3}"
+				"{ftbquests.chapter.crazy_ae2.quest17.description3}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest20.description4}"
+				"{ftbquests.chapter.crazy_ae2.quest17.description4}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest20.description5}"
-				"{ftbquests.chapter.crazy_ae2.quest20.description6}"
-				"{ftbquests.chapter.crazy_ae2.quest20.description7}"
-				"{ftbquests.chapter.crazy_ae2.quest20.description8}"
+				"{ftbquests.chapter.crazy_ae2.quest17.description5}"
+				"{ftbquests.chapter.crazy_ae2.quest17.description6}"
+				"{ftbquests.chapter.crazy_ae2.quest17.description7}"
+				"{ftbquests.chapter.crazy_ae2.quest17.description8}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest20.description9}"
-				"{ftbquests.chapter.crazy_ae2.quest20.description10}"
-				"{ftbquests.chapter.crazy_ae2.quest20.description11}"
+				"{ftbquests.chapter.crazy_ae2.quest17.description9}"
+				"{ftbquests.chapter.crazy_ae2.quest17.description10}"
+				"{ftbquests.chapter.crazy_ae2.quest17.description11}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest20.description12}"
-				"{ftbquests.chapter.crazy_ae2.quest20.description13}"
-				"{ftbquests.chapter.crazy_ae2.quest20.description14}"
-				"{ftbquests.chapter.crazy_ae2.quest20.description15}"
+				"{ftbquests.chapter.crazy_ae2.quest17.description12}"
+				"{ftbquests.chapter.crazy_ae2.quest17.description13}"
+				"{ftbquests.chapter.crazy_ae2.quest17.description14}"
+				"{ftbquests.chapter.crazy_ae2.quest17.description15}"
 			]
 			id: "6F6330478054EA0B"
 			rewards: [{
@@ -919,17 +897,17 @@
 				item: "insaneae2addons:mob_cell_housing"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.crazy_ae2.quest20.title}"
+			title: "{ftbquests.chapter.crazy_ae2.quest17.title}"
 			x: 15.5d
 			y: -2.0d
 		}
 		{
 			dependencies: ["6BED74AB906CBFE5"]
 			description: [
-				"{ftbquests.chapter.crazy_ae2.quest21.description1}"
-				"{ftbquests.chapter.crazy_ae2.quest21.description2}"
+				"{ftbquests.chapter.crazy_ae2.quest18.description1}"
+				"{ftbquests.chapter.crazy_ae2.quest18.description2}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest21.description3}"
+				"{ftbquests.chapter.crazy_ae2.quest18.description3}"
 			]
 			id: "0C71707A970A68B9"
 			rewards: [{
@@ -942,7 +920,7 @@
 				item: "crazyae2addons:pattern_multiplier"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.crazy_ae2.quest21.title}"
+			title: "{ftbquests.chapter.crazy_ae2.quest18.title}"
 			x: 16.0d
 			y: -3.0d
 		}
@@ -952,33 +930,33 @@
 				"7C508ADA6057400A"
 			]
 			description: [
-				"{ftbquests.chapter.crazy_ae2.quest22.description1}"
+				"{ftbquests.chapter.crazy_ae2.quest19.description1}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest22.description2}"
+				"{ftbquests.chapter.crazy_ae2.quest19.description2}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest22.description3}"
+				"{ftbquests.chapter.crazy_ae2.quest19.description3}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest22.description4}"
-				"{ftbquests.chapter.crazy_ae2.quest22.description5}"
+				"{ftbquests.chapter.crazy_ae2.quest19.description4}"
+				"{ftbquests.chapter.crazy_ae2.quest19.description5}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest22.description6}"
+				"{ftbquests.chapter.crazy_ae2.quest19.description6}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest22.description7}"
+				"{ftbquests.chapter.crazy_ae2.quest19.description7}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest22.description8}"
-				"{ftbquests.chapter.crazy_ae2.quest22.description9}"
+				"{ftbquests.chapter.crazy_ae2.quest19.description8}"
+				"{ftbquests.chapter.crazy_ae2.quest19.description9}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest22.description10}"
-				"{ftbquests.chapter.crazy_ae2.quest22.description11}"
+				"{ftbquests.chapter.crazy_ae2.quest19.description10}"
+				"{ftbquests.chapter.crazy_ae2.quest19.description11}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest22.description12}"
+				"{ftbquests.chapter.crazy_ae2.quest19.description12}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest22.description13}"
-				"{ftbquests.chapter.crazy_ae2.quest22.description14}"
-				"{ftbquests.chapter.crazy_ae2.quest22.description15}"
-				"{ftbquests.chapter.crazy_ae2.quest22.description16}"
+				"{ftbquests.chapter.crazy_ae2.quest19.description13}"
+				"{ftbquests.chapter.crazy_ae2.quest19.description14}"
+				"{ftbquests.chapter.crazy_ae2.quest19.description15}"
+				"{ftbquests.chapter.crazy_ae2.quest19.description16}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest22.description17}"
+				"{ftbquests.chapter.crazy_ae2.quest19.description17}"
 			]
 			id: "74BA545B550A5376"
 			rewards: [{
@@ -993,7 +971,7 @@
 				item: "kubejs:infinity_9"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.crazy_ae2.quest22.title}"
+			title: "{ftbquests.chapter.crazy_ae2.quest19.title}"
 			x: 14.0d
 			y: -2.0d
 		}
@@ -1003,54 +981,43 @@
 				"776B4D6ABC3FA1A8"
 			]
 			description: [
-				"{ftbquests.chapter.crazy_ae2.quest23.description1}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description1}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest23.description2}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description2}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest23.description3}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description3}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest23.description4}"
-				"{ftbquests.chapter.crazy_ae2.quest23.description5}"
-				"{ftbquests.chapter.crazy_ae2.quest23.description6}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description4}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description5}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description6}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest23.description7}"
-				"{ftbquests.chapter.crazy_ae2.quest23.description8}"
-				"{ftbquests.chapter.crazy_ae2.quest23.description9}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description7}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description8}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description9}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest23.description10}"
-				"{ftbquests.chapter.crazy_ae2.quest23.description11}"
-				"{ftbquests.chapter.crazy_ae2.quest23.description12}"
-				"{ftbquests.chapter.crazy_ae2.quest23.description13}"
-				"{ftbquests.chapter.crazy_ae2.quest23.description14}"
-				"{ftbquests.chapter.crazy_ae2.quest23.description15}"
-				"{ftbquests.chapter.crazy_ae2.quest23.description16}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description10}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description11}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description12}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description13}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description14}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description15}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description16}"
 				""
 				"{@pagebreak}"
-				"{ftbquests.chapter.crazy_ae2.quest23.description17}"
-				"{ftbquests.chapter.crazy_ae2.quest23.description18}"
-				"{ftbquests.chapter.crazy_ae2.quest23.description19}"
-				"{ftbquests.chapter.crazy_ae2.quest23.description20}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description17}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description18}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description19}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description20}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest23.description21}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description21}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest23.description22}"
-				"{ftbquests.chapter.crazy_ae2.quest23.description23}"
+				"{ftbquests.chapter.crazy_ae2.quest20.description22}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest23.description24}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest23.description25}"
-				"{ftbquests.chapter.crazy_ae2.quest23.description26}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest23.description27}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest23.description28}"
-				"{ftbquests.chapter.crazy_ae2.quest23.description29}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest23.description30}"
-				"{ftbquests.chapter.crazy_ae2.quest23.description31}"
-				"{ftbquests.chapter.crazy_ae2.quest23.description32}"
 				"{@pagebreak}"
-				"{ftbquests.chapter.crazy_ae2.quest23.image0}"
 			]
 			icon: "insaneae2addons:spawner_extractor_controller"
 			id: "352A145082DCB3F4"
@@ -1079,18 +1046,18 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.crazy_ae2.quest23.title}"
+			title: "{ftbquests.chapter.crazy_ae2.quest20.title}"
 			x: -1.0d
 			y: -0.5d
 		}
 		{
 			dependencies: ["7DF3F73F9A238F51"]
 			description: [
-				"{ftbquests.chapter.crazy_ae2.quest24.description1}"
+				"{ftbquests.chapter.crazy_ae2.quest21.description1}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest24.description2}"
+				"{ftbquests.chapter.crazy_ae2.quest21.description2}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest24.description3}"
+				"{ftbquests.chapter.crazy_ae2.quest21.description3}"
 			]
 			hide_dependent_lines: true
 			id: "5C7C5653FD5840C9"
@@ -1117,57 +1084,22 @@
 		{
 			dependencies: ["352A145082DCB3F4"]
 			description: [
-				"{ftbquests.chapter.crazy_ae2.quest25.description1}"
+				"{ftbquests.chapter.crazy_ae2.quest22.description1}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest25.description2}"
+				"{ftbquests.chapter.crazy_ae2.quest22.description2}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest25.description3}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest25.description4}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description5}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description6}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest25.description7}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description8}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description9}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest25.description10}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description11}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description12}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest25.description13}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description14}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description15}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description16}"
 				"{@pagebreak}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description17}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description18}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description19}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description20}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description21}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest25.description22}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description23}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest25.description24}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest25.description25}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description26}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description27}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest25.description28}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description29}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description30}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest25.description31}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description32}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description33}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description34}"
-				"{ftbquests.chapter.crazy_ae2.quest25.description35}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest25.description36}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest25.description37}"
 			]
 			icon: "insaneae2addons:mob_farm_controller"
 			id: "7DF3F73F9A238F51"
@@ -1214,43 +1146,23 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.crazy_ae2.quest25.title}"
+			title: "{ftbquests.chapter.crazy_ae2.quest22.title}"
 			x: 1.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["2E66DFDA5014FCD7"]
 			description: [
-				"{ftbquests.chapter.crazy_ae2.quest26.description1}"
+				"{ftbquests.chapter.crazy_ae2.quest23.description1}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest26.description2}"
+				"{ftbquests.chapter.crazy_ae2.quest23.description2}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest26.description3}"
-				"{ftbquests.chapter.crazy_ae2.quest26.description4}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest26.description5}"
-				"{ftbquests.chapter.crazy_ae2.quest26.description6}"
-				"{ftbquests.chapter.crazy_ae2.quest26.description7}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest26.description8}"
-				"{ftbquests.chapter.crazy_ae2.quest26.description9}"
-				"{ftbquests.chapter.crazy_ae2.quest26.description10}"
-				"{ftbquests.chapter.crazy_ae2.quest26.description11}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest26.description12}"
-				"{ftbquests.chapter.crazy_ae2.quest26.description13}"
-				"{ftbquests.chapter.crazy_ae2.quest26.description14}"
-				"{ftbquests.chapter.crazy_ae2.quest26.description15}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest26.description16}"
-				"{ftbquests.chapter.crazy_ae2.quest26.description17}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest26.description18}"
-				"{ftbquests.chapter.crazy_ae2.quest26.description19}"
-				"{ftbquests.chapter.crazy_ae2.quest26.description20}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest26.description21}"
-				"{ftbquests.chapter.crazy_ae2.quest26.description22}"
 			]
 			icon: "insaneae2addons:entropy_cradle_controller"
 			id: "553EF8386D321C37"
@@ -1279,7 +1191,7 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.crazy_ae2.quest26.title}"
+			title: "{ftbquests.chapter.crazy_ae2.quest23.title}"
 			x: -5.0d
 			y: -0.5d
 		}
@@ -1290,115 +1202,40 @@
 				"2299E34F6E800580"
 			]
 			description: [
-				"{ftbquests.chapter.crazy_ae2.quest27.description1}"
+				"{ftbquests.chapter.crazy_ae2.quest24.description1}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description2}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description3}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description4}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description5}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description6}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description7}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description8}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description9}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description10}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description11}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description12}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description13}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description14}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description15}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description16}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description17}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description18}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description19}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description20}"
 				"{@pagebreak}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description21}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description22}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description23}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description24}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description25}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description26}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description27}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description28}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description29}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description30}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description31}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description32}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description33}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description34}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description35}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description36}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description37}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description38}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description39}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description40}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description41}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description42}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description43}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description44}"
 				"{@pagebreak}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description45}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description46}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description47}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description48}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description49}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description50}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description51}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description52}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description53}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description54}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description55}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description56}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description57}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description58}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description59}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description60}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description61}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description62}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description63}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description64}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description65}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description66}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description67}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description68}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description69}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description70}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description71}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description72}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description73}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description74}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest27.description75}"
-				"{ftbquests.chapter.crazy_ae2.quest27.description76}"
 			]
 			icon: "insaneae2addons:portable_penrose_sphere_controller"
 			id: "50797EF7D8C92A29"
@@ -1455,16 +1292,16 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.crazy_ae2.quest27.title}"
+			title: "{ftbquests.chapter.crazy_ae2.quest24.title}"
 			x: -5.0d
 			y: -3.5d
 		}
 		{
 			dependencies: ["5CE906B61DAC95BC"]
 			description: [
-				"{ftbquests.chapter.crazy_ae2.quest28.description1}"
+				"{ftbquests.chapter.crazy_ae2.quest25.description1}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest28.description2}"
+				"{ftbquests.chapter.crazy_ae2.quest25.description2}"
 			]
 			hide_dependent_lines: true
 			id: "28433386858E2291"
@@ -1501,7 +1338,7 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.crazy_ae2.quest28.title}"
+			title: "{ftbquests.chapter.crazy_ae2.quest25.title}"
 			x: -7.0d
 			y: -3.0d
 		}
@@ -1511,9 +1348,8 @@
 				"28433386858E2291"
 			]
 			description: [
-				"{ftbquests.chapter.crazy_ae2.quest29.description1}"
+				"{ftbquests.chapter.crazy_ae2.quest26.description1}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest29.description2}"
 			]
 			hide_dependent_lines: true
 			id: "5B9BEE78F3182B51"
@@ -1550,13 +1386,13 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.crazy_ae2.quest29.title}"
+			title: "{ftbquests.chapter.crazy_ae2.quest26.title}"
 			x: -9.0d
 			y: -3.0d
 		}
 		{
 			dependencies: ["5CE906B61DAC95BC"]
-			description: ["{ftbquests.chapter.crazy_ae2.quest30.description1}"]
+			description: ["{ftbquests.chapter.crazy_ae2.quest27.description1}"]
 			hide_dependent_lines: true
 			id: "776B4D6ABC3FA1A8"
 			rewards: [{
@@ -1569,7 +1405,7 @@
 				item: "insaneae2addons:spawner_extractor_controller"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.crazy_ae2.quest30.title}"
+			title: "{ftbquests.chapter.crazy_ae2.quest27.title}"
 			x: -7.0d
 			y: -1.0d
 		}
@@ -1579,9 +1415,9 @@
 				"5A1803F9E9188738"
 			]
 			description: [
-				"{ftbquests.chapter.crazy_ae2.quest31.description1}"
+				"{ftbquests.chapter.crazy_ae2.quest28.description1}"
 				""
-				"{ftbquests.chapter.crazy_ae2.quest31.description2}"
+				"{ftbquests.chapter.crazy_ae2.quest28.description2}"
 			]
 			hide_dependent_lines: true
 			id: "44787ACAAF0D6A71"
@@ -1595,13 +1431,13 @@
 				item: "insaneae2addons:penrose_frame"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.crazy_ae2.quest31.title}"
+			title: "{ftbquests.chapter.crazy_ae2.quest28.title}"
 			x: -9.0d
 			y: -1.0d
 		}
 		{
 			dependencies: ["5CE906B61DAC95BC"]
-			description: ["{ftbquests.chapter.crazy_ae2.quest32.description1}"]
+			description: ["{ftbquests.chapter.crazy_ae2.quest29.description1}"]
 			hide_dependent_lines: true
 			id: "7C508ADA6057400A"
 			rewards: [{
@@ -1615,7 +1451,7 @@
 				item: "kubejs:infinity_9_block"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.crazy_ae2.quest32.title}"
+			title: "{ftbquests.chapter.crazy_ae2.quest29.title}"
 			x: -8.0d
 			y: -2.0d
 		}
@@ -1624,11 +1460,7 @@
 				"6BED74AB906CBFE5"
 				"2299E34F6E800580"
 			]
-			description: [
-				"{ftbquests.chapter.crazy_ae2.quest33.description1}"
-				""
-				"{ftbquests.chapter.crazy_ae2.quest33.description2}"
-			]
+			description: [""]
 			hide_dependent_lines: true
 			id: "5A1803F9E9188738"
 			rewards: [{
@@ -1641,17 +1473,13 @@
 				item: "insaneae2addons:super_singularity_block"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.crazy_ae2.quest33.title}"
+			title: "{ftbquests.chapter.crazy_ae2.quest30.title}"
 			x: 12.0d
 			y: -1.0d
 		}
 		{
 			dependencies: ["2E66DFDA5014FCD7"]
-			description: [
-				"{ftbquests.chapter.crazy_ae2.quest34.description1}"
-				""
-				"{ftbquests.chapter.crazy_ae2.quest34.description2}"
-			]
+			description: [""]
 			hide_dependent_lines: true
 			icon: "insaneae2addons:super_singularity"
 			id: "2299E34F6E800580"
@@ -1672,13 +1500,12 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.crazy_ae2.quest34.title}"
+			title: "{ftbquests.chapter.crazy_ae2.quest31.title}"
 			x: -3.0d
 			y: -4.5d
 		}
 		{
 			dependencies: ["72E818B455A6950B"]
-			description: ["{ftbquests.chapter.crazy_ae2.quest35.description1}"]
 			id: "29ADBB763E66B424"
 			rewards: [{
 				id: "45BE11D2FD353435"
@@ -1687,7 +1514,7 @@
 			}]
 			tasks: [{
 				id: "04754493E3EED64B"
-				title: "{ftbquests.chapter.crazy_ae2.quest35.task_321238350401820235.title}"
+				title: "{ftbquests.chapter.crazy_ae2.quest32.task_321238350401820235.title}"
 				type: "checkmark"
 			}]
 			x: 7.5d
@@ -1705,7 +1532,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "7C3093E5EB376A8B"
-				title: "{ftbquests.chapter.crazy_ae2.quest36.task_8948815075288246923.title}"
+				title: "{ftbquests.chapter.crazy_ae2.quest33.task_8948815075288246923.title}"
 				type: "checkmark"
 			}]
 			x: -8.0d

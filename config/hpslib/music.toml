@@ -1,0 +1,14 @@
+# HPSlib 全局 Boss 战斗音乐配置 / HPSlib global boss music configuration
+# 修改保存后约 0.5 秒自动生效，无需重启游戏 / Changes apply automatically within ~0.5s without restarting
+
+# 是否启用由 HPSlib 统一仲裁的 Boss 战斗音乐
+# Master toggle for HPSlib-managed boss battle music
+enabled=true
+
+# 全局 Boss 音乐音量倍率（范围 0.0 ~ 2.0，默认 1.0；与原版音乐滑块相乘）
+# Global boss music volume multiplier (range 0.0 ~ 2.0, default 1.0)
+volume=0.7
+
+# 音乐淡入与淡出过渡刻数（范围 5 ~ 120，默认 30 刻约 1.5 秒）
+# Fade-in and fade-out duration in ticks (range 5 ~ 120, default 30 ticks)
+fade_ticks=30

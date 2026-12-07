@@ -655,7 +655,7 @@
 		}
 		{
 			dependencies: ["3353D17D82959D0C"]
-			description: ["{ftbquests.chapter.avaritia.quest32.description1}"]
+			description: ["{ftbquests.chapter.avaritia.quest29.description1}"]
 			id: "54C6961ACAFC8D8B"
 			rewards: [
 				{
@@ -684,7 +684,7 @@
 				"2F6E8A0DFB555ED6"
 				"623B6948CC6BEE3B"
 			]
-			description: ["{ftbquests.chapter.avaritia.quest33.description1}"]
+			description: ["{ftbquests.chapter.avaritia.quest30.description1}"]
 			id: "348E851939EFF3EB"
 			rewards: [{
 				id: "7CF6B6CE1EF7FFE6"
@@ -701,7 +701,7 @@
 		}
 		{
 			dependencies: ["348E851939EFF3EB"]
-			description: ["{ftbquests.chapter.avaritia.quest34.description1}"]
+			description: ["{ftbquests.chapter.avaritia.quest31.description1}"]
 			id: "2C53C8A3322CAB88"
 			rewards: [{
 				id: "1954BBB17319DE38"
@@ -719,11 +719,11 @@
 			y: -3.0d
 		}
 		{
-			description: ["{ftbquests.chapter.avaritia.quest35.description1}"]
+			description: ["{ftbquests.chapter.avaritia.quest32.description1}"]
 			id: "3353D17D82959D0C"
 			shape: "hexagon"
 			size: 1.5d
-			subtitle: "{ftbquests.chapter.avaritia.quest35.subtitle}"
+			subtitle: "{ftbquests.chapter.avaritia.quest32.subtitle}"
 			tasks: [{
 				id: "75AE8D903B1972C1"
 				item: "extendedcrafting:ultimate_table"
@@ -734,7 +734,7 @@
 		}
 		{
 			dependencies: ["2C53C8A3322CAB88"]
-			description: ["{ftbquests.chapter.avaritia.quest36.description1}"]
+			description: ["{ftbquests.chapter.avaritia.quest33.description1}"]
 			id: "2CA7B7158BE3A3D4"
 			rewards: [
 				{
@@ -749,7 +749,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{ftbquests.chapter.avaritia.quest36.subtitle}"
+			subtitle: "{ftbquests.chapter.avaritia.quest33.subtitle}"
 			tasks: [{
 				id: "1AD615AAB6B4E1F5"
 				item: "avaritia:infinity_sword"
@@ -760,7 +760,7 @@
 		}
 		{
 			dependencies: ["2C53C8A3322CAB88"]
-			description: ["{ftbquests.chapter.avaritia.quest37.description1}"]
+			description: ["{ftbquests.chapter.avaritia.quest34.description1}"]
 			id: "2B56AEA32C0C43FD"
 			rewards: [
 				{
@@ -775,7 +775,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{ftbquests.chapter.avaritia.quest37.subtitle}"
+			subtitle: "{ftbquests.chapter.avaritia.quest34.subtitle}"
 			tasks: [{
 				id: "67636438AD4249BD"
 				item: {
@@ -790,7 +790,7 @@
 		}
 		{
 			dependencies: ["2C53C8A3322CAB88"]
-			description: ["{ftbquests.chapter.avaritia.quest38.description1}"]
+			description: ["{ftbquests.chapter.avaritia.quest35.description1}"]
 			id: "40952B7721569DE2"
 			rewards: [
 				{
@@ -805,7 +805,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{ftbquests.chapter.avaritia.quest38.subtitle}"
+			subtitle: "{ftbquests.chapter.avaritia.quest35.subtitle}"
 			tasks: [{
 				id: "5DF2AF19F4614AD1"
 				item: "avaritia:infinity_axe"
@@ -816,7 +816,7 @@
 		}
 		{
 			dependencies: ["2C53C8A3322CAB88"]
-			description: ["{ftbquests.chapter.avaritia.quest39.description1}"]
+			description: ["{ftbquests.chapter.avaritia.quest36.description1}"]
 			id: "282994DE03384B38"
 			rewards: [
 				{
@@ -831,7 +831,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{ftbquests.chapter.avaritia.quest39.subtitle}"
+			subtitle: "{ftbquests.chapter.avaritia.quest36.subtitle}"
 			tasks: [{
 				id: "3502D5596AFECA84"
 				item: {
@@ -846,7 +846,7 @@
 		}
 		{
 			dependencies: ["2C53C8A3322CAB88"]
-			description: ["{ftbquests.chapter.avaritia.quest40.description1}"]
+			description: ["{ftbquests.chapter.avaritia.quest37.description1}"]
 			id: "10F556BBB559E13F"
 			rewards: [
 				{
@@ -861,7 +861,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{ftbquests.chapter.avaritia.quest40.subtitle}"
+			subtitle: "{ftbquests.chapter.avaritia.quest37.subtitle}"
 			tasks: [{
 				id: "7C59ACB2216AB4D6"
 				item: "avaritia:infinity_hoe"
@@ -872,7 +872,7 @@
 		}
 		{
 			dependencies: ["2C53C8A3322CAB88"]
-			description: ["{ftbquests.chapter.avaritia.quest41.description1}"]
+			description: ["{ftbquests.chapter.avaritia.quest38.description1}"]
 			id: "7CDA899FDC1B3C0F"
 			rewards: [
 				{
@@ -887,7 +887,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{ftbquests.chapter.avaritia.quest41.subtitle}"
+			subtitle: "{ftbquests.chapter.avaritia.quest38.subtitle}"
 			tasks: [{
 				id: "01BC9F5A5BEC81C7"
 				item: "avaritia:infinity_bow"
@@ -897,7 +897,7 @@
 			y: -0.5d
 		}
 		{
-			description: ["{ftbquests.chapter.avaritia.quest42.description1}"]
+			description: ["{ftbquests.chapter.avaritia.quest39.description1}"]
 			id: "3035A949E710CCCB"
 			rewards: [
 				{
@@ -921,7 +921,7 @@
 			y: -1.0d
 		}
 		{
-			description: ["{ftbquests.chapter.avaritia.quest43.description1}"]
+			description: ["{ftbquests.chapter.avaritia.quest40.description1}"]
 			id: "01A250921FB4E8EA"
 			rewards: [
 				{
@@ -945,7 +945,7 @@
 			y: -1.0d
 		}
 		{
-			description: ["{ftbquests.chapter.avaritia.quest44.description1}"]
+			description: ["{ftbquests.chapter.avaritia.quest41.description1}"]
 			hide_dependency_lines: true
 			id: "623B6948CC6BEE3B"
 			rewards: [{
@@ -962,7 +962,7 @@
 			y: -4.5d
 		}
 		{
-			description: ["{ftbquests.chapter.avaritia.quest45.description1}"]
+			description: ["{ftbquests.chapter.avaritia.quest42.description1}"]
 			hide_dependency_lines: true
 			id: "2F6E8A0DFB555ED6"
 			rewards: [{
@@ -983,7 +983,7 @@
 				"3035A949E710CCCB"
 				"01A250921FB4E8EA"
 			]
-			description: ["{ftbquests.chapter.avaritia.quest46.description1}"]
+			description: ["{ftbquests.chapter.avaritia.quest43.description1}"]
 			id: "3416441A94958EA1"
 			rewards: [
 				{
@@ -1010,7 +1010,7 @@
 		}
 		{
 			dependencies: ["3416441A94958EA1"]
-			description: ["{ftbquests.chapter.avaritia.quest47.description1}"]
+			description: ["{ftbquests.chapter.avaritia.quest44.description1}"]
 			id: "1CF726BC8C581693"
 			rewards: [
 				{
@@ -1035,7 +1035,7 @@
 		}
 		{
 			dependencies: ["3416441A94958EA1"]
-			description: ["{ftbquests.chapter.avaritia.quest48.description1}"]
+			description: ["{ftbquests.chapter.avaritia.quest45.description1}"]
 			id: "239D0B5CA70AA4C5"
 			rewards: [
 				{
@@ -1066,7 +1066,7 @@
 		}
 		{
 			dependencies: ["3416441A94958EA1"]
-			description: ["{ftbquests.chapter.avaritia.quest49.description1}"]
+			description: ["{ftbquests.chapter.avaritia.quest46.description1}"]
 			id: "39FFA83723143D47"
 			rewards: [
 				{
@@ -1081,7 +1081,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{ftbquests.chapter.avaritia.quest49.subtitle}"
+			subtitle: "{ftbquests.chapter.avaritia.quest46.subtitle}"
 			tasks: [{
 				id: "30F966ED6B1DFB6F"
 				item: "avaritia:endless_cake"
@@ -1092,7 +1092,7 @@
 		}
 		{
 			dependencies: ["3416441A94958EA1"]
-			description: ["{ftbquests.chapter.avaritia.quest50.description1}"]
+			description: ["{ftbquests.chapter.avaritia.quest47.description1}"]
 			id: "55D40CC92FA0FC2B"
 			rewards: [
 				{
@@ -1107,7 +1107,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "{ftbquests.chapter.avaritia.quest50.subtitle}"
+			subtitle: "{ftbquests.chapter.avaritia.quest47.subtitle}"
 			tasks: [{
 				id: "63DE348D262D87C3"
 				item: "avaritia:extreme_anvil"
@@ -1118,7 +1118,7 @@
 		}
 		{
 			dependencies: ["3416441A94958EA1"]
-			description: ["{ftbquests.chapter.avaritia.quest51.description1}"]
+			description: ["{ftbquests.chapter.avaritia.quest48.description1}"]
 			id: "0C110E8F2F0509EC"
 			rewards: [
 				{
@@ -1143,7 +1143,6 @@
 		}
 		{
 			dependencies: ["3416441A94958EA1"]
-			description: ["{ftbquests.chapter.avaritia.quest52.description1}"]
 			id: "08DB6154965F3519"
 			rewards: [
 				{
@@ -1168,7 +1167,6 @@
 		}
 		{
 			dependencies: ["2C53C8A3322CAB88"]
-			description: ["{ftbquests.chapter.avaritia.quest53.description1}"]
 			id: "04E552E69695756D"
 			rewards: [{
 				id: "312E24468F558983"
@@ -1185,7 +1183,6 @@
 		}
 		{
 			dependencies: ["2C53C8A3322CAB88"]
-			description: ["{ftbquests.chapter.avaritia.quest54.description1}"]
 			id: "521E73E59FE17D9B"
 			rewards: [{
 				id: "1FD328961900EEAE"

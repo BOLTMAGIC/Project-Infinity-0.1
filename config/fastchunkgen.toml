@@ -113,6 +113,10 @@ maxViewDistance = "default"
 	rewindRepeatedJigsawElements = "default"
 	# (Default: true) Skip surface rules whose only guard is a fixed height range (bedrock, deepslate, roofs) instead of testing them at every block. Checked against the full rule list now and then, and switched off for good if it ever differs.
 	foldSurfaceRules = "default"
+	# (Default: true) Write the stone, water and lava of new chunks straight into the chunk section instead of one block at a time. Same blocks.
+	writeNoiseDirectly = "default"
+	# (Default: true) Below the surface, where the surface rules only depend on height (deepslate, bedrock), apply them directly instead of tracking stone depth block by block. Checked against the full rules now and then, and switched off for good if it ever differs.
+	skipDeepSurfaceRules = "default"
 
 [threadedLighting]
 	# (Default: true) Run light updates on a dedicated thread.

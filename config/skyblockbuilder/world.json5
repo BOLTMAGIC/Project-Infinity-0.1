@@ -7,7 +7,9 @@
     "minecraft:overworld": {
       "allow_list": false,
       "elements": [
-        "minecraft:*ocean*"
+        "minecraft:*ocean*",
+        "minecraft:*snowy*",
+        "nuclearcraft:wasteland"
       ]
     },
     "minecraft:the_nether": {

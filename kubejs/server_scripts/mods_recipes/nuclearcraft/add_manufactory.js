@@ -1,8 +1,6 @@
 ServerEvents.recipes((event) => {
   function manufactoring (
-    event,
     input_item,
-    output_count,
     output_item,
     powerModifier,
     radiation,
@@ -11,71 +9,52 @@ ServerEvents.recipes((event) => {
     if (powerModifier === undefined) powerModifier = 1.0;
     if (radiation === undefined) radiation = 1.0;
     if (timeModifier === undefined) timeModifier = 1.0;
+    
+    let parsed_input_item = parseStack(input_item);
+    let parsed_output_item = parseStack(output_item);
 
     event
       .custom({
         type: 'nuclearcraft:manufactory',
         input: [
           {
-            item: input_item,
+            count: parsed_input_item.count,
+            item: parsed_input_item.id,
           },
         ],
         output: [
           {
-            count: output_count,
-            item: output_item,
+            count: parsed_output_item.count,
+            item: parsed_output_item.id,
           },
         ],
         powerModifier: powerModifier,
         radiation: radiation,
         timeModifier: timeModifier,
       })
-      .id('manufactoring_' + output_item.replace(/:/g, '_'));
+      .id('kubejs:manufactoring_' + parsed_output_item.id.replace(/:/g, '_'));
   }
 
   manufactoring(
-    event,
     'common_ore_library:cobalt_ore',
-    2,
-    'common_ore_library:cobalt_dust'
+    '2x common_ore_library:cobalt_dust'
   );
+  manufactoring('nuclearcraft:thorium_ore', '2x nuclearcraft:thorium_dust');
+  manufactoring('nuclearcraft:magnesium_ore', '2x nuclearcraft:magnesium_dust');
+  manufactoring('nuclearcraft:lithium_ore', '2x nuclearcraft:lithium_dust');
+  manufactoring('nuclearcraft:boron_ore', '2x nuclearcraft:boron_dust');
   manufactoring(
-    event,
-    'nuclearcraft:thorium_ore',
-    2,
-    'nuclearcraft:thorium_dust'
-  );
-  manufactoring(
-    event,
-    'nuclearcraft:magnesium_ore',
-    2,
-    'nuclearcraft:magnesium_dust'
-  );
-  manufactoring(
-    event,
-    'nuclearcraft:lithium_ore',
-    2,
-    'nuclearcraft:lithium_dust'
-  );
-  manufactoring(event, 'nuclearcraft:boron_ore', 2, 'nuclearcraft:boron_dust');
-  manufactoring(
-    event,
     'exdeorum:aluminum_ore_chunk',
-    2,
-    'common_ore_library:aluminum_dust'
+    '2x common_ore_library:aluminum_dust'
   );
-  manufactoring(event, 'exdeorum:nickel_ore_chunk', 2, 'thermal:nickel_dust');
+  manufactoring('exdeorum:nickel_ore_chunk', '2x thermal:nickel_dust');
   manufactoring(
-    event,
     'exdeorum:iridium_ore_chunk',
-    2,
-    'common_ore_library:iridium_dust'
+    '2x common_ore_library:iridium_dust'
   );
 
   manufactoring(
-    event,
     'draconicevolution:draconium_ingot',
-    1,
     'draconicevolution:draconium_dust'
   );
 });

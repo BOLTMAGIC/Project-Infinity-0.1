@@ -4,7 +4,6 @@ const mythicBotanyFlowers = [
     'aquapanthus',
     'hellebore',
     'raindeletia',
-    //'feysythia', this one is disable because the mod feywild is not present
     'petrunia'
 ]
 

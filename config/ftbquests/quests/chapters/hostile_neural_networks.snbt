@@ -2128,7 +2128,6 @@
 		}
 		{
 			dependencies: ["104EBBC08B4733F5"]
-			description: ["{ftbquests.chapter.hostile_neural_networks.quest66.description1}"]
 			hide_dependency_lines: false
 			id: "3215DB3E694A5AE2"
 			rewards: [{
@@ -2142,7 +2141,7 @@
 				item: "hostilenetworks:twilight_prediction"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.hostile_neural_networks.quest66.title}"
+			title: "{ftbquests.chapter.hostile_neural_networks.quest64.title}"
 			x: -10.0d
 			y: -3.0d
 		}
@@ -2212,7 +2211,7 @@
 		}
 		{
 			dependencies: ["7B92C09E74D6ABB2"]
-			description: ["{ftbquests.chapter.hostile_neural_networks.quest69.description1}"]
+			description: ["{ftbquests.chapter.hostile_neural_networks.quest67.description1}"]
 			hide_dependency_lines: false
 			hide_until_deps_visible: false
 			id: "6C878E306E620FAE"
@@ -2231,7 +2230,7 @@
 			]
 			shape: "rsquare"
 			size: 1.5d
-			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest69.subtitle}"
+			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest67.subtitle}"
 			tasks: [{
 				id: "663D6B5E96B491FD"
 				item: "extrahnn:ultimate_loot_fabricator_v1"
@@ -2242,7 +2241,7 @@
 		}
 		{
 			dependencies: ["7B92C09E74D6ABB2"]
-			description: ["{ftbquests.chapter.hostile_neural_networks.quest70.description1}"]
+			description: ["{ftbquests.chapter.hostile_neural_networks.quest68.description1}"]
 			hide_dependency_lines: false
 			hide_until_deps_visible: false
 			id: "20667F122EADBD6B"
@@ -2261,7 +2260,7 @@
 			]
 			shape: "rsquare"
 			size: 1.5d
-			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest70.subtitle}"
+			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest68.subtitle}"
 			tasks: [{
 				id: "2ED24C4C5AE11E84"
 				item: "extrahnn:ultimate_sim_chamber_v1"
@@ -2276,13 +2275,13 @@
 				"14B3542ECB59869C"
 			]
 			description: [
-				"{ftbquests.chapter.hostile_neural_networks.quest71.description1}"
+				"{ftbquests.chapter.hostile_neural_networks.quest69.description1}"
 				""
-				"{ftbquests.chapter.hostile_neural_networks.quest71.description2}"
+				"{ftbquests.chapter.hostile_neural_networks.quest69.description2}"
 				""
-				"{ftbquests.chapter.hostile_neural_networks.quest71.description3}"
+				"{ftbquests.chapter.hostile_neural_networks.quest69.description3}"
 				""
-				"{ftbquests.chapter.hostile_neural_networks.quest71.description4}"
+				"{ftbquests.chapter.hostile_neural_networks.quest69.description4}"
 			]
 			hide_dependency_lines: false
 			hide_until_deps_visible: false
@@ -2302,7 +2301,7 @@
 			]
 			shape: "rsquare"
 			size: 1.5d
-			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest71.subtitle}"
+			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest69.subtitle}"
 			tasks: [
 				{
 					id: "7DCE3BA39B43059E"
@@ -2321,11 +2320,9 @@
 		{
 			dependencies: ["104EBBC08B4733F5"]
 			description: [
-				"{ftbquests.chapter.hostile_neural_networks.quest72.description1}"
+				"{ftbquests.chapter.hostile_neural_networks.quest70.description1}"
 				""
-				"{ftbquests.chapter.hostile_neural_networks.quest72.description2}"
 				""
-				"{ftbquests.chapter.hostile_neural_networks.quest72.description3}"
 			]
 			hide_dependency_lines: false
 			hide_until_deps_visible: false
@@ -2345,7 +2342,7 @@
 			]
 			shape: "rsquare"
 			size: 1.5d
-			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest72.subtitle}"
+			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest70.subtitle}"
 			tasks: [{
 				id: "289E502B50D744D3"
 				item: "extrahnn:simulator_modeling"
@@ -2357,14 +2354,8 @@
 		{
 			dependencies: ["7B92C09E74D6ABB2"]
 			description: [
-				"{ftbquests.chapter.hostile_neural_networks.quest73.description1}"
-				"{ftbquests.chapter.hostile_neural_networks.quest73.description2}"
-				"{ftbquests.chapter.hostile_neural_networks.quest73.description3}"
-				"{ftbquests.chapter.hostile_neural_networks.quest73.description4}"
-				"{ftbquests.chapter.hostile_neural_networks.quest73.description5}"
+				"{ftbquests.chapter.hostile_neural_networks.quest71.description1}"
 				""
-				"{ftbquests.chapter.hostile_neural_networks.quest73.description6}"
-				"{ftbquests.chapter.hostile_neural_networks.quest73.description7}"
 			]
 			id: "55C76FF9FC3B049A"
 			optional: true
@@ -2374,7 +2365,7 @@
 				type: "item"
 			}]
 			shape: "heart"
-			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest73.subtitle}"
+			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest71.subtitle}"
 			tasks: [{
 				id: "45122342E5B76996"
 				item: {
@@ -2394,13 +2385,13 @@
 				match_nbt: true
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.hostile_neural_networks.quest73.title}"
+			title: "{ftbquests.chapter.hostile_neural_networks.quest71.title}"
 			x: -8.0d
 			y: 3.0d
 		}
 		{
 			dependencies: ["20879753F697BF83"]
-			description: ["{ftbquests.chapter.hostile_neural_networks.quest74.description1}"]
+			description: ["{ftbquests.chapter.hostile_neural_networks.quest72.description1}"]
 			id: "5E88E4FB34428051"
 			rewards: [{
 				id: "378D20A1393762CE"
@@ -2418,7 +2409,6 @@
 		{
 			dependencies: ["5E88E4FB34428051"]
 			dependency_requirement: "all_started"
-			description: ["{ftbquests.chapter.hostile_neural_networks.quest75.description1}"]
 			id: "17B6588BDE007D44"
 			rewards: [{
 				id: "4F7922A7ED64D490"
@@ -2435,7 +2425,6 @@
 		}
 		{
 			dependencies: ["20879753F697BF83"]
-			description: ["{ftbquests.chapter.hostile_neural_networks.quest76.description1}"]
 			id: "53DAA838BC387E90"
 			rewards: [{
 				id: "5E785C8D2540882E"
@@ -2860,7 +2849,7 @@
 			]
 			shape: "rsquare"
 			size: 1.5d
-			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest87.subtitle}"
+			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest83.subtitle}"
 			tasks: [{
 				id: "627F1915BCFC722B"
 				item: "extrahnn:ultimate_loot_fabricator_v2"
@@ -2889,7 +2878,7 @@
 			]
 			shape: "rsquare"
 			size: 1.5d
-			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest88.subtitle}"
+			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest84.subtitle}"
 			tasks: [{
 				id: "080B408D4950EB6C"
 				item: "extrahnn:ultimate_loot_fabricator_v3"
@@ -2918,7 +2907,7 @@
 			]
 			shape: "rsquare"
 			size: 1.5d
-			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest89.subtitle}"
+			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest85.subtitle}"
 			tasks: [{
 				id: "44D8337A48115EA4"
 				item: "extrahnn:ultimate_loot_fabricator_v4"
@@ -2947,7 +2936,7 @@
 			]
 			shape: "rsquare"
 			size: 1.5d
-			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest90.subtitle}"
+			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest86.subtitle}"
 			tasks: [{
 				id: "11633F251E8925A9"
 				item: "extrahnn:ultimate_sim_chamber_v2"
@@ -2976,7 +2965,7 @@
 			]
 			shape: "rsquare"
 			size: 1.5d
-			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest91.subtitle}"
+			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest87.subtitle}"
 			tasks: [{
 				id: "4FF803A39171F0D5"
 				item: "extrahnn:ultimate_sim_chamber_v3"
@@ -3005,7 +2994,7 @@
 			]
 			shape: "rsquare"
 			size: 1.5d
-			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest92.subtitle}"
+			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest88.subtitle}"
 			tasks: [{
 				id: "126117C06EA823F4"
 				item: "extrahnn:ultimate_sim_chamber_v4"
@@ -3016,7 +3005,6 @@
 		}
 		{
 			dependencies: ["14B3542ECB59869C"]
-			description: ["{ftbquests.chapter.hostile_neural_networks.quest93.description1}"]
 			hide_until_deps_visible: false
 			id: "2282DDBCAE7CA5AA"
 			rewards: [
@@ -4184,7 +4172,6 @@
 		}
 		{
 			dependencies: ["14B3542ECB59869C"]
-			description: ["{ftbquests.chapter.hostile_neural_networks.quest141.description1}"]
 			id: "7D297E6E96ED222B"
 			rewards: [{
 				id: "79FACD21C89B2108"
@@ -4718,13 +4705,9 @@
 		{
 			dependencies: ["14B3542ECB59869C"]
 			description: [
-				"{ftbquests.chapter.hostile_neural_networks.quest164.description1}"
 				""
-				"{ftbquests.chapter.hostile_neural_networks.quest164.description2}"
 				""
-				"{ftbquests.chapter.hostile_neural_networks.quest164.description3}"
 				""
-				"{ftbquests.chapter.hostile_neural_networks.quest164.description4}"
 			]
 			hide_dependency_lines: false
 			id: "3141AB4D80CBE99E"
@@ -4735,7 +4718,7 @@
 			}]
 			shape: "diamond"
 			size: 1.5d
-			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest164.subtitle}"
+			subtitle: "{ftbquests.chapter.hostile_neural_networks.quest156.subtitle}"
 			tasks: [{
 				id: "4CC528AAD66B74F7"
 				item: "extrahnn:setting_card"

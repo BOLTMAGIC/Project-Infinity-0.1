@@ -2539,6 +2539,45 @@
 			x: -1.5d
 			y: -4.0d
 		}
+		{
+			dependencies: ["31EC98FDFBC8F85C"]
+			description: [
+				"{ftbquests.chapter.justdirethings.quest139.description1}"
+				""
+				"{ftbquests.chapter.justdirethings.quest139.description2}"
+				""
+				"{ftbquests.chapter.justdirethings.quest139.description3}"
+				""
+				"{ftbquests.chapter.justdirethings.quest139.description4}"
+				""
+				"{ftbquests.chapter.justdirethings.quest139.description5}"
+				""
+				"{ftbquests.chapter.justdirethings.quest139.description6}"
+				""
+				"{ftbquests.chapter.justdirethings.quest139.description7}"
+			]
+			id: "4515344790C4BF67"
+			min_width: 250
+			rewards: [
+				{
+					id: "0D2169A7DC7D55A3"
+					item: "justdirethings:time_crystal"
+					type: "item"
+				}
+				{
+					id: "070F605E8773C423"
+					item: "kubejs:ascended_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0CF8B70B54DD8039"
+				item: "justdirethings:time_crystal"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.0d
+		}
 	]
 	title: "{ftbquests.chapter.justdirethings.title}"
 }

@@ -774,7 +774,7 @@
 			optional: true
 			tasks: [{
 				id: "239D33A7F87AC2D7"
-				title: "{ftbquests.chapter.ore_processing.quest42.task_2566264159192400599.title}"
+				title: "{ftbquests.chapter.ore_processing.quest41.task_2566264159192400599.title}"
 				type: "checkmark"
 			}]
 			x: 4.0d

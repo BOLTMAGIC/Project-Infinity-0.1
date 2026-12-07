@@ -242,21 +242,21 @@
 			description: [
 				"{ftbquests.chapter.voidminer.quest2.description1}"
 				""
-				"To extract &bitems&r from miner, you can use any &bitem&r pipe or wireless &bitem&r transfer. &bItems&r can only be extracted from the Void Miner; extraction from the frame or any other block is not possible."
+				"{ftbquests.chapter.voidminer.quest2.description2}"
 				""
-				"And you will a lot of &cpower&r, so look at &eSolar Void panels&r, on the other side of this quest chapter! After a few tiers, they become very good sources of &cenergy&r!"
+				"{ftbquests.chapter.voidminer.quest2.description3}"
 				""
-				"&lAnd remember!&r Void miner work only in vanilla minecraft dimensions - Overworld ( Your first dimension ) Nether and End. In other dimensions, like Mining or Lost cities it doesn't work!"
+				"{ftbquests.chapter.voidminer.quest2.description4}"
 				""
-				"Also you &ncan't tick accelerate&r any of Void miner! Blocked in config."
+				"{ftbquests.chapter.voidminer.quest2.description5}"
 				""
-				"Tier 1 - &dRubetine miner"
-				"&rOptimal upgrades:"
+				"{ftbquests.chapter.voidminer.quest2.description6}"
+				"{ftbquests.chapter.voidminer.quest2.description7}"
 				""
-				"No modifier slots"
-				"————————————————————"
-				"&b1 item every 1,000 ticks"
-				"&r&cPower consume 3,000 RF/t&r"
+				"{ftbquests.chapter.voidminer.quest2.description8}"
+				"{ftbquests.chapter.voidminer.quest2.description9}"
+				"{ftbquests.chapter.voidminer.quest2.description10}"
+				"{ftbquests.chapter.voidminer.quest2.description11}"
 			]
 			icon: "voidminers:rubetine_miner"
 			id: "6A5C0FD659ACF33A"
@@ -284,7 +284,7 @@
 					type: "item"
 				}
 			]
-			title: "&fTier 1 - Rubetine miner"
+			title: "{ftbquests.chapter.voidminer.quest2.title}"
 			x: -8.5d
 			y: -4.5d
 		}
@@ -294,7 +294,7 @@
 				"4A1B83D6B3D68FA8"
 				"24CC64ABC1D2FADE"
 			]
-			description: ["That's how it begins!"]
+			description: ["{ftbquests.chapter.voidminer.quest3.description1}"]
 			id: "613DA71A509DC39C"
 			tasks: [{
 				count: 100L
@@ -359,15 +359,15 @@
 		{
 			dependencies: ["6A5C0FD659ACF33A"]
 			description: [
-				"Tier 2 - &dAurantium miner&r"
-				"Optimal modifiers:"
+				"{ftbquests.chapter.voidminer.quest7.description1}"
+				"{ftbquests.chapter.voidminer.quest7.description2}"
 				""
-				"2 Rubertine item modifiers"
-				"————————————————————"
-				"&b2 items every 900 ticks&r"
-				"&cPower consume 7,875 RF/t&r"
+				"{ftbquests.chapter.voidminer.quest7.description3}"
+				"{ftbquests.chapter.voidminer.quest7.description4}"
+				"{ftbquests.chapter.voidminer.quest7.description5}"
+				"{ftbquests.chapter.voidminer.quest7.description6}"
 				""
-				"P.s Aurantium or Citrinetine item modifiers don't help, still &b2 items every 900 ticks&r"
+				"{ftbquests.chapter.voidminer.quest7.description7}"
 			]
 			icon: "voidminers:aurantium_miner"
 			id: "4447B5220839E9E6"
@@ -401,27 +401,27 @@
 					type: "item"
 				}
 			]
-			title: "&fTier 2 - Aurantium miner"
+			title: "{ftbquests.chapter.voidminer.quest7.title}"
 			x: -8.5d
 			y: -3.5d
 		}
 		{
 			dependencies: ["4447B5220839E9E6"]
 			description: [
-				"Tier 3 - &dCitrinetine miner"
-				"&rOptimal modifiers:"
+				"{ftbquests.chapter.voidminer.quest8.description1}"
+				"{ftbquests.chapter.voidminer.quest8.description2}"
 				""
-				"4 Citrinetine item modifiers"
-				"————————————————————"
-				"&b8 items every 800 ticks&r"
-				"&cPower consume 26,214 RF/t&r"
+				"{ftbquests.chapter.voidminer.quest8.description3}"
+				"{ftbquests.chapter.voidminer.quest8.description4}"
+				"{ftbquests.chapter.voidminer.quest8.description5}"
+				"{ftbquests.chapter.voidminer.quest8.description6}"
 				""
-				"&a&l-OR-&r&r"
+				"{ftbquests.chapter.voidminer.quest8.description7}"
 				""
-				"4 Verdium item modifiers"
-				"————————————————————"
-				"&b10 items every 800 ticks&r"
-				"&cPower consume 29,648 RF/t&r"
+				"{ftbquests.chapter.voidminer.quest8.description8}"
+				"{ftbquests.chapter.voidminer.quest8.description9}"
+				"{ftbquests.chapter.voidminer.quest8.description10}"
+				"{ftbquests.chapter.voidminer.quest8.description11}"
 			]
 			icon: "voidminers:citrinetine_miner"
 			id: "192B8110318C3955"
@@ -455,27 +455,27 @@
 					type: "item"
 				}
 			]
-			title: "&fTier 3 - Citrinetine miner"
+			title: "{ftbquests.chapter.voidminer.quest8.title}"
 			x: -8.5d
 			y: -2.5d
 		}
 		{
 			dependencies: ["192B8110318C3955"]
 			description: [
-				"Tier 4 - &dVerdium miner"
-				"&rOptimal modifiers:"
-				"&0"
-				"6 Verdium item modifiers"
-				"————————————————————"
-				"&b34 items every 700 ticks&r"
-				"&cPower consume 90,806 RF/t&r"
+				"{ftbquests.chapter.voidminer.quest9.description1}"
+				"{ftbquests.chapter.voidminer.quest9.description2}"
+				"{ftbquests.chapter.voidminer.quest9.description3}"
+				"{ftbquests.chapter.voidminer.quest9.description4}"
+				"{ftbquests.chapter.voidminer.quest9.description5}"
+				"{ftbquests.chapter.voidminer.quest9.description6}"
+				"{ftbquests.chapter.voidminer.quest9.description7}"
 				""
-				"&a&l-OR-&r&r&r"
+				"{ftbquests.chapter.voidminer.quest9.description8}"
 				""
-				"6 Azurine item modifiers"
-				"————————————————————"
-				"&c47 items every 700 ticks&r"
-				"&bPower consume 108,619 RF/t&r"
+				"{ftbquests.chapter.voidminer.quest9.description9}"
+				"{ftbquests.chapter.voidminer.quest9.description10}"
+				"{ftbquests.chapter.voidminer.quest9.description11}"
+				"{ftbquests.chapter.voidminer.quest9.description12}"
 			]
 			icon: "voidminers:verdium_miner"
 			id: "6B9BB75EDF5BD254"
@@ -509,27 +509,27 @@
 					type: "item"
 				}
 			]
-			title: "&fTier 4 - Verdium miner"
+			title: "{ftbquests.chapter.voidminer.quest9.title}"
 			x: -8.5d
 			y: -1.5d
 		}
 		{
 			dependencies: ["6B9BB75EDF5BD254"]
 			description: [
-				"Tier 5 - &dAzurine miner"
-				"&rOptimal modifiers:"
+				"{ftbquests.chapter.voidminer.quest10.description1}"
+				"{ftbquests.chapter.voidminer.quest10.description2}"
 				""
-				"8 Azurine item modifiers"
-				"————————————————————"
-				"&b169 items every 600 ticks"
-				"&r&cPower consume 348,787 RF/t"
-				"&r"
-				"&a&l-OR-"
-				"&r"
-				"&r8 Caerium item modifiers"
-				"————————————————————"
-				"&b256 items every 600 ticks"
-				"&r&cPower consume 439,819 RF/t&r"
+				"{ftbquests.chapter.voidminer.quest10.description3}"
+				"{ftbquests.chapter.voidminer.quest10.description4}"
+				"{ftbquests.chapter.voidminer.quest10.description5}"
+				"{ftbquests.chapter.voidminer.quest10.description6}"
+				"{ftbquests.chapter.voidminer.quest10.description7}"
+				"{ftbquests.chapter.voidminer.quest10.description8}"
+				"{ftbquests.chapter.voidminer.quest10.description9}"
+				"{ftbquests.chapter.voidminer.quest10.description10}"
+				"{ftbquests.chapter.voidminer.quest10.description11}"
+				"{ftbquests.chapter.voidminer.quest10.description12}"
+				"{ftbquests.chapter.voidminer.quest10.description13}"
 			]
 			icon: "voidminers:azurine_miner"
 			id: "19E0BEAB98B9F41E"
@@ -563,33 +563,33 @@
 					type: "item"
 				}
 			]
-			title: "&fTier 5 - Azurine miner"
+			title: "{ftbquests.chapter.voidminer.quest10.title}"
 			x: -8.5d
 			y: -0.5d
 		}
 		{
 			dependencies: ["19E0BEAB98B9F41E"]
 			description: [
-				"Tier 6 - &dCaerium miner"
-				"&rOptimal modifiers:"
+				"{ftbquests.chapter.voidminer.quest11.description1}"
+				"{ftbquests.chapter.voidminer.quest11.description2}"
 				""
-				"10 Caerium item modifiers"
-				"————————————————————"
-				"&b1024 items every 500 ticks "
-				"&r&cPower consume 1,481,641 RF/t"
+				"{ftbquests.chapter.voidminer.quest11.description3}"
+				"{ftbquests.chapter.voidminer.quest11.description4}"
+				"{ftbquests.chapter.voidminer.quest11.description5}"
+				"{ftbquests.chapter.voidminer.quest11.description6}"
 				""
-				"&r( Needs T2 storage upgrade )"
+				"{ftbquests.chapter.voidminer.quest11.description7}"
 				""
-				"&a&l-OR-"
-				"&r"
-				"&r1 Aurantium item modifier"
-				"1 Azurine item modifier"
-				"8 Amethystine item modifiers"
-				"————————————————————"
-				"&b1149 items every 500 ticks"
-				"&r&cPower consume 1,597,067 RF/t"
-				"&r"
-				"( Needs T2 storage upgrade )"
+				"{ftbquests.chapter.voidminer.quest11.description8}"
+				"{ftbquests.chapter.voidminer.quest11.description9}"
+				"{ftbquests.chapter.voidminer.quest11.description10}"
+				"{ftbquests.chapter.voidminer.quest11.description11}"
+				"{ftbquests.chapter.voidminer.quest11.description12}"
+				"{ftbquests.chapter.voidminer.quest11.description13}"
+				"{ftbquests.chapter.voidminer.quest11.description14}"
+				"{ftbquests.chapter.voidminer.quest11.description15}"
+				"{ftbquests.chapter.voidminer.quest11.description16}"
+				"{ftbquests.chapter.voidminer.quest11.description17}"
 			]
 			icon: "voidminers:caerium_miner"
 			id: "42A2799543E39385"
@@ -623,36 +623,36 @@
 					type: "item"
 				}
 			]
-			title: "&fTier 6 - Caerium miner"
+			title: "{ftbquests.chapter.voidminer.quest11.title}"
 			x: -8.5d
 			y: 0.5d
 		}
 		{
 			dependencies: ["42A2799543E39385"]
 			description: [
-				"Tier 7 - &dAmethystine miner&r"
-				"Optimal modifiers:"
+				"{ftbquests.chapter.voidminer.quest12.description1}"
+				"{ftbquests.chapter.voidminer.quest12.description2}"
 				""
-				"1 Aurantium item modifier"
-				"1 Azurine item modifier"
-				"8 Amethystine item modifiers"
-				"2 Amethystine speed modifiers"
-				"————————————————————"
-				"&b1149 items every 243 ticks&r"
-				"&cPower consume 2,593,173 RF/t"
-				"&r"
-				"( Needs T2 storage upgrade )"
+				"{ftbquests.chapter.voidminer.quest12.description3}"
+				"{ftbquests.chapter.voidminer.quest12.description4}"
+				"{ftbquests.chapter.voidminer.quest12.description5}"
+				"{ftbquests.chapter.voidminer.quest12.description6}"
+				"{ftbquests.chapter.voidminer.quest12.description7}"
+				"{ftbquests.chapter.voidminer.quest12.description8}"
+				"{ftbquests.chapter.voidminer.quest12.description9}"
+				"{ftbquests.chapter.voidminer.quest12.description10}"
+				"{ftbquests.chapter.voidminer.quest12.description11}"
 				""
-				"&a&l-OR-"
-				"&r"
-				"&r2 Amethystine item modifiers"
-				"7 Rosarium item modifiers"
-				"3 Rosarium speed modifiers"
-				"————————————————————"
-				"&b1100 items every 175 ticks"
-				"&r&cPower consume 2,748,928 RF/t"
-				"&r"
-				"( Needs T2 storage upgrade )"
+				"{ftbquests.chapter.voidminer.quest12.description12}"
+				"{ftbquests.chapter.voidminer.quest12.description13}"
+				"{ftbquests.chapter.voidminer.quest12.description14}"
+				"{ftbquests.chapter.voidminer.quest12.description15}"
+				"{ftbquests.chapter.voidminer.quest12.description16}"
+				"{ftbquests.chapter.voidminer.quest12.description17}"
+				"{ftbquests.chapter.voidminer.quest12.description18}"
+				"{ftbquests.chapter.voidminer.quest12.description19}"
+				"{ftbquests.chapter.voidminer.quest12.description20}"
+				"{ftbquests.chapter.voidminer.quest12.description21}"
 			]
 			icon: "voidminers:amethystine_miner"
 			id: "304EEA2DC9E23142"
@@ -686,35 +686,35 @@
 					type: "item"
 				}
 			]
-			title: "&fTier 7 - Amethystine miner"
+			title: "{ftbquests.chapter.voidminer.quest12.title}"
 			x: -8.5d
 			y: 1.5d
 		}
 		{
 			dependencies: ["304EEA2DC9E23142"]
 			description: [
-				"Tier 8 - &dRosarium miner"
-				"&rOptimal modifiers:"
+				"{ftbquests.chapter.voidminer.quest13.description1}"
+				"{ftbquests.chapter.voidminer.quest13.description2}"
 				""
-				"2 Amethystine item modifiers"
-				"7 Rosarium item modifiers"
-				"7 Rosarium speed modifiers"
-				"————————————————————"
-				"&b1100 items every 43 ticks"
-				"&r&cPower consume 7,040,642 RF/t"
-				"&r"
-				"(needs T2 storage upgrade)"
+				"{ftbquests.chapter.voidminer.quest13.description3}"
+				"{ftbquests.chapter.voidminer.quest13.description4}"
+				"{ftbquests.chapter.voidminer.quest13.description5}"
+				"{ftbquests.chapter.voidminer.quest13.description6}"
+				"{ftbquests.chapter.voidminer.quest13.description7}"
+				"{ftbquests.chapter.voidminer.quest13.description8}"
+				"{ftbquests.chapter.voidminer.quest13.description9}"
+				"{ftbquests.chapter.voidminer.quest13.description10}"
 				""
-				"&l&a-OR-"
-				"&r"
-				"&r1 Rubetine item modifiers"
-				"8 Ultimate item modifiers"
-				"7 Ultimate speed modifiers"
-				"————————————————————"
-				"&b2288 items every 24 ticks"
-				"&r&cPower consume 15,662,026 RF/t"
-				"&r"
-				"(needs T3 storage upgrade)"
+				"{ftbquests.chapter.voidminer.quest13.description11}"
+				"{ftbquests.chapter.voidminer.quest13.description12}"
+				"{ftbquests.chapter.voidminer.quest13.description13}"
+				"{ftbquests.chapter.voidminer.quest13.description14}"
+				"{ftbquests.chapter.voidminer.quest13.description15}"
+				"{ftbquests.chapter.voidminer.quest13.description16}"
+				"{ftbquests.chapter.voidminer.quest13.description17}"
+				"{ftbquests.chapter.voidminer.quest13.description18}"
+				"{ftbquests.chapter.voidminer.quest13.description19}"
+				"{ftbquests.chapter.voidminer.quest13.description20}"
 			]
 			icon: "voidminers:rosarium_miner"
 			id: "2AA3081EC2F565CC"
@@ -750,7 +750,7 @@
 					type: "item"
 				}
 			]
-			title: "&fTier 8 - Rosarium miner"
+			title: "{ftbquests.chapter.voidminer.quest13.title}"
 			x: -8.55d
 			y: 3.0d
 		}
@@ -798,7 +798,7 @@
 				"4A1B83D6B3D68FA8"
 				"24CC64ABC1D2FADE"
 			]
-			description: ["That how it begins!"]
+			description: ["{ftbquests.chapter.voidminer.quest15.description1}"]
 			id: "6FF80530D4F0FD81"
 			rewards: [{
 				id: "576F9BA3F7EF3A6F"
@@ -817,13 +817,15 @@
 		{
 			dependencies: ["6FF80530D4F0FD81"]
 			description: [
-				"Tier 1 - &eSolar Rubetine panel"
-				"&r"
-				"No modifier slots."
-				"————————————————————"
-				"&2Produce 512 RF/t"
-				"&r"
-				"Remember that you &ncan't tick accelerate&r any of Void solar panel! Blocked in config."
+				"{ftbquests.chapter.voidminer.quest16.description1}"
+				"{ftbquests.chapter.voidminer.quest16.description2}"
+				"{ftbquests.chapter.voidminer.quest16.description3}"
+				"{ftbquests.chapter.voidminer.quest16.description4}"
+				"{ftbquests.chapter.voidminer.quest16.description5}"
+				"{ftbquests.chapter.voidminer.quest16.description6}"
+				""
+				""
+				"{ftbquests.chapter.voidminer.quest16.description7}"
 			]
 			id: "6E34E7248F1B7E27"
 			rewards: [{
@@ -836,24 +838,24 @@
 				item: "voidminers:solar_rubetine_panel"
 				type: "item"
 			}]
-			title: "&fTier 1 - Solar Rubetine panel"
+			title: "{ftbquests.chapter.voidminer.quest16.title}"
 			x: -13.0d
 			y: -4.5d
 		}
 		{
 			dependencies: ["6E34E7248F1B7E27"]
 			description: [
-				"Tier 2 - &eSolar Aurantium panel&r"
+				"{ftbquests.chapter.voidminer.quest17.description1}"
 				""
-				"Without modifier slots."
-				"————————————————————"
-				"&2Produce 2,048 RF/t"
-				"&r"
-				"&a&l-OR-"
-				"&r"
-				"&r2 Citrinetine efficiency modifiers"
-				"————————————————————"
-				"&2Produce 2,344 RF/t&r"
+				"{ftbquests.chapter.voidminer.quest17.description2}"
+				"{ftbquests.chapter.voidminer.quest17.description3}"
+				"{ftbquests.chapter.voidminer.quest17.description4}"
+				"{ftbquests.chapter.voidminer.quest17.description5}"
+				"{ftbquests.chapter.voidminer.quest17.description6}"
+				"{ftbquests.chapter.voidminer.quest17.description7}"
+				"{ftbquests.chapter.voidminer.quest17.description8}"
+				"{ftbquests.chapter.voidminer.quest17.description9}"
+				"{ftbquests.chapter.voidminer.quest17.description10}"
 			]
 			id: "00BFF2A289A45C93"
 			rewards: [{
@@ -866,24 +868,24 @@
 				item: "voidminers:solar_aurantium_panel"
 				type: "item"
 			}]
-			title: "&fTier 2 -  Solar Aurantium panel"
+			title: "{ftbquests.chapter.voidminer.quest17.title}"
 			x: -13.0d
 			y: -3.5d
 		}
 		{
 			dependencies: ["00BFF2A289A45C93"]
 			description: [
-				"Tier 3 - &eSolar Citrinetine panel"
-				"&r"
-				"Without modifier slots."
-				"————————————————————"
-				"&2Produce 8,192 RF/t"
-				"&r"
-				"&a&l-OR-"
+				"{ftbquests.chapter.voidminer.quest18.description1}"
+				"{ftbquests.chapter.voidminer.quest18.description2}"
+				"{ftbquests.chapter.voidminer.quest18.description3}"
+				"{ftbquests.chapter.voidminer.quest18.description4}"
+				"{ftbquests.chapter.voidminer.quest18.description5}"
+				"{ftbquests.chapter.voidminer.quest18.description6}"
+				"{ftbquests.chapter.voidminer.quest18.description7}"
 				""
-				"&r&r4 Verdium efficiency modifiers"
-				"————————————————————"
-				"&2Produce 11,145 RF/t&r"
+				"{ftbquests.chapter.voidminer.quest18.description8}"
+				"{ftbquests.chapter.voidminer.quest18.description9}"
+				"{ftbquests.chapter.voidminer.quest18.description10}"
 			]
 			id: "7A90741510A28F4B"
 			rewards: [{
@@ -896,24 +898,24 @@
 				item: "voidminers:solar_citrinetine_panel"
 				type: "item"
 			}]
-			title: "&fTier 3 - Solar Citrinetine panel"
+			title: "{ftbquests.chapter.voidminer.quest18.title}"
 			x: -13.0d
 			y: -2.5d
 		}
 		{
 			dependencies: ["7A90741510A28F4B"]
 			description: [
-				"Tier 4 - &eSolar Verdium panel"
-				"&r"
-				"Without modifier slots."
-				"————————————————————"
-				"&2Produce 32,768 RF/t"
-				"&r"
-				"&a&l-OR-"
-				"&r"
-				"&r6 Azurine efficiency modifiers"
-				"————————————————————"
-				"&2Produce 54,955 RF/t&r"
+				"{ftbquests.chapter.voidminer.quest19.description1}"
+				"{ftbquests.chapter.voidminer.quest19.description2}"
+				"{ftbquests.chapter.voidminer.quest19.description3}"
+				"{ftbquests.chapter.voidminer.quest19.description4}"
+				"{ftbquests.chapter.voidminer.quest19.description5}"
+				"{ftbquests.chapter.voidminer.quest19.description6}"
+				"{ftbquests.chapter.voidminer.quest19.description7}"
+				"{ftbquests.chapter.voidminer.quest19.description8}"
+				"{ftbquests.chapter.voidminer.quest19.description9}"
+				"{ftbquests.chapter.voidminer.quest19.description10}"
+				"{ftbquests.chapter.voidminer.quest19.description11}"
 			]
 			id: "1C9447B840223651"
 			rewards: [{
@@ -926,24 +928,24 @@
 				item: "voidminers:solar_verdium_panel"
 				type: "item"
 			}]
-			title: "&fTier 4 - Solar Verdium panel"
+			title: "{ftbquests.chapter.voidminer.quest19.title}"
 			x: -13.0d
 			y: -1.5d
 		}
 		{
 			dependencies: ["1C9447B840223651"]
 			description: [
-				"Tier 5 - &eSolar Azurine panel"
-				"&r"
-				"Without modifier slots."
-				"————————————————————"
-				"&2Produce 65,536 RF/t"
-				"&r"
-				"&a&l-OR-"
-				"&r"
-				"&r8 Caerium efficiency modifiers"
-				"————————————————————"
-				"&2Produce 151,030 RF/t&r"
+				"{ftbquests.chapter.voidminer.quest20.description1}"
+				"{ftbquests.chapter.voidminer.quest20.description2}"
+				"{ftbquests.chapter.voidminer.quest20.description3}"
+				"{ftbquests.chapter.voidminer.quest20.description4}"
+				"{ftbquests.chapter.voidminer.quest20.description5}"
+				"{ftbquests.chapter.voidminer.quest20.description6}"
+				"{ftbquests.chapter.voidminer.quest20.description7}"
+				"{ftbquests.chapter.voidminer.quest20.description8}"
+				"{ftbquests.chapter.voidminer.quest20.description9}"
+				"{ftbquests.chapter.voidminer.quest20.description10}"
+				"{ftbquests.chapter.voidminer.quest20.description11}"
 			]
 			id: "060875F3B7C81315"
 			rewards: [{
@@ -956,24 +958,24 @@
 				item: "voidminers:solar_azurine_panel"
 				type: "item"
 			}]
-			title: "&fTier 5 - Solar Azurine panel"
+			title: "{ftbquests.chapter.voidminer.quest20.title}"
 			x: -13.0d
 			y: -0.5d
 		}
 		{
 			dependencies: ["060875F3B7C81315"]
 			description: [
-				"Tier 6 - &eSolar Caerium panel"
-				"&r"
-				"Without modifier slots."
-				"————————————————————"
-				"&2Produce 262,144 RF/t"
-				"&r"
-				"&a&l-OR-"
-				"&r"
-				"&r10 Amethystine efficiency modifiers"
-				"————————————————————"
-				"&2Produce 889,865 RF/t&r"
+				"{ftbquests.chapter.voidminer.quest21.description1}"
+				"{ftbquests.chapter.voidminer.quest21.description2}"
+				"{ftbquests.chapter.voidminer.quest21.description3}"
+				"{ftbquests.chapter.voidminer.quest21.description4}"
+				"{ftbquests.chapter.voidminer.quest21.description5}"
+				"{ftbquests.chapter.voidminer.quest21.description6}"
+				"{ftbquests.chapter.voidminer.quest21.description7}"
+				"{ftbquests.chapter.voidminer.quest21.description8}"
+				"{ftbquests.chapter.voidminer.quest21.description9}"
+				"{ftbquests.chapter.voidminer.quest21.description10}"
+				"{ftbquests.chapter.voidminer.quest21.description11}"
 			]
 			id: "39D243515A8CCB04"
 			rewards: [{
@@ -986,26 +988,28 @@
 				item: "voidminers:solar_caerium_panel"
 				type: "item"
 			}]
-			title: "&fTier 6 - Solar Caerium panel"
+			title: "{ftbquests.chapter.voidminer.quest21.title}"
 			x: -13.0d
 			y: 0.5d
 		}
 		{
 			dependencies: ["39D243515A8CCB04"]
 			description: [
-				"Tier 7 - &eSolar Amethystine panel"
-				"&r"
-				"Without modifier slots."
-				"————————————————————"
-				"&2Produce 524,288 RF/t"
-				"&r"
-				"&a&l-OR-"
-				"&r"
-				"&r12 Rosarium efficiency modifiers"
-				"————————————————————"
-				"&2Produce 2,525,969 RF/t"
+				"{ftbquests.chapter.voidminer.quest22.description1}"
+				"{ftbquests.chapter.voidminer.quest22.description2}"
+				"{ftbquests.chapter.voidminer.quest22.description3}"
+				"{ftbquests.chapter.voidminer.quest22.description4}"
+				"{ftbquests.chapter.voidminer.quest22.description5}"
+				"{ftbquests.chapter.voidminer.quest22.description6}"
+				"{ftbquests.chapter.voidminer.quest22.description7}"
+				"{ftbquests.chapter.voidminer.quest22.description8}"
+				"{ftbquests.chapter.voidminer.quest22.description9}"
+				"{ftbquests.chapter.voidminer.quest22.description10}"
+				"{ftbquests.chapter.voidminer.quest22.description11}"
 				""
-				"It's where real &2energy generation&r comes in!"
+				"{ftbquests.chapter.voidminer.quest22.description12}"
+				""
+				"{ftbquests.chapter.voidminer.quest22.description13}"
 			]
 			id: "3B023D3A72B6DB76"
 			rewards: [{
@@ -1018,30 +1022,30 @@
 				item: "voidminers:solar_amethystine_panel"
 				type: "item"
 			}]
-			title: "&fTier 7 - Solar Amethystine panel"
+			title: "{ftbquests.chapter.voidminer.quest22.title}"
 			x: -13.0d
 			y: 1.5d
 		}
 		{
 			dependencies: ["3B023D3A72B6DB76"]
 			description: [
-				"Tier 8 - &eRosarium solar miner&r"
+				"{ftbquests.chapter.voidminer.quest23.description1}"
 				""
-				"Without modifier slots."
-				"————————————————————"
-				"&2Produce 8,388,608 RF/t"
-				"&r"
-				"&a&l-OR-"
-				"&r"
-				"&r16 Rosarium efficiency modifiers"
-				"————————————————————"
-				"&2Produce 68,260,184 RF/t"
+				"{ftbquests.chapter.voidminer.quest23.description2}"
+				"{ftbquests.chapter.voidminer.quest23.description3}"
+				"{ftbquests.chapter.voidminer.quest23.description4}"
+				"{ftbquests.chapter.voidminer.quest23.description5}"
+				"{ftbquests.chapter.voidminer.quest23.description6}"
+				"{ftbquests.chapter.voidminer.quest23.description7}"
+				"{ftbquests.chapter.voidminer.quest23.description8}"
+				"{ftbquests.chapter.voidminer.quest23.description9}"
+				"{ftbquests.chapter.voidminer.quest23.description10}"
 				""
-				"&r&a&l-OR-&r&r"
+				"{ftbquests.chapter.voidminer.quest23.description11}"
 				""
-				"16 Ultimate efficiency modifiers"
-				"————————————————————"
-				"&2Produce 78,497,392 RF/t&r"
+				"{ftbquests.chapter.voidminer.quest23.description12}"
+				"{ftbquests.chapter.voidminer.quest23.description13}"
+				"{ftbquests.chapter.voidminer.quest23.description14}"
 			]
 			id: "224DA46DAC47E550"
 			rewards: [{
@@ -1055,28 +1059,28 @@
 				item: "voidminers:solar_rosarium_panel"
 				type: "item"
 			}]
-			title: "&fTier 8 - Solar Rosarium panel"
+			title: "{ftbquests.chapter.voidminer.quest23.title}"
 			x: -12.95d
 			y: 3.0d
 		}
 		{
 			dependencies: ["56B12812539BC8D2"]
 			description: [
-				"Tier 9 - &eUltimate Solar miner&r"
+				"{ftbquests.chapter.voidminer.quest24.description1}"
 				""
-				"Without modifier slots."
-				"————————————————————"
-				"&2Produce - 203,685,477 RF/t&r"
+				"{ftbquests.chapter.voidminer.quest24.description2}"
+				"{ftbquests.chapter.voidminer.quest24.description3}"
+				"{ftbquests.chapter.voidminer.quest24.description4}"
+				"{ftbquests.chapter.voidminer.quest24.description5}"
+				"{ftbquests.chapter.voidminer.quest24.description6}"
 				""
-				"&a&l-OR-"
-				""
-				"&r&r24 Ultimate efficiency modifiers"
-				"————————————————————"
-				"&2Produce - 5,830,530,560 RF/t&r"
+				"{ftbquests.chapter.voidminer.quest24.description7}"
+				"{ftbquests.chapter.voidminer.quest24.description8}"
+				"{ftbquests.chapter.voidminer.quest24.description9}"
 				""
 				""
 				""
-				"This is the best &2energy generator&r, until you get &dCreative power source&r or &dCreative energy cube&r."
+				"{ftbquests.chapter.voidminer.quest24.description10}"
 			]
 			id: "1F7ACEEDD4FE9EBA"
 			rewards: [{
@@ -1091,29 +1095,29 @@
 				item: "voidminers:solar_ultimate_panel"
 				type: "item"
 			}]
-			title: "&fTier 9 - Ultimate Solar Miner"
+			title: "{ftbquests.chapter.voidminer.quest24.title}"
 			x: -11.589115646258506d
 			y: 8.559183673469384d
 		}
 		{
 			dependencies: ["56B12812539BC8D2"]
 			description: [
-				"Tier 9 - &dUltimate miner"
-				"&rBest modifiers setup:"
+				"{ftbquests.chapter.voidminer.quest25.description1}"
+				"{ftbquests.chapter.voidminer.quest25.description2}"
 				""
-				"1 Verdium item modifier"
-				"9 Caerium item modifiers"
-				"1 Ultimate item modifier"
-				"13 Ultimate speed modifiers"
-				"————————————————————"
-				"&b2304 items every tick"
-				"&r&cPower consume 107,700,496 RF/t"
-				"&r"
-				"( Needs T3 storage upgrade )"
+				"{ftbquests.chapter.voidminer.quest25.description3}"
+				"{ftbquests.chapter.voidminer.quest25.description4}"
+				"{ftbquests.chapter.voidminer.quest25.description5}"
+				"{ftbquests.chapter.voidminer.quest25.description6}"
+				"{ftbquests.chapter.voidminer.quest25.description7}"
+				"{ftbquests.chapter.voidminer.quest25.description8}"
+				"{ftbquests.chapter.voidminer.quest25.description9}"
+				"{ftbquests.chapter.voidminer.quest25.description10}"
+				"{ftbquests.chapter.voidminer.quest25.description11}"
 				""
 				""
 				""
-				"[ \"Now, you have Ultimate miner, it's most useful in End dimension, because of acces to Naquadah reactor, a lot of coal and Gems that you can spend to produce Hellforge parts in \", { \"text\": \"Multicompactor\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"49F7A2C0AB76A359\" } }, \" multiblock, also you will get a lot of Unobtainium ore and Draconium ore!\" ]"
+				"[\"\",{\"translate\":\"ftbquests.chapter.voidminer.quest25.rich_description1\"},{\"underlined\":1,\"translate\":\"ftbquests.chapter.voidminer.quest25.rich_description2\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"49F7A2C0AB76A359\"},{\"translate\":\"ftbquests.chapter.voidminer.quest25.rich_description3\"}}]"
 			]
 			id: "1680C380DBB6EC24"
 			rewards: [{
@@ -1128,20 +1132,16 @@
 				item: "voidminers:ultimate_miner"
 				type: "item"
 			}]
-			title: "&fTier 9 - Ultimate miner"
+			title: "{ftbquests.chapter.voidminer.quest25.title}"
 			x: -9.762585034013618d
 			y: 8.581292517006801d
 		}
 		{
 			dependencies: ["7A53D218AE346717"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest29.description1}"
+				"{ftbquests.chapter.voidminer.quest26.description1}"
 				""
-				"{ftbquests.chapter.voidminer.quest29.description2}"
-				"{ftbquests.chapter.voidminer.quest29.description3}"
-				"{ftbquests.chapter.voidminer.quest29.description4}"
 				""
-				"{ftbquests.chapter.voidminer.quest29.description5}"
 			]
 			id: "0D2BC09A7E0549CE"
 			rewards: [{
@@ -1154,20 +1154,16 @@
 				item: "voidminers:rubetine_energy_modifier"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest29.title}"
+			title: "{ftbquests.chapter.voidminer.quest26.title}"
 			x: -9.5d
 			y: -2.5d
 		}
 		{
 			dependencies: ["7A53D218AE346717"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest30.description1}"
+				"{ftbquests.chapter.voidminer.quest27.description1}"
 				""
-				"{ftbquests.chapter.voidminer.quest30.description2}"
-				"{ftbquests.chapter.voidminer.quest30.description3}"
-				"{ftbquests.chapter.voidminer.quest30.description4}"
 				""
-				"{ftbquests.chapter.voidminer.quest30.description5}"
 			]
 			id: "2A16003D6E868DAC"
 			rewards: [{
@@ -1180,20 +1176,16 @@
 				item: "voidminers:rubetine_speed_modifier"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest30.title}"
+			title: "{ftbquests.chapter.voidminer.quest27.title}"
 			x: -9.5d
 			y: -0.5d
 		}
 		{
 			dependencies: ["7A53D218AE346717"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest31.description1}"
+				"{ftbquests.chapter.voidminer.quest28.description1}"
 				""
-				"{ftbquests.chapter.voidminer.quest31.description2}"
-				"{ftbquests.chapter.voidminer.quest31.description3}"
-				"{ftbquests.chapter.voidminer.quest31.description4}"
 				""
-				"{ftbquests.chapter.voidminer.quest31.description5}"
 			]
 			id: "038A172F647EEFD6"
 			rewards: [{
@@ -1206,13 +1198,13 @@
 				item: "voidminers:rubetine_item_modifier"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest31.title}"
+			title: "{ftbquests.chapter.voidminer.quest28.title}"
 			x: -9.5d
 			y: -1.5d
 		}
 		{
 			dependencies: ["13D8005BEF796C17"]
-			description: ["{ftbquests.chapter.voidminer.quest32.description1}"]
+			description: ["{ftbquests.chapter.voidminer.quest29.description1}"]
 			id: "05A5749D17D78A93"
 			rewards: [{
 				id: "79C550B5BCFADC98"
@@ -1224,13 +1216,13 @@
 				item: "voidminers:upgrade_max_storage_t1"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest32.title}"
+			title: "{ftbquests.chapter.voidminer.quest29.title}"
 			x: -7.5d
 			y: -2.5d
 		}
 		{
 			dependencies: ["05A5749D17D78A93"]
-			description: ["{ftbquests.chapter.voidminer.quest33.description1}"]
+			description: ["{ftbquests.chapter.voidminer.quest30.description1}"]
 			id: "39308E4C2876748C"
 			rewards: [{
 				id: "66D7FBB71A19B14A"
@@ -1242,13 +1234,13 @@
 				item: "voidminers:upgrade_max_storage_t2"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest33.title}"
+			title: "{ftbquests.chapter.voidminer.quest30.title}"
 			x: -7.5d
 			y: -1.5d
 		}
 		{
 			dependencies: ["39308E4C2876748C"]
-			description: ["{ftbquests.chapter.voidminer.quest34.description1}"]
+			description: ["{ftbquests.chapter.voidminer.quest31.description1}"]
 			id: "0722324B602B3832"
 			rewards: [{
 				id: "519E08F3173576E0"
@@ -1260,22 +1252,17 @@
 				item: "voidminers:upgrade_max_storage_t3"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest34.title}"
+			title: "{ftbquests.chapter.voidminer.quest31.title}"
 			x: -7.5d
 			y: -0.5d
 		}
 		{
 			dependencies: ["6A5C0FD659ACF33A"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest35.description1}"
-				"{ftbquests.chapter.voidminer.quest35.description2}"
+				"{ftbquests.chapter.voidminer.quest32.description1}"
+				"{ftbquests.chapter.voidminer.quest32.description2}"
 				""
-				"{ftbquests.chapter.voidminer.quest35.description3}"
 				""
-				"{ftbquests.chapter.voidminer.quest35.description4}"
-				"{ftbquests.chapter.voidminer.quest35.description5}"
-				"{ftbquests.chapter.voidminer.quest35.description6}"
-				"{ftbquests.chapter.voidminer.quest35.description7}"
 			]
 			id: "13D8005BEF796C17"
 			min_width: 300
@@ -1286,7 +1273,7 @@
 			}]
 			tasks: [{
 				id: "129C403BF76E0C7F"
-				title: "{ftbquests.chapter.voidminer.quest35.task_1341017415347997823.title}"
+				title: "{ftbquests.chapter.voidminer.quest32.task_1341017415347997823.title}"
 				type: "checkmark"
 			}]
 			x: -7.5d
@@ -1295,13 +1282,10 @@
 		{
 			dependencies: ["6547673342C07AE1"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest36.description1}"
+				"{ftbquests.chapter.voidminer.quest33.description1}"
 				""
-				"{ftbquests.chapter.voidminer.quest36.description2}"
-				"{ftbquests.chapter.voidminer.quest36.description3}"
-				"{ftbquests.chapter.voidminer.quest36.description4}"
+				"{ftbquests.chapter.voidminer.quest33.description2}"
 				""
-				"{ftbquests.chapter.voidminer.quest36.description5}"
 			]
 			id: "457A6496FA02E39E"
 			rewards: [{
@@ -1314,21 +1298,17 @@
 				item: "voidminers:solar_rubetine_efficiency_modifier"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest36.title}"
+			title: "{ftbquests.chapter.voidminer.quest33.title}"
 			x: -12.0d
 			y: -2.5d
 		}
 		{
 			dependencies: ["6547673342C07AE1"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest37.description1}"
-				"{ftbquests.chapter.voidminer.quest37.description2}"
+				"{ftbquests.chapter.voidminer.quest34.description1}"
+				"{ftbquests.chapter.voidminer.quest34.description2}"
 				""
-				"{ftbquests.chapter.voidminer.quest37.description3}"
-				"{ftbquests.chapter.voidminer.quest37.description4}"
-				"{ftbquests.chapter.voidminer.quest37.description5}"
 				""
-				"{ftbquests.chapter.voidminer.quest37.description6}"
 			]
 			id: "399AB99920896FE3"
 			rewards: [{
@@ -1341,24 +1321,24 @@
 				item: "voidminers:solar_rubetine_weather_modifier"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest37.title}"
+			title: "{ftbquests.chapter.voidminer.quest34.title}"
 			x: -12.0d
 			y: -1.5d
 		}
 		{
 			dependencies: ["00BFF2A289A45C93"]
 			description: [
-				"Upgrades for &esolar&r Void miner."
+				"{ftbquests.chapter.voidminer.quest35.description1}"
 				""
-				"Highly recommend use solar &cefficiency&r modifiers!"
+				"{ftbquests.chapter.voidminer.quest35.description2}"
 			]
 			id: "6547673342C07AE1"
 			tasks: [{
 				id: "3FF35141627B3147"
-				title: "Optimizng"
+				title: "{ftbquests.chapter.voidminer.quest35.task_4608116184997114183.title}"
 				type: "checkmark"
 			}]
-			title: "&d&lOptimizing the solar Void"
+			title: "{ftbquests.chapter.voidminer.quest35.title}"
 			x: -12.0d
 			y: -3.5d
 		}
@@ -1368,27 +1348,27 @@
 				"224DA46DAC47E550"
 			]
 			description: [
-				"So, you diceded to make T9 &eSolar Ultimate panel&r or T9 &dVoid miner&r, it's not just a crafting recipe! "
+				"{ftbquests.chapter.voidminer.quest36.description1}"
 				""
-				"You will need to proceed some kind of &nritual&r to get one!"
+				"{ftbquests.chapter.voidminer.quest36.description2}"
 			]
 			id: "58F6EAA18D2F908F"
 			min_width: 250
 			tasks: [{
 				id: "6EBEF37BCC628243"
-				title: "Tier 9 Void ritual"
+				title: "{ftbquests.chapter.voidminer.quest36.task_7980083302782632515.title}"
 				type: "checkmark"
 			}]
-			title: "&d&lTier 9 Void ritual"
+			title: "{ftbquests.chapter.voidminer.quest36.title}"
 			x: -10.7d
 			y: 3.025d
 		}
 		{
 			dependencies: ["58F6EAA18D2F908F"]
 			description: [
-				"You need to craft &b48x&r of rune holders and &b1x&r central rune holder from MythicBotany mod. "
+				"{ftbquests.chapter.voidminer.quest37.description1}"
 				""
-				"And build the structure with them, you can use JEI and build it manually or use Multibuilder tool."
+				"{ftbquests.chapter.voidminer.quest37.description2}"
 			]
 			id: "5C9BB19048D84834"
 			tasks: [
@@ -1404,18 +1384,18 @@
 					type: "item"
 				}
 			]
-			title: "&d&lFirst step"
+			title: "{ftbquests.chapter.voidminer.quest37.title}"
 			x: -10.7d
 			y: 4.0d
 		}
 		{
 			dependencies: ["5C9BB19048D84834"]
 			description: [
-				"You need to craft special &3runes&r from MythicBotany mod. and place them, same as it's show in JEI, world coordinates doesn't count! Or the ritual won’t work! "
+				"{ftbquests.chapter.voidminer.quest38.description1}"
 				""
-				"And place other &bitems&r like Infinity 6 in rune holders! ( Items that you need are always shown in JEI )"
+				"{ftbquests.chapter.voidminer.quest38.description2}"
 				""
-				"Runes aren't disappear after ritual."
+				"{ftbquests.chapter.voidminer.quest38.description3}"
 			]
 			id: "3AE8F089B22622A4"
 			min_width: 260
@@ -1469,21 +1449,21 @@
 					type: "item"
 				}
 			]
-			title: "&d&lSecond step"
+			title: "{ftbquests.chapter.voidminer.quest38.title}"
 			x: -10.7d
 			y: 5.0d
 		}
 		{
 			dependencies: ["3AE8F089B22622A4"]
 			description: [
-				"You will need to drink from well of Mimir, it's required to start the ritual. How to do it? I will explain it to you."
+				"{ftbquests.chapter.voidminer.quest39.description1}"
 				""
-				"You need to craft Branch of Yggdrassil place it in the world, and put into it Horn of the Wild. "
-				"Then you need to put some &bmana&r into Branch, use any &bMana spreader&r for this. "
+				"{ftbquests.chapter.voidminer.quest39.description2}"
+				"{ftbquests.chapter.voidminer.quest39.description3}"
 				""
-				"And you will get your Well of Mimir, just have a drink of this juicy water!"
+				"{ftbquests.chapter.voidminer.quest39.description4}"
 				""
-				"It's one time procces, so you not need to make it all again, if you want to do second ritual."
+				"{ftbquests.chapter.voidminer.quest39.description5}"
 			]
 			id: "6A5C790DE08EA3C6"
 			min_width: 260
@@ -1509,21 +1489,21 @@
 					type: "item"
 				}
 			]
-			title: "&d&lThird step"
+			title: "{ftbquests.chapter.voidminer.quest39.title}"
 			x: -10.7d
 			y: 6.0d
 		}
 		{
 			dependencies: ["6A5C790DE08EA3C6"]
 			description: [
-				"You almost done the ritual! "
+				"{ftbquests.chapter.voidminer.quest40.description1}"
 				""
-				"You need any Mana holder with half of Mana pool in it (&b500.000 Mana&r) it's need to be in your inventory or Curio slot to procced the ritual. "
-				"(&bMana tablet&r, &bband of Mana&r or something else)"
+				"{ftbquests.chapter.voidminer.quest40.description2}"
+				"{ftbquests.chapter.voidminer.quest40.description3}"
 				""
-				"So, it's the last step. Drop ingots that shown in JEI onto central rune holder. "
+				"{ftbquests.chapter.voidminer.quest40.description4}"
 				""
-				"Press with Wand of forest on central rune holder with shift button pressed, and if you make all steps correct, ritual will be proceed!"
+				"{ftbquests.chapter.voidminer.quest40.description5}"
 			]
 			id: "56B12812539BC8D2"
 			min_width: 260
@@ -1583,7 +1563,7 @@
 					type: "item"
 				}
 			]
-			title: "&d&lLast step!"
+			title: "{ftbquests.chapter.voidminer.quest40.title}"
 			x: -10.7d
 			y: 7.0d
 		}
@@ -1594,11 +1574,11 @@
 			]
 			dependency_requirement: "one_completed"
 			description: [
-				"Now, after first ritual you are able to do a legit dupe of your T9 &eSolar Ultimate panel&r or T9 &dVoid miner&r."
+				"{ftbquests.chapter.voidminer.quest41.description1}"
 				""
-				"You can just craft it in crafting grid using Infinity 7 ingots and Ultimate stellar core!)"
+				"{ftbquests.chapter.voidminer.quest41.description2}"
 				""
-				"( &nReward are not actual miner, it's just a Trophy!&r )"
+				"{ftbquests.chapter.voidminer.quest41.description3}"
 			]
 			icon: "bloodmagic:dungeon_alternator"
 			id: "6D9733E86B1CFE18"
@@ -1655,7 +1635,7 @@
 					type: "item"
 				}
 			]
-			title: "&d&lAnd — there's dupe coming!"
+			title: "{ftbquests.chapter.voidminer.quest41.title}"
 			x: -10.66734693877553d
 			y: 10.390816326530611d
 		}
@@ -1666,16 +1646,16 @@
 			]
 			dependency_requirement: "one_completed"
 			description: [
-				"In each except Tier 1 multiblocks we have \"Null modifiers\" for upgrading your multiblock, you simply need to replace \"Null modifiers\" with your modifiers blocks."
+				"{ftbquests.chapter.voidminer.quest42.description1}"
 				""
-				"For storage upgrade, you need to press Right Mouse Button on Void miner with storage upgrade in your hand. ( Works only with miners )"
+				"{ftbquests.chapter.voidminer.quest42.description2}"
 			]
 			id: "7632F0FFADD1E44A"
 			min_width: 250
 			size: 1.1d
 			tasks: [{
 				id: "28419087D12556D7"
-				title: "How to upgrade?"
+				title: "{ftbquests.chapter.voidminer.quest42.task_2900758548007179991.title}"
 				type: "checkmark"
 			}]
 			x: -10.7d

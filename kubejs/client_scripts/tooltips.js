@@ -86,6 +86,11 @@ ItemEvents.tooltip((event) => {
     Text.translate('tooltip.kubejs.infinity_10_2')
   );
 
+  event.add(
+    ['kubejs:infinity_7', 'kubejs:infinity_8'],
+    Text.translate('tooltip.kubejs.wip')
+  );
+
   // --- Master Machinery Ports Tooltips ---
 
   // Item Ports

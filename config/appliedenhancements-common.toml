@@ -70,12 +70,12 @@
 	#AELIS planner settings
 	#AELIS 规划器设置
 	[crafting.aelis]
-		#Enable automatic AELIS integration in AE2's native planner.
-		#Third-party API calls are not affected by this setting.
-		#Manual crafting-plan inventory reservations are active only while this is enabled.
-		#在 AE2 原生规划流程中自动启用 AELIS。
-		#第三方 API 调用不受此设置影响。
-		#手动合成计划库存预留仅在此项启用时生效。
+		#Enable AELIS planning and execution integration. Can be changed at runtime in the config screen.
+		#Mod integrations can override it with AelisPlannerControlApi.setEnabled during startup.
+		#In multiplayer, the server setting is authoritative and is synchronized to connected clients.
+		#启用 AELIS 规划和执行兼容层，可在游戏内配置界面即时切换。
+		#其他模组可在启动期间调用 AelisPlannerControlApi.setEnabled 调整开关。
+		#多人游戏以服务器设置为准，并同步给已连接的客户端。
 		#Default / 默认值: false
 		enable_automatic_planner = false
 		#Compilation budget in milliseconds for each AELIS attempt.
@@ -95,9 +95,7 @@
 		#Range: 1000 ~ 1000000
 		max_nodes = 100000
 		#Enable diagnostics in integrations that read this compatibility setting.
-		#Applied Enhancements no longer emits temporary planning traces.
 		#为读取此兼容配置的联动模组启用诊断日志。
-		#Applied Enhancements 已移除临时规划日志。
 		#Default / 默认值: false
 		enable_diagnostics = false
 		#Use exact BigInteger arithmetic for AELIS orders and intermediate demands above Long.MAX_VALUE.
@@ -162,4 +160,26 @@
 		#关闭后保留元件原实现的行为与数量。
 		#Default / 默认值: false
 		enable_listing_limit_bypass = true
+
+#Standalone enhanced ME devices
+#独立增强 ME 设备
+[enhanced_me]
+	#Capacity of each enhanced ME interface slot in native units.
+	#增强 ME 接口每个槽位的容量，使用原生单位。
+	#Range / 取值范围: 1 ~ 9223372036854775807
+	#Default / 默认值: 9223372036854775807
+	#Range: 1 ~ 9223372036854775807
+	interface_slot_limit = 9223372036854775807
+	#Total units an enhanced import bus can move in one operation.
+	#增强输入总线单次操作最多搬运的总量。
+	#Range / 取值范围: 1 ~ 9223372036854775807
+	#Default / 默认值: 9223372036854775807
+	#Range: 1 ~ 9223372036854775807
+	import_bus_transfer_limit = 9223372036854775807
+	#Total units an enhanced export bus can move in one operation.
+	#增强输出总线单次操作最多搬运的总量。
+	#Range / 取值范围: 1 ~ 9223372036854775807
+	#Default / 默认值: 9223372036854775807
+	#Range: 1 ~ 9223372036854775807
+	export_bus_transfer_limit = 9223372036854775807
 

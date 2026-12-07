@@ -34,6 +34,13 @@ ServerEvents.recipes((event) => {
     'avaritia:diamond_lattice_block',
   ]);
 
+  shapeless(event, 'kubejs:infinity_8', [
+    'kubejs:infinity_7',
+    'kubejs:infinity_7',
+    'kubejs:infinity_7',
+    'draconicevolution:medium_chaos_frag',
+  ]);
+
   shapeless(event, 'kubejs:infinity_10_block', ['kubejs:infinity_10']);
 
   shapeless(event, 'kubejs:chaos_guardian_prediction', [

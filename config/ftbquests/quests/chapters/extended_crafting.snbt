@@ -260,11 +260,7 @@
 		}
 		{
 			dependencies: ["0C43E0D8C4C8743F"]
-			description: [
-				"{ftbquests.chapter.extended_crafting.quest15.description1}"
-				""
-				"{ftbquests.chapter.extended_crafting.quest15.description2}"
-			]
+			description: [""]
 			id: "11E16D072634AAF5"
 			rewards: [{
 				id: "591B54D9E306CFA1"
@@ -284,7 +280,7 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.extended_crafting.quest15.title}"
+			title: "{ftbquests.chapter.extended_crafting.quest14.title}"
 			x: 9.0d
 			y: -12.5d
 		}
@@ -596,14 +592,14 @@
 			}]
 			shape: "hexagon"
 			size: 2.0d
-			subtitle: "{ftbquests.chapter.extended_crafting.quest31.subtitle}"
+			subtitle: "{ftbquests.chapter.extended_crafting.quest27.subtitle}"
 			tasks: [{
 				id: "187735BA60615F3A"
 				item: "extendedcrafting:ultimate_singularity"
 				match_nbt: true
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.extended_crafting.quest31.title}"
+			title: "{ftbquests.chapter.extended_crafting.quest27.title}"
 			x: 1.5d
 			y: -0.5d
 		}
@@ -761,13 +757,13 @@
 			}]
 			shape: "hexagon"
 			size: 2.0d
-			subtitle: "{ftbquests.chapter.extended_crafting.quest34.subtitle}"
+			subtitle: "{ftbquests.chapter.extended_crafting.quest29.subtitle}"
 			tasks: [{
 				id: "4DA07334BF25E287"
 				item: "extendedcrafting:the_ultimate_ingot"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.extended_crafting.quest34.title}"
+			title: "{ftbquests.chapter.extended_crafting.quest29.title}"
 			x: 6.5d
 			y: -0.5d
 		}
@@ -793,7 +789,7 @@
 				id: "02871F2050384194"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.extended_crafting.quest35.title}"
+			title: "{ftbquests.chapter.extended_crafting.quest30.title}"
 			x: 4.0d
 			y: -13.5d
 		}
@@ -815,7 +811,6 @@
 		}
 		{
 			dependencies: ["22698729A224CCBC"]
-			description: ["{ftbquests.chapter.extended_crafting.quest37.description1}"]
 			id: "6E79797DBD8A54EA"
 			rewards: [{
 				id: "48E0D281D8444274"
@@ -835,7 +830,7 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.extended_crafting.quest37.title}"
+			title: "{ftbquests.chapter.extended_crafting.quest32.title}"
 			x: 9.0d
 			y: -14.5d
 		}

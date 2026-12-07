@@ -1,0 +1,23 @@
+
+[view]
+	#Which view the Crafting Status screen opens in.
+	#REMEMBER = whatever you used last, GRID = always AE2's grid, TREE = always the Lattice tree.
+	#Allowed Values: REMEMBER, GRID, TREE
+	defaultView = "REMEMBER"
+	#Last used view (managed automatically).
+	lastViewWasTree = true
+	#Show items travelling between steps.
+	animations = true
+	#Short celebration (spinning item + confetti) when a job finishes while you watch.
+	celebrate = true
+	#Play a sound with the celebration.
+	celebrateSound = true
+
+[highlight]
+	#How long a machine stays highlighted in the world after clicking it.
+	#Range: 1 ~ 300
+	seconds = 15
+	#Close the screen when you click a machine so you can see the highlight.
+	#Shift-click always keeps the screen open.
+	closeScreen = true
+

@@ -6,7 +6,8 @@ Known issues:
 
 Mod Info:
 - MODS UPDATED:
-    - CrazyAE2 from 2.6.2 to 3.2.5 and added Insane AE2 Addons 3.2.3
+    - Too many to fully list, see Please see https://github.com/BOLTMAGIC/Project-Infinity-0.1/blob/main/mods_info.md
+    - CrazyAE2 from 2.6.2 to 3.2.5 and added Insane AE2 Addons 3.2.3 !
 - MODS ADDED:
     - Mods adding new mobs:
         - Aether Dragon (1 new Boss, 1 new structure)

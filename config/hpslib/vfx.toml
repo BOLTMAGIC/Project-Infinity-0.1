@@ -1,0 +1,14 @@
+# HPSlib 全局客户端世界特效调度配置 / HPSlib global world VFX scheduler configuration
+# 修改保存后约 0.5 秒自动生效，无需重启游戏 / Changes apply automatically within ~0.5s without restarting
+
+# 是否启用由 HPSlib 托管的世界 3D 特效（设为 false 可在低配机器上整体关闭）
+# Master toggle for HPSlib-managed world 3D VFX
+enabled=true
+
+# 同时存活的托管世界特效最大数量（范围 32 ~ 2048，默认 384；超限时优先保留预警类关键特效）
+# Maximum concurrent managed world VFX instances (range 32 ~ 2048, default 384)
+max_effects=384
+
+# 特效渲染可见距离倍率（范围 0.25 ~ 2.0，默认 1.0）
+# Render distance multiplier for managed world VFX (range 0.25 ~ 2.0, default 1.0)
+render_distance_scale=1.0

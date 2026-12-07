@@ -737,6 +737,13 @@
       "type": "MESSAGE_REGEX",
       "pattern": "ignoring heat properties for block",
       "action": "DENY"
+    },
+    {
+      "name": "Suppress",
+      "enabled": true,
+      "type": "MESSAGE_REGEX",
+      "pattern": "[sleep/opt]",
+      "action": "DENY"
     }
   ]
 }

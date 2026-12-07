@@ -1,0 +1,19 @@
+# HPSlib 全局屏幕后效配置 / HPSlib global screen FX configuration
+# 修改保存后约 0.5 秒自动生效，无需重启游戏 / Changes apply automatically within ~0.5s without restarting
+
+# 是否启用屏幕闪光、暗角与脉冲等全屏特效总开关
+# Master toggle for full-screen flash, vignette, and pulse effects
+enabled=true
+
+# 全局屏幕特效强度倍率（范围 0.0 ~ 1.5，默认 1.0）
+# Global screen FX intensity multiplier (range 0.0 ~ 1.5, default 1.0)
+intensity=1.0
+
+# 全屏闪光最大不透明度上限（范围 0.0 ~ 1.0，默认 0.75；光敏玩家可设为 0.0 或调低至 0.25）
+# Maximum full-screen flash opacity cap (range 0.0 ~ 1.0, default 0.75; set 0.0 for photosensitive safety)
+max_flash_alpha=0.75
+
+# 是否允许显示屏幕边缘暗角与心跳脉冲
+# Whether edge vignette and heartbeat pulse overlays are allowed
+allow_vignette=true
+allow_pulse=true

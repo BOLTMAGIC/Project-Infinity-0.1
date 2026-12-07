@@ -13,12 +13,11 @@ changelog v. 0.0.53.0
 MAKE A BACKUP AND UPDATE TO A NEW INSTANCE!!!
 
 Known issues:
--
+- Omnisequence and NeoEco JEI tabs will show 2 number values. This will be fixed soon
 
 Mod Info:
 - MODS UPDATED:
     - CrazyAE2 from 2.6.2 to 3.2.5 and added Insane AE2 Addons 3.2.3
-    - JEI updated to 15.74.0.234 (newer versions will change all the numbers in recipes)
 - MODS ADDED:
     - Mods adding new mobs:
         - Aether Dragon (1 new Boss, 1 new structure)
@@ -39,7 +38,8 @@ Mod Info:
         - Packaged Exact Input (thx to Knozy)
         - Draconic Evolution Fixes (thx to Knozy)
         - Lattice for AE2
-        - HPSlib (Lib from the Bosses mods above)
+        - HPSlib (Lib from the Boss mods above)
+        - Applied Pneumatics (testing it)
 
 - MODS REMOVED:
     - Born in Chaos
@@ -62,7 +62,7 @@ Mod Info:
 ----------
 Recipe changes and fixes:
 - changed heat values for ExDeorum Crucible again
-- changed restonia crystal block recipe in mechanical empowerer tier 2 (thx to )
+- changed restonia crystal block recipe in mechanical empowerer tier 2
 - changed fake philosophers stone recipe
 - fixed crying obsidian and azure electrum ingot recipes (thx to iSithin)
 - changed recipe for soulstone and repair talisman from mazarine to crimson (easier)
@@ -119,5 +119,5 @@ Other changes:
 - added Fake Creative Jetpack to fix nbt issues
 - changed geckolib model for the infinity crucible (thx to Ketchup)
 - Blood Magic Addon now has ME Cells to hold Life Essence(Blood)
-- added aurora.fsh from https://modrinth.com/mod/twilight-iris-xe-fix/version/1.0.0 to fix twilight forest crash on startup
+- added aurora.fsh from twilight iris xe fix to fix twilight forest crash on startup
 - added minecraft:*snowy* and nuclearcraft:wasteland to skyblock builder biome ban list

@@ -51,6 +51,8 @@ BlockEvents.rightClicked('mekanism:creative_bin', (event) => {
     'dankstorage:dank_5',
     'dankstorage:dank_6',
     'dankstorage:dank_7',
+
+    /^appliedpneumatics:(?:air_cell|portable_air_cell)_.*$/, // all Applied Pneumatics air cells
   ];
   // check for bannedItems
   for (const banned of bannedItems) {

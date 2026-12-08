@@ -1,3 +1,36 @@
+%#red%**Version 0.0.53.1**%#%
+MAKE A BACKUP AND UPDATE TO A NEW INSTANCE!!!
+
+Known issues:
+- NeoEco JEI tabs will show 2 number values. This will be fixed soon
+
+Mod Info:
+- MODS CHANGES:
+    - see https://github.com/BOLTMAGIC/Project-Infinity-0.1/blob/main/mods_info.md 
+- MODS REMOVED:
+    - Sleepium (fix a lot of bugs)
+
+----------
+Recipe changes and fixes:
+- Starmetal Dust recipe fix (thx to Genos)
+- small tooltip for VoidLords Drops (thx to Genos)
+- removed the incorrect blood generator recipe
+- fixed VoidLords bosses in woot tiers
+- removed NuclearCraft Lithium from Mekanism Induction Provider and Cell recipes
+- removed NuclearCraft Lithium from Mekanism Lithium gas recipe
+- removed NuclearCraft Thorium to Polonium and Plutonium Pellets recipes
+
+Quests changes:
+- Updated Functional Storage Questline (thx to _itsluke)
+
+Other changes:
+- logfilters config is empty for now. will be changed in the next updates
+- fixed OmniSequence config blacklists
+
+----------
+----------
+----------
+
 %#red%**Version 0.0.53.0**%#%
 MAKE A BACKUP AND UPDATE TO A NEW INSTANCE!!!
 

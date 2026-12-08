@@ -68,13 +68,21 @@
 		{
 			dependencies: ["02B2CF2C2BE1FE0F"]
 			description: [
+				"{ftbquests.chapter.neo_eco_ae2.quest1.description1}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest1.description2}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest1.description3}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest1.description4}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest1.description5}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest1.description6}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest1.description7}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest1.description8}"
 			]
 			icon: "neoecoae:flawless_budding_energized_crystal"
 			id: "340776B18E840067"
@@ -110,7 +118,7 @@
 						]
 					}
 				}
-				title: "{ftbquests.chapter.neo_eco_ae2.quest340776B18E840067.task.5620682338704418637.title}"
+				title: "{ftbquests.chapter.neo_eco_ae2.quest1.task_5620682338704418637.title}"
 				type: "item"
 			}]
 			x: -7.0d
@@ -169,6 +177,7 @@
 				"44F2519ABF030A14"
 				"04ECC2F4FD75BB6B"
 			]
+			description: ["{ftbquests.chapter.neo_eco_ae2.quest4.description1}"]
 			id: "704CBC5C44EFA9E0"
 			optional: true
 			rewards: [{
@@ -549,7 +558,7 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.neo_eco_ae2.quest5C4ADC440910F920.title}"
+			title: "{ftbquests.chapter.neo_eco_ae2.quest18.title}"
 			x: 2.0d
 			y: -5.5d
 		}
@@ -702,7 +711,7 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.neo_eco_ae2.quest34A621989768DC47.title}"
+			title: "{ftbquests.chapter.neo_eco_ae2.quest20.title}"
 			x: 3.5d
 			y: -4.0d
 		}
@@ -712,11 +721,17 @@
 				"0A5E6E6E3D3C7BC7"
 			]
 			description: [
+				"{ftbquests.chapter.neo_eco_ae2.quest21.description1}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest21.description2}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest21.description3}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest21.description4}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest21.description5}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest21.description6}"
 			]
 			id: "519954EF2366FBDC"
 			min_width: 425
@@ -853,16 +868,27 @@
 		{
 			dependencies: ["5CDC33E318A74354"]
 			description: [
+				"{ftbquests.chapter.neo_eco_ae2.quest27.description1}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest27.description2}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest27.description3}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest27.description4}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest27.description5}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest27.description6}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest27.description7}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest27.description8}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest27.description9}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest27.description10}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest27.description11}"
 			]
 			id: "3FA4B38806F8EA90"
 			min_width: 425
@@ -1178,6 +1204,10 @@
 			y: -1.5d
 		}
 		{
+			description: [
+				"{ftbquests.chapter.neo_eco_ae2.quest46.description1}"
+				"{ftbquests.chapter.neo_eco_ae2.quest46.description2}"
+			]
 			id: "0C52FE0BC9203000"
 			invisible: true
 			optional: true
@@ -1196,14 +1226,23 @@
 		{
 			dependencies: ["40B01E90B2545BEE"]
 			description: [
+				"{ftbquests.chapter.neo_eco_ae2.quest47.description1}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest47.description2}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest47.description3}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest47.description4}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest47.description5}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest47.description6}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest47.description7}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest47.description8}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest47.description9}"
 			]
 			id: "1C11DA199619C59B"
 			min_width: 425
@@ -1271,12 +1310,19 @@
 		{
 			dependencies: ["40B01E90B2545BEE"]
 			description: [
+				"{ftbquests.chapter.neo_eco_ae2.quest51.description1}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest51.description2}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest51.description3}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest51.description4}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest51.description5}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest51.description6}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest51.description7}"
 			]
 			id: "53916AEFDD45D596"
 			min_width: 425
@@ -1312,12 +1358,19 @@
 		{
 			dependencies: ["40B01E90B2545BEE"]
 			description: [
+				"{ftbquests.chapter.neo_eco_ae2.quest53.description1}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest53.description2}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest53.description3}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest53.description4}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest53.description5}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest53.description6}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest53.description7}"
 			]
 			id: "437C628A947832BF"
 			min_width: 425
@@ -1369,15 +1422,25 @@
 		{
 			dependencies: ["0B11AC8816E36B95"]
 			description: [
+				"{ftbquests.chapter.neo_eco_ae2.quest56.description1}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest56.description2}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest56.description3}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest56.description4}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest56.description5}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest56.description6}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest56.description7}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest56.description8}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest56.description9}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest56.description10}"
 			]
 			id: "6C6546FBCB6ED113"
 			min_width: 425
@@ -1397,10 +1460,15 @@
 		{
 			dependencies: ["2FF4D0BB67640C93"]
 			description: [
+				"{ftbquests.chapter.neo_eco_ae2.quest57.description1}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest57.description2}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest57.description3}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest57.description4}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest57.description5}"
 			]
 			id: "04D62CCE8E8E243D"
 			min_width: 425
@@ -1423,18 +1491,31 @@
 				"51BF15935660A6F1"
 			]
 			description: [
+				"{ftbquests.chapter.neo_eco_ae2.quest58.description1}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest58.description2}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest58.description3}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest58.description4}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest58.description5}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest58.description6}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest58.description7}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest58.description8}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest58.description9}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest58.description10}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest58.description11}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest58.description12}"
 				""
+				"{ftbquests.chapter.neo_eco_ae2.quest58.description13}"
 			]
 			id: "40B01E90B2545BEE"
 			min_width: 425
@@ -1445,10 +1526,10 @@
 			}]
 			tasks: [{
 				id: "6365613A1EEE52F7"
-				title: "{ftbquests.chapter.neo_eco_ae2.quest40B01E90B2545BEE.task.7162237684657574647.title}"
+				title: "{ftbquests.chapter.neo_eco_ae2.quest58.task_7162237684657574647.title}"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.neo_eco_ae2.quest40B01E90B2545BEE.title}"
+			title: "{ftbquests.chapter.neo_eco_ae2.quest58.title}"
 			x: 6.5d
 			y: 0.5d
 		}

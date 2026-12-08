@@ -28,6 +28,6 @@
 		{ item: "mysticalagriculture:awakened_draconium_seeds" }
 		{ item: "mysticalagriculture:nitro_crystal_seeds" }
 	]
-	title: "{ftbquests.loot_table.3663852184954822005.title}"
+	title: "{ftbquests.loot_table_3663852184954822005.title}"
 	use_title: true
 }

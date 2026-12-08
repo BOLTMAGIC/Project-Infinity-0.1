@@ -265,6 +265,6 @@
 		}
 		{ item: "ironfurnaces:gold_furnace" }
 	]
-	title: "{ftbquests.loot_table.487623848494439020.title}"
+	title: "{ftbquests.loot_table_487623848494439020.title}"
 	use_title: true
 }

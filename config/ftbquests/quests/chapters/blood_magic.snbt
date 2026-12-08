@@ -206,14 +206,38 @@
 	quests: [
 		{
 			description: [
+				"{ftbquests.chapter.blood_magic.quest1.description1}"
 				""
+				"{ftbquests.chapter.blood_magic.quest1.description2}"
 				""
+				"{ftbquests.chapter.blood_magic.quest1.description3}"
 				""
+				"{ftbquests.chapter.blood_magic.quest1.description4}"
+				"{ftbquests.chapter.blood_magic.quest1.description5}"
+				"{ftbquests.chapter.blood_magic.quest1.description6}"
+				"{ftbquests.chapter.blood_magic.quest1.description7}"
 				""
+				"{ftbquests.chapter.blood_magic.quest1.description8}"
+				"{ftbquests.chapter.blood_magic.quest1.description9}"
+				"{ftbquests.chapter.blood_magic.quest1.description10}"
+				"{ftbquests.chapter.blood_magic.quest1.description11}"
 				"{@pagebreak}"
+				"{ftbquests.chapter.blood_magic.quest1.description12}"
+				"{ftbquests.chapter.blood_magic.quest1.description13}"
+				"{ftbquests.chapter.blood_magic.quest1.description14}"
+				"{ftbquests.chapter.blood_magic.quest1.description15}"
+				"{ftbquests.chapter.blood_magic.quest1.description16}"
 				""
+				"{ftbquests.chapter.blood_magic.quest1.description17}"
+				"{ftbquests.chapter.blood_magic.quest1.description18}"
+				"{ftbquests.chapter.blood_magic.quest1.description19}"
+				"{ftbquests.chapter.blood_magic.quest1.description20}"
+				"{ftbquests.chapter.blood_magic.quest1.description21}"
 				""
+				"{ftbquests.chapter.blood_magic.quest1.description22}"
+				"{ftbquests.chapter.blood_magic.quest1.description23}"
 				""
+				"{ftbquests.chapter.blood_magic.quest1.description24}"
 			]
 			id: "7738BD62E1D27997"
 			min_width: 350
@@ -224,23 +248,26 @@
 			}]
 			tasks: [{
 				id: "643DFC061B12BE38"
-				title: "{ftbquests.chapter.blood_magic.quest7738BD62E1D27997.task.7223206480526360120.title}"
+				title: "{ftbquests.chapter.blood_magic.quest1.task_7223206480526360120.title}"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.blood_magic.quest7738BD62E1D27997.title}"
+			title: "{ftbquests.chapter.blood_magic.quest1.title}"
 			x: -3.0d
 			y: -12.0d
 		}
 		{
 			dependencies: ["7738BD62E1D27997"]
 			description: [
+				"{ftbquests.chapter.blood_magic.quest2.description1}"
 				""
+				"{ftbquests.chapter.blood_magic.quest2.description2}"
 				""
+				"{ftbquests.chapter.blood_magic.quest2.description3}"
 				""
-				"{ftbquests.chapter.blood_magic.quest2C9DCF44DF0C695C.description1}"
-				"{ftbquests.chapter.blood_magic.quest2C9DCF44DF0C695C.description2}"
-				"{ftbquests.chapter.blood_magic.quest2C9DCF44DF0C695C.description3}"
-				"{ftbquests.chapter.blood_magic.quest2C9DCF44DF0C695C.image0}"
+				"{ftbquests.chapter.blood_magic.quest2.description4}"
+				"{ftbquests.chapter.blood_magic.quest2.description5}"
+				"{ftbquests.chapter.blood_magic.quest2.description6}"
+				"{ftbquests.chapter.blood_magic.quest2.image0}"
 			]
 			icon: "bloodmagic:altar"
 			id: "2C9DCF44DF0C695C"
@@ -258,7 +285,7 @@
 			]
 			shape: "square"
 			size: 2.0d
-			subtitle: "{ftbquests.chapter.blood_magic.quest2C9DCF44DF0C695C.subtitle}"
+			subtitle: "{ftbquests.chapter.blood_magic.quest2.subtitle}"
 			tasks: [
 				{
 					id: "2BA58E45564991C8"
@@ -277,13 +304,17 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.blood_magic.quest2C9DCF44DF0C695C.title}"
+			title: "{ftbquests.chapter.blood_magic.quest2.title}"
 			x: -3.0d
 			y: -10.0d
 		}
 		{
 			dependencies: ["2C9DCF44DF0C695C"]
-			description: [""]
+			description: [
+				"{ftbquests.chapter.blood_magic.quest3.description1}"
+				""
+				"{ftbquests.chapter.blood_magic.quest3.description2}"
+			]
 			icon_scale: 1.35d
 			id: "26ED1375B742CE73"
 			rewards: [{
@@ -296,13 +327,17 @@
 				item: "bloodmagic:blankslate"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.blood_magic.quest26ED1375B742CE73.title}"
+			title: "{ftbquests.chapter.blood_magic.quest3.title}"
 			x: -1.0d
 			y: -9.0d
 		}
 		{
 			dependencies: ["4541205BD493984A"]
-			description: [""]
+			description: [
+				"{ftbquests.chapter.blood_magic.quest4.description1}"
+				""
+				"{ftbquests.chapter.blood_magic.quest4.description2}"
+			]
 			id: "60A0B82B80FF9831"
 			rewards: [{
 				id: "351DBC325EA14587"
@@ -319,7 +354,11 @@
 		}
 		{
 			dependencies: ["4541205BD493984A"]
-			description: [""]
+			description: [
+				"{ftbquests.chapter.blood_magic.quest5.description1}"
+				""
+				"{ftbquests.chapter.blood_magic.quest5.description2}"
+			]
 			id: "15AB701D6D324B29"
 			rewards: [{
 				id: "0D5F9B36B2F39669"
@@ -339,7 +378,11 @@
 				"60A0B82B80FF9831"
 				"15AB701D6D324B29"
 			]
-			description: [""]
+			description: [
+				"{ftbquests.chapter.blood_magic.quest6.description1}"
+				""
+				"{ftbquests.chapter.blood_magic.quest6.description2}"
+			]
 			id: "1CD1610FD2C009CD"
 			rewards: [{
 				id: "1A1A70E2CFE2C831"
@@ -364,6 +407,7 @@
 		}
 		{
 			dependencies: ["1CD1610FD2C009CD"]
+			description: ["{ftbquests.chapter.blood_magic.quest7.description1}"]
 			id: "2E12E30CA07F180A"
 			rewards: [{
 				id: "452578E72D9C16A5"
@@ -455,6 +499,7 @@
 		}
 		{
 			dependencies: ["2C9DCF44DF0C695C"]
+			description: [""]
 			icon: "bloodmagic:blankrune"
 			id: "143A7BF0B54CED1B"
 			rewards: [
@@ -471,15 +516,15 @@
 			]
 			shape: "square"
 			size: 2.0d
-			subtitle: "{ftbquests.chapter.blood_magic.quest143A7BF0B54CED1B.subtitle}"
+			subtitle: "{ftbquests.chapter.blood_magic.quest11.subtitle}"
 			tasks: [{
 				count: 8L
 				id: "6C48D0A86F0EB236"
 				item: "bloodmagic:blankrune"
-				title: "{ftbquests.chapter.blood_magic.quest143A7BF0B54CED1B.task.7802715776255701558.title}"
+				title: "{ftbquests.chapter.blood_magic.quest11.task_7802715776255701558.title}"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.blood_magic.quest143A7BF0B54CED1B.title}"
+			title: "{ftbquests.chapter.blood_magic.quest11.title}"
 			x: -3.0d
 			y: -6.5d
 		}
@@ -518,7 +563,7 @@
 			]
 			shape: "square"
 			size: 2.0d
-			subtitle: "{ftbquests.chapter.blood_magic.quest22899D5B9A1D407E.subtitle}"
+			subtitle: "{ftbquests.chapter.blood_magic.quest13.subtitle}"
 			tasks: [
 				{
 					count: 4L
@@ -577,11 +622,11 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.blood_magic.quest22899D5B9A1D407E.task.6890309383017216573.title}"
+					title: "{ftbquests.chapter.blood_magic.quest13.task_6890309383017216573.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.blood_magic.quest22899D5B9A1D407E.title}"
+			title: "{ftbquests.chapter.blood_magic.quest13.title}"
 			x: -3.0d
 			y: -2.5d
 		}
@@ -606,7 +651,7 @@
 			]
 			shape: "square"
 			size: 2.0d
-			subtitle: "{ftbquests.chapter.blood_magic.quest22657461D5EC7233.subtitle}"
+			subtitle: "{ftbquests.chapter.blood_magic.quest14.subtitle}"
 			tasks: [
 				{
 					count: 4L
@@ -665,20 +710,24 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.blood_magic.quest22657461D5EC7233.task.6691591085340758708.title}"
+					title: "{ftbquests.chapter.blood_magic.quest14.task_6691591085340758708.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.blood_magic.quest22657461D5EC7233.title}"
+			title: "{ftbquests.chapter.blood_magic.quest14.title}"
 			x: -3.0d
 			y: 3.0d
 		}
 		{
 			dependencies: ["2C9DCF44DF0C695C"]
 			description: [
+				"{ftbquests.chapter.blood_magic.quest15.description1}"
 				""
+				"{ftbquests.chapter.blood_magic.quest15.description2}"
 				""
+				"{ftbquests.chapter.blood_magic.quest15.description3}"
 				""
+				"{ftbquests.chapter.blood_magic.quest15.description4}"
 			]
 			icon_scale: 1.35d
 			id: "7C9BBAD8BFEAB152"
@@ -817,7 +866,11 @@
 		}
 		{
 			dependencies: ["22899D5B9A1D407E"]
-			description: [""]
+			description: [
+				"{ftbquests.chapter.blood_magic.quest23.description1}"
+				""
+				"{ftbquests.chapter.blood_magic.quest23.description2}"
+			]
 			id: "363464DDE5932DDA"
 			rewards: [{
 				id: "31F40426FF6E2DA9"
@@ -826,7 +879,7 @@
 			}]
 			tasks: [{
 				id: "013F21490A4DA1F7"
-				title: "{ftbquests.chapter.blood_magic.quest363464DDE5932DDA.task.89827115159888375.title}"
+				title: "{ftbquests.chapter.blood_magic.quest23.task_89827115159888375.title}"
 				type: "checkmark"
 			}]
 			x: -15.5d
@@ -835,8 +888,11 @@
 		{
 			dependencies: ["363464DDE5932DDA"]
 			description: [
+				"{ftbquests.chapter.blood_magic.quest24.description1}"
 				""
+				"{ftbquests.chapter.blood_magic.quest24.description2}"
 				""
+				"{ftbquests.chapter.blood_magic.quest24.description3}"
 			]
 			id: "6478D601B3D62C97"
 			rewards: [{
@@ -899,15 +955,18 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.blood_magic.quest6478D601B3D62C97.title}"
+			title: "{ftbquests.chapter.blood_magic.quest24.title}"
 			x: -16.5d
 			y: -0.5d
 		}
 		{
 			dependencies: ["363464DDE5932DDA"]
 			description: [
+				"{ftbquests.chapter.blood_magic.quest25.description1}"
 				""
+				"{ftbquests.chapter.blood_magic.quest25.description2}"
 				""
+				"{ftbquests.chapter.blood_magic.quest25.description3}"
 			]
 			id: "150B13435CABB864"
 			rewards: [{
@@ -932,7 +991,11 @@
 		}
 		{
 			dependencies: ["150B13435CABB864"]
-			description: [""]
+			description: [
+				"{ftbquests.chapter.blood_magic.quest26.description1}"
+				""
+				"{ftbquests.chapter.blood_magic.quest26.description2}"
+			]
 			id: "7D5EBD274B282AF8"
 			rewards: [{
 				id: "3D1B269D1C2BDCF8"
@@ -944,12 +1007,13 @@
 				item: "bloodmagic:strong_tau"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.blood_magic.quest7D5EBD274B282AF8.title}"
+			title: "{ftbquests.chapter.blood_magic.quest26.title}"
 			x: -14.5d
 			y: 3.0d
 		}
 		{
 			dependencies: ["7D5EBD274B282AF8"]
+			description: ["{ftbquests.chapter.blood_magic.quest27.description1}"]
 			id: "46ABB6AD85644E7C"
 			rewards: [{
 				id: "6D35CB9B27A45FE5"
@@ -979,7 +1043,11 @@
 		}
 		{
 			dependencies: ["6478D601B3D62C97"]
-			description: [""]
+			description: [
+				"{ftbquests.chapter.blood_magic.quest28.description1}"
+				""
+				"{ftbquests.chapter.blood_magic.quest28.description2}"
+			]
 			id: "12ECEAB582BC3CAF"
 			rewards: [{
 				id: "65919418F1F03430"
@@ -1017,11 +1085,19 @@
 				"12ECEAB582BC3CAF"
 			]
 			description: [
+				"{ftbquests.chapter.blood_magic.quest29.description1}"
 				""
+				"{ftbquests.chapter.blood_magic.quest29.description2}"
 				""
+				"{ftbquests.chapter.blood_magic.quest29.description3}"
 				""
+				"{ftbquests.chapter.blood_magic.quest29.description4}"
 				""
+				"{ftbquests.chapter.blood_magic.quest29.description5}"
+				"{ftbquests.chapter.blood_magic.quest29.description6}"
 				""
+				"{ftbquests.chapter.blood_magic.quest29.description7}"
+				"{ftbquests.chapter.blood_magic.quest29.description8}"
 			]
 			id: "16A6411529017F31"
 			rewards: [{
@@ -1031,7 +1107,7 @@
 			}]
 			tasks: [{
 				id: "020A43A3BCB23058"
-				title: "{ftbquests.chapter.blood_magic.quest16A6411529017F31.task.147004308367487064.title}"
+				title: "{ftbquests.chapter.blood_magic.quest29.task_147004308367487064.title}"
 				type: "checkmark"
 			}]
 			x: -15.5d
@@ -1039,7 +1115,11 @@
 		}
 		{
 			dependencies: ["16A6411529017F31"]
-			description: [""]
+			description: [
+				"{ftbquests.chapter.blood_magic.quest30.description1}"
+				""
+				"{ftbquests.chapter.blood_magic.quest30.description2}"
+			]
 			id: "0221CABE0279BF12"
 			rewards: [{
 				id: "6D50FCB1F7CAD4C6"
@@ -1057,8 +1137,11 @@
 		{
 			dependencies: ["0221CABE0279BF12"]
 			description: [
+				"{ftbquests.chapter.blood_magic.quest31.description1}"
 				""
+				"{ftbquests.chapter.blood_magic.quest31.description2}"
 				""
+				"{ftbquests.chapter.blood_magic.quest31.description3}"
 			]
 			id: "4F2B18FF16680E08"
 			rewards: [{
@@ -1076,7 +1159,11 @@
 		}
 		{
 			dependencies: ["16A6411529017F31"]
-			description: [""]
+			description: [
+				"{ftbquests.chapter.blood_magic.quest32.description1}"
+				""
+				"{ftbquests.chapter.blood_magic.quest32.description2}"
+			]
 			id: "4DCC1687AE0B6815"
 			rewards: [{
 				id: "6965B183F59B8A57"
@@ -1113,7 +1200,7 @@
 			]
 			shape: "square"
 			size: 2.0d
-			subtitle: "{ftbquests.chapter.blood_magic.quest53E7A09F3F3B6272.subtitle}"
+			subtitle: "{ftbquests.chapter.blood_magic.quest33.subtitle}"
 			tasks: [
 				{
 					count: 4L
@@ -1208,22 +1295,22 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.blood_magic.quest53E7A09F3F3B6272.task.1584693650998761559.title}"
+					title: "{ftbquests.chapter.blood_magic.quest33.task_1584693650998761559.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.blood_magic.quest53E7A09F3F3B6272.title}"
+			title: "{ftbquests.chapter.blood_magic.quest33.title}"
 			x: -3.0d
 			y: 7.0d
 		}
 		{
 			dependencies: ["454C67240DDBFBC3"]
 			description: [
-				"{ftbquests.chapter.blood_magic.quest740D7627902669E.description1}"
+				"{ftbquests.chapter.blood_magic.quest34.description1}"
 				""
-				"{ftbquests.chapter.blood_magic.quest740D7627902669E.description2}"
+				"{ftbquests.chapter.blood_magic.quest34.description2}"
 				""
-				"{ftbquests.chapter.blood_magic.quest740D7627902669E.description3}"
+				"{ftbquests.chapter.blood_magic.quest34.description3}"
 			]
 			icon: "bloodmagic:incensealtar"
 			id: "0740D7627902669E"
@@ -1250,18 +1337,18 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.blood_magic.quest740D7627902669E.title}"
+			title: "{ftbquests.chapter.blood_magic.quest34.title}"
 			x: -5.0d
 			y: -5.0d
 		}
 		{
 			dependencies: ["454C67240DDBFBC3"]
 			description: [
-				"{ftbquests.chapter.blood_magic.quest20F9EDA876F35FC1.description1}"
+				"{ftbquests.chapter.blood_magic.quest35.description1}"
 				""
-				"{ftbquests.chapter.blood_magic.quest20F9EDA876F35FC1.description2}"
+				"{ftbquests.chapter.blood_magic.quest35.description2}"
 				""
-				"{ftbquests.chapter.blood_magic.quest20F9EDA876F35FC1.description3}"
+				"{ftbquests.chapter.blood_magic.quest35.description3}"
 			]
 			id: "20F9EDA876F35FC1"
 			rewards: [{
@@ -1274,11 +1361,15 @@
 				item: "bloodmagic:ritualdivinerdusk"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.blood_magic.quest20F9EDA876F35FC1.title}"
+			title: "{ftbquests.chapter.blood_magic.quest35.title}"
 			x: -5.0d
 			y: -8.0d
 		}
 		{
+			description: [
+				"{ftbquests.chapter.blood_magic.quest36.description1}"
+				"{ftbquests.chapter.blood_magic.quest36.description2}"
+			]
 			id: "6C16349EFFD65587"
 			invisible: true
 			optional: true
@@ -1289,7 +1380,7 @@
 			}]
 			tasks: [{
 				id: "486161E7DDCDD476"
-				title: "{ftbquests.chapter.blood_magic.quest6C16349EFFD65587.task.5215557491958338678.title}"
+				title: "{ftbquests.chapter.blood_magic.quest36.task_5215557491958338678.title}"
 				type: "checkmark"
 			}]
 			x: -3.0d
@@ -1298,12 +1389,36 @@
 		{
 			dependencies: ["16A6411529017F31"]
 			description: [
+				"{ftbquests.chapter.blood_magic.quest37.description1}"
 				""
+				"{ftbquests.chapter.blood_magic.quest37.description2}"
+				"{ftbquests.chapter.blood_magic.quest37.description3}"
+				"{ftbquests.chapter.blood_magic.quest37.description4}"
 				""
+				"{ftbquests.chapter.blood_magic.quest37.description5}"
+				"{ftbquests.chapter.blood_magic.quest37.description6}"
+				"{ftbquests.chapter.blood_magic.quest37.description7}"
+				"{ftbquests.chapter.blood_magic.quest37.description8}"
+				"{ftbquests.chapter.blood_magic.quest37.description9}"
 				""
+				"{ftbquests.chapter.blood_magic.quest37.description10}"
+				"{ftbquests.chapter.blood_magic.quest37.description11}"
+				"{ftbquests.chapter.blood_magic.quest37.description12}"
 				""
+				"{ftbquests.chapter.blood_magic.quest37.description13}"
+				"{ftbquests.chapter.blood_magic.quest37.description14}"
+				"{ftbquests.chapter.blood_magic.quest37.description15}"
+				"{ftbquests.chapter.blood_magic.quest37.description16}"
 				""
+				"{ftbquests.chapter.blood_magic.quest37.description17}"
+				"{ftbquests.chapter.blood_magic.quest37.description18}"
+				"{ftbquests.chapter.blood_magic.quest37.description19}"
 				""
+				"{ftbquests.chapter.blood_magic.quest37.description20}"
+				"{ftbquests.chapter.blood_magic.quest37.description21}"
+				"{ftbquests.chapter.blood_magic.quest37.description22}"
+				"{ftbquests.chapter.blood_magic.quest37.description23}"
+				"{ftbquests.chapter.blood_magic.quest37.description24}"
 			]
 			icon_scale: 1.1d
 			id: "0DAFD6CCA0F30DE1"
@@ -1317,22 +1432,22 @@
 			size: 2.75d
 			tasks: [{
 				id: "2F8A4467B09FE08E"
-				title: "{ftbquests.chapter.blood_magic.questDAFD6CCA0F30DE1.task.3425625678704271502.title}"
+				title: "{ftbquests.chapter.blood_magic.quest37.task_3425625678704271502.title}"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.blood_magic.questDAFD6CCA0F30DE1.title}"
+			title: "{ftbquests.chapter.blood_magic.quest37.title}"
 			x: -15.5d
 			y: 8.0d
 		}
 		{
 			dependencies: ["53E7A09F3F3B6272"]
 			description: [
-				"{ftbquests.chapter.blood_magic.quest47A2D3F9F4B9DFE7.description1}"
-				"{ftbquests.chapter.blood_magic.quest47A2D3F9F4B9DFE7.description2}"
+				"{ftbquests.chapter.blood_magic.quest38.description1}"
+				"{ftbquests.chapter.blood_magic.quest38.description2}"
 				""
-				"{ftbquests.chapter.blood_magic.quest47A2D3F9F4B9DFE7.description3}"
+				"{ftbquests.chapter.blood_magic.quest38.description3}"
 				""
-				"{ftbquests.chapter.blood_magic.quest47A2D3F9F4B9DFE7.description4}"
+				"{ftbquests.chapter.blood_magic.quest38.description4}"
 			]
 			id: "47A2D3F9F4B9DFE7"
 			rewards: [
@@ -1375,20 +1490,20 @@
 				"568475B8F2C7DDEB"
 			]
 			description: [
-				"{ftbquests.chapter.blood_magic.quest6FF7C9BC80A7EFE1.description1}"
+				"{ftbquests.chapter.blood_magic.quest39.description1}"
 				""
-				"{ftbquests.chapter.blood_magic.quest6FF7C9BC80A7EFE1.description2}"
+				"{ftbquests.chapter.blood_magic.quest39.description2}"
 				""
-				"{ftbquests.chapter.blood_magic.quest6FF7C9BC80A7EFE1.description3}"
+				"{ftbquests.chapter.blood_magic.quest39.description3}"
 				""
-				"{ftbquests.chapter.blood_magic.quest6FF7C9BC80A7EFE1.description4}"
+				"{ftbquests.chapter.blood_magic.quest39.description4}"
 				""
-				"{ftbquests.chapter.blood_magic.quest6FF7C9BC80A7EFE1.description5}"
+				"{ftbquests.chapter.blood_magic.quest39.description5}"
 				""
-				"{ftbquests.chapter.blood_magic.quest6FF7C9BC80A7EFE1.description6}"
-				"{ftbquests.chapter.blood_magic.quest6FF7C9BC80A7EFE1.description7}"
+				"{ftbquests.chapter.blood_magic.quest39.description6}"
+				"{ftbquests.chapter.blood_magic.quest39.description7}"
 				""
-				"{ftbquests.chapter.blood_magic.quest6FF7C9BC80A7EFE1.description8}"
+				"{ftbquests.chapter.blood_magic.quest39.description8}"
 			]
 			icon_scale: 1.2d
 			id: "6FF7C9BC80A7EFE1"
@@ -1410,6 +1525,7 @@
 		}
 		{
 			dependencies: ["46ABB6AD85644E7C"]
+			description: ["{ftbquests.chapter.blood_magic.quest40.description1}"]
 			id: "4825D321E1FF7D45"
 			rewards: [{
 				id: "5E885B2BF85CD877"
@@ -1429,7 +1545,7 @@
 				"568475B8F2C7DDEB"
 				"6FF7C9BC80A7EFE1"
 			]
-			description: ["{ftbquests.chapter.blood_magic.questD2E146A03C0D43.description1}"]
+			description: ["{ftbquests.chapter.blood_magic.quest41.description1}"]
 			id: "00D2E146A03C0D43"
 			rewards: [{
 				id: "6D9CC514D06E388A"
@@ -1441,7 +1557,7 @@
 				item: "bmaddon:blood_altar_tier_card_2"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.blood_magic.questD2E146A03C0D43.title}"
+			title: "{ftbquests.chapter.blood_magic.quest41.title}"
 			x: -8.0d
 			y: 1.05d
 		}
@@ -1450,7 +1566,7 @@
 				"4D44F2B0C8347DBC"
 				"00D2E146A03C0D43"
 			]
-			description: ["{ftbquests.chapter.blood_magic.quest6E81876E31E76450.description1}"]
+			description: ["{ftbquests.chapter.blood_magic.quest42.description1}"]
 			id: "6E81876E31E76450"
 			rewards: [{
 				id: "0275E905AD90F9FA"
@@ -1462,13 +1578,13 @@
 				item: "bmaddon:blood_altar_tier_card_3"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.blood_magic.quest6E81876E31E76450.title}"
+			title: "{ftbquests.chapter.blood_magic.quest42.title}"
 			x: -8.0d
 			y: 2.3d
 		}
 		{
 			dependencies: ["6E81876E31E76450"]
-			description: ["{ftbquests.chapter.blood_magic.quest49439E68729D062.description1}"]
+			description: ["{ftbquests.chapter.blood_magic.quest43.description1}"]
 			id: "049439E68729D062"
 			rewards: [{
 				id: "002FFCCCF2E19927"
@@ -1480,13 +1596,13 @@
 				item: "bmaddon:blood_altar_tier_card_4"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.blood_magic.quest49439E68729D062.title}"
+			title: "{ftbquests.chapter.blood_magic.quest43.title}"
 			x: -6.5d
 			y: 2.3d
 		}
 		{
 			dependencies: ["049439E68729D062"]
-			description: ["{ftbquests.chapter.blood_magic.quest3E859E7AF6A98B86.description1}"]
+			description: ["{ftbquests.chapter.blood_magic.quest44.description1}"]
 			id: "3E859E7AF6A98B86"
 			rewards: [{
 				id: "57306DB8CC9E065D"
@@ -1498,13 +1614,13 @@
 				item: "bmaddon:blood_altar_tier_card_5"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.blood_magic.quest3E859E7AF6A98B86.title}"
+			title: "{ftbquests.chapter.blood_magic.quest44.title}"
 			x: -6.5d
 			y: 1.05d
 		}
 		{
 			dependencies: ["568475B8F2C7DDEB"]
-			description: ["{ftbquests.chapter.blood_magic.quest46074F9479EEFC2A.description1}"]
+			description: ["{ftbquests.chapter.blood_magic.quest45.description1}"]
 			id: "46074F9479EEFC2A"
 			rewards: [{
 				id: "76A0C3358DC4F6B1"
@@ -1521,7 +1637,7 @@
 		}
 		{
 			dependencies: ["420BD72B57A688CF"]
-			description: ["{ftbquests.chapter.blood_magic.questA3A8763FF67AC2C.description1}"]
+			description: ["{ftbquests.chapter.blood_magic.quest46.description1}"]
 			id: "0A3A8763FF67AC2C"
 			rewards: [{
 				id: "35732257E3360EB2"
@@ -1539,50 +1655,50 @@
 		{
 			dependencies: ["143A7BF0B54CED1B"]
 			description: [
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description1}"
+				"{ftbquests.chapter.blood_magic.quest47.description1}"
 				""
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description2}"
+				"{ftbquests.chapter.blood_magic.quest47.description2}"
 				""
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description3}"
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description4}"
+				"{ftbquests.chapter.blood_magic.quest47.description3}"
+				"{ftbquests.chapter.blood_magic.quest47.description4}"
 				"{@pagebreak}"
 				""
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description5}"
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description6}"
+				"{ftbquests.chapter.blood_magic.quest47.description5}"
+				"{ftbquests.chapter.blood_magic.quest47.description6}"
 				""
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description7}"
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description8}"
+				"{ftbquests.chapter.blood_magic.quest47.description7}"
+				"{ftbquests.chapter.blood_magic.quest47.description8}"
 				""
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description9}"
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description10}"
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description11}"
+				"{ftbquests.chapter.blood_magic.quest47.description9}"
+				"{ftbquests.chapter.blood_magic.quest47.description10}"
+				"{ftbquests.chapter.blood_magic.quest47.description11}"
 				""
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description12}"
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description13}"
+				"{ftbquests.chapter.blood_magic.quest47.description12}"
+				"{ftbquests.chapter.blood_magic.quest47.description13}"
 				""
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description14}"
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description15}"
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description16}"
+				"{ftbquests.chapter.blood_magic.quest47.description14}"
+				"{ftbquests.chapter.blood_magic.quest47.description15}"
+				"{ftbquests.chapter.blood_magic.quest47.description16}"
 				""
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description17}"
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description18}"
+				"{ftbquests.chapter.blood_magic.quest47.description17}"
+				"{ftbquests.chapter.blood_magic.quest47.description18}"
 				""
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description19}"
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description20}"
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description21}"
+				"{ftbquests.chapter.blood_magic.quest47.description19}"
+				"{ftbquests.chapter.blood_magic.quest47.description20}"
+				"{ftbquests.chapter.blood_magic.quest47.description21}"
 				""
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description22}"
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description23}"
+				"{ftbquests.chapter.blood_magic.quest47.description22}"
+				"{ftbquests.chapter.blood_magic.quest47.description23}"
 				""
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description24}"
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description25}"
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description26}"
+				"{ftbquests.chapter.blood_magic.quest47.description24}"
+				"{ftbquests.chapter.blood_magic.quest47.description25}"
+				"{ftbquests.chapter.blood_magic.quest47.description26}"
 				""
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description27}"
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description28}"
+				"{ftbquests.chapter.blood_magic.quest47.description27}"
+				"{ftbquests.chapter.blood_magic.quest47.description28}"
 				""
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description29}"
-				"{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.description30}"
+				"{ftbquests.chapter.blood_magic.quest47.description29}"
+				"{ftbquests.chapter.blood_magic.quest47.description30}"
 			]
 			id: "4F0AFC399E1D1FCB"
 			rewards: [{
@@ -1594,27 +1710,27 @@
 			size: 2.0d
 			tasks: [{
 				id: "2CB2050C26B961A3"
-				title: "{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.task.3220642233270755747.title}"
+				title: "{ftbquests.chapter.blood_magic.quest47.task_3220642233270755747.title}"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.blood_magic.quest4F0AFC399E1D1FCB.title}"
+			title: "{ftbquests.chapter.blood_magic.quest47.title}"
 			x: 8.5d
 			y: -6.5d
 		}
 		{
 			dependencies: ["454C67240DDBFBC3"]
 			description: [
-				"{ftbquests.chapter.blood_magic.questE6CF1623061ED9A.description1}"
+				"{ftbquests.chapter.blood_magic.quest48.description1}"
 				""
-				"{ftbquests.chapter.blood_magic.questE6CF1623061ED9A.description2}"
-				"{ftbquests.chapter.blood_magic.questE6CF1623061ED9A.description3}"
-				"{ftbquests.chapter.blood_magic.questE6CF1623061ED9A.description4}"
+				"{ftbquests.chapter.blood_magic.quest48.description2}"
+				"{ftbquests.chapter.blood_magic.quest48.description3}"
+				"{ftbquests.chapter.blood_magic.quest48.description4}"
 				""
-				"{ftbquests.chapter.blood_magic.questE6CF1623061ED9A.description5}"
-				"{ftbquests.chapter.blood_magic.questE6CF1623061ED9A.description6}"
+				"{ftbquests.chapter.blood_magic.quest48.description5}"
+				"{ftbquests.chapter.blood_magic.quest48.description6}"
 				""
-				"{ftbquests.chapter.blood_magic.questE6CF1623061ED9A.description7}"
-				"{ftbquests.chapter.blood_magic.questE6CF1623061ED9A.description8}"
+				"{ftbquests.chapter.blood_magic.quest48.description7}"
+				"{ftbquests.chapter.blood_magic.quest48.description8}"
 			]
 			icon: "mm:fire_attuned_controller"
 			icon_scale: 1.2d
@@ -1640,18 +1756,18 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.blood_magic.questE6CF1623061ED9A.title}"
+			title: "{ftbquests.chapter.blood_magic.quest48.title}"
 			x: -9.0d
 			y: -6.5d
 		}
 		{
 			dependencies: ["454C67240DDBFBC3"]
 			description: [
-				"{ftbquests.chapter.blood_magic.questC952A8DAFAC563.description1}"
+				"{ftbquests.chapter.blood_magic.quest49.description1}"
 				""
-				"{ftbquests.chapter.blood_magic.questC952A8DAFAC563.description2}"
+				"{ftbquests.chapter.blood_magic.quest49.description2}"
 				""
-				"{ftbquests.chapter.blood_magic.questC952A8DAFAC563.description3}"
+				"{ftbquests.chapter.blood_magic.quest49.description3}"
 			]
 			id: "00C952A8DAFAC563"
 			tasks: [{
@@ -1665,11 +1781,11 @@
 		{
 			dependencies: ["454C67240DDBFBC3"]
 			description: [
-				"{ftbquests.chapter.blood_magic.quest5B7640FA095254E2.description1}"
+				"{ftbquests.chapter.blood_magic.quest50.description1}"
 				""
-				"{ftbquests.chapter.blood_magic.quest5B7640FA095254E2.description2}"
+				"{ftbquests.chapter.blood_magic.quest50.description2}"
 				""
-				"{ftbquests.chapter.blood_magic.quest5B7640FA095254E2.description3}"
+				"{ftbquests.chapter.blood_magic.quest50.description3}"
 			]
 			id: "5B7640FA095254E2"
 			tasks: [{
@@ -1683,35 +1799,35 @@
 		{
 			dependencies: ["143A7BF0B54CED1B"]
 			description: [
-				"{ftbquests.chapter.blood_magic.quest454C67240DDBFBC3.description1}"
+				"{ftbquests.chapter.blood_magic.quest51.description1}"
 				""
-				"{ftbquests.chapter.blood_magic.quest454C67240DDBFBC3.description2}"
+				"{ftbquests.chapter.blood_magic.quest51.description2}"
 				""
-				"{ftbquests.chapter.blood_magic.quest454C67240DDBFBC3.description3}"
+				"{ftbquests.chapter.blood_magic.quest51.description3}"
 				""
-				"{ftbquests.chapter.blood_magic.quest454C67240DDBFBC3.description4}"
-				"{ftbquests.chapter.blood_magic.quest454C67240DDBFBC3.description5}"
-				"{ftbquests.chapter.blood_magic.quest454C67240DDBFBC3.description6}"
+				"{ftbquests.chapter.blood_magic.quest51.description4}"
+				"{ftbquests.chapter.blood_magic.quest51.description5}"
+				"{ftbquests.chapter.blood_magic.quest51.description6}"
 				""
-				"{ftbquests.chapter.blood_magic.quest454C67240DDBFBC3.description7}"
-				"{ftbquests.chapter.blood_magic.quest454C67240DDBFBC3.description8}"
-				"{ftbquests.chapter.blood_magic.quest454C67240DDBFBC3.description9}"
+				"{ftbquests.chapter.blood_magic.quest51.description7}"
+				"{ftbquests.chapter.blood_magic.quest51.description8}"
+				"{ftbquests.chapter.blood_magic.quest51.description9}"
 				""
-				"{ftbquests.chapter.blood_magic.quest454C67240DDBFBC3.description10}"
-				"{ftbquests.chapter.blood_magic.quest454C67240DDBFBC3.description11}"
+				"{ftbquests.chapter.blood_magic.quest51.description10}"
+				"{ftbquests.chapter.blood_magic.quest51.description11}"
 				""
-				"{ftbquests.chapter.blood_magic.quest454C67240DDBFBC3.description12}"
-				"[\"\",{\"translate\":\"ftbquests.chapter.blood_magic.quest454C67240DDBFBC3.rich_description1\"},{\"underlined\":true,\"translate\":\"ftbquests.chapter.blood_magic.quest454C67240DDBFBC3.rich_description2\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"47A2D3F9F4B9DFE7\"}},{\"translate\":\"ftbquests.chapter.blood_magic.quest454C67240DDBFBC3.rich_description3\"}]"
+				"{ftbquests.chapter.blood_magic.quest51.description12}"
+				"[\"\",{\"translate\":\"ftbquests.chapter.blood_magic.quest51.rich_description1\"},{\"underlined\":1,\"translate\":\"ftbquests.chapter.blood_magic.quest51.rich_description2\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"47A2D3F9F4B9DFE7\"},{\"translate\":\"ftbquests.chapter.blood_magic.quest51.rich_description3\"}}]"
 				""
-				"{ftbquests.chapter.blood_magic.quest454C67240DDBFBC3.description14}"
+				"{ftbquests.chapter.blood_magic.quest51.description14}"
 			]
 			icon_scale: 1.2d
 			id: "454C67240DDBFBC3"
 			min_width: 350
-			subtitle: "{ftbquests.chapter.blood_magic.quest454C67240DDBFBC3.subtitle}"
+			subtitle: "{ftbquests.chapter.blood_magic.quest51.subtitle}"
 			tasks: [{
 				id: "32A8690316FAFC1A"
-				title: "{ftbquests.chapter.blood_magic.quest454C67240DDBFBC3.task.3650282959975152666.title}"
+				title: "{ftbquests.chapter.blood_magic.quest51.task_3650282959975152666.title}"
 				type: "checkmark"
 			}]
 			x: -6.0d
@@ -1720,26 +1836,26 @@
 		{
 			dependencies: ["143A7BF0B54CED1B"]
 			description: [
-				"{ftbquests.chapter.blood_magic.quest6B7168AE69EA91D3.description1}"
+				"{ftbquests.chapter.blood_magic.quest52.description1}"
 				""
-				"{ftbquests.chapter.blood_magic.quest6B7168AE69EA91D3.description2}"
-				"{ftbquests.chapter.blood_magic.quest6B7168AE69EA91D3.description3}"
-				"{ftbquests.chapter.blood_magic.quest6B7168AE69EA91D3.description4}"
-				"{ftbquests.chapter.blood_magic.quest6B7168AE69EA91D3.description5}"
-				"{ftbquests.chapter.blood_magic.quest6B7168AE69EA91D3.description6}"
-				"{ftbquests.chapter.blood_magic.quest6B7168AE69EA91D3.description7}"
-				"{ftbquests.chapter.blood_magic.quest6B7168AE69EA91D3.description8}"
-				"{ftbquests.chapter.blood_magic.quest6B7168AE69EA91D3.description9}"
-				"{ftbquests.chapter.blood_magic.quest6B7168AE69EA91D3.description10}"
-				"{ftbquests.chapter.blood_magic.quest6B7168AE69EA91D3.description11}"
-				"{ftbquests.chapter.blood_magic.quest6B7168AE69EA91D3.description12}"
-				"{ftbquests.chapter.blood_magic.quest6B7168AE69EA91D3.description13}"
-				"{ftbquests.chapter.blood_magic.quest6B7168AE69EA91D3.description14}"
-				"{ftbquests.chapter.blood_magic.quest6B7168AE69EA91D3.description15}"
-				"{ftbquests.chapter.blood_magic.quest6B7168AE69EA91D3.description16}"
-				"{ftbquests.chapter.blood_magic.quest6B7168AE69EA91D3.description17}"
-				"{ftbquests.chapter.blood_magic.quest6B7168AE69EA91D3.description18}"
-				"{ftbquests.chapter.blood_magic.quest6B7168AE69EA91D3.description19}"
+				"{ftbquests.chapter.blood_magic.quest52.description2}"
+				"{ftbquests.chapter.blood_magic.quest52.description3}"
+				"{ftbquests.chapter.blood_magic.quest52.description4}"
+				"{ftbquests.chapter.blood_magic.quest52.description5}"
+				"{ftbquests.chapter.blood_magic.quest52.description6}"
+				"{ftbquests.chapter.blood_magic.quest52.description7}"
+				"{ftbquests.chapter.blood_magic.quest52.description8}"
+				"{ftbquests.chapter.blood_magic.quest52.description9}"
+				"{ftbquests.chapter.blood_magic.quest52.description10}"
+				"{ftbquests.chapter.blood_magic.quest52.description11}"
+				"{ftbquests.chapter.blood_magic.quest52.description12}"
+				"{ftbquests.chapter.blood_magic.quest52.description13}"
+				"{ftbquests.chapter.blood_magic.quest52.description14}"
+				"{ftbquests.chapter.blood_magic.quest52.description15}"
+				"{ftbquests.chapter.blood_magic.quest52.description16}"
+				"{ftbquests.chapter.blood_magic.quest52.description17}"
+				"{ftbquests.chapter.blood_magic.quest52.description18}"
+				"{ftbquests.chapter.blood_magic.quest52.description19}"
 			]
 			id: "6B7168AE69EA91D3"
 			size: 1.1d
@@ -1771,7 +1887,7 @@
 				}
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.blood_magic.quest6B7168AE69EA91D3.title}"
+			title: "{ftbquests.chapter.blood_magic.quest52.title}"
 			x: 0.0d
 			y: -6.5d
 		}
@@ -1781,17 +1897,17 @@
 				"6B7168AE69EA91D3"
 			]
 			description: [
-				"{ftbquests.chapter.blood_magic.quest2AB27A2972BA8F24.description1}"
-				"{ftbquests.chapter.blood_magic.quest2AB27A2972BA8F24.description2}"
-				"{ftbquests.chapter.blood_magic.quest2AB27A2972BA8F24.description3}"
-				"{ftbquests.chapter.blood_magic.quest2AB27A2972BA8F24.description4}"
-				"{ftbquests.chapter.blood_magic.quest2AB27A2972BA8F24.description5}"
-				"{ftbquests.chapter.blood_magic.quest2AB27A2972BA8F24.description6}"
-				"{ftbquests.chapter.blood_magic.quest2AB27A2972BA8F24.description7}"
-				"{ftbquests.chapter.blood_magic.quest2AB27A2972BA8F24.description8}"
-				"{ftbquests.chapter.blood_magic.quest2AB27A2972BA8F24.description9}"
-				"{ftbquests.chapter.blood_magic.quest2AB27A2972BA8F24.description10}"
-				"{ftbquests.chapter.blood_magic.quest2AB27A2972BA8F24.description11}"
+				"{ftbquests.chapter.blood_magic.quest53.description1}"
+				"{ftbquests.chapter.blood_magic.quest53.description2}"
+				"{ftbquests.chapter.blood_magic.quest53.description3}"
+				"{ftbquests.chapter.blood_magic.quest53.description4}"
+				"{ftbquests.chapter.blood_magic.quest53.description5}"
+				"{ftbquests.chapter.blood_magic.quest53.description6}"
+				"{ftbquests.chapter.blood_magic.quest53.description7}"
+				"{ftbquests.chapter.blood_magic.quest53.description8}"
+				"{ftbquests.chapter.blood_magic.quest53.description9}"
+				"{ftbquests.chapter.blood_magic.quest53.description10}"
+				"{ftbquests.chapter.blood_magic.quest53.description11}"
 			]
 			id: "2AB27A2972BA8F24"
 			min_width: 225
@@ -1816,7 +1932,7 @@
 				}
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.blood_magic.quest2AB27A2972BA8F24.title}"
+			title: "{ftbquests.chapter.blood_magic.quest53.title}"
 			x: 0.0d
 			y: -2.5d
 		}
@@ -1826,22 +1942,22 @@
 				"2AB27A2972BA8F24"
 			]
 			description: [
-				"{ftbquests.chapter.blood_magic.quest7AA3DEABDAFF8877.description1}"
-				"{ftbquests.chapter.blood_magic.quest7AA3DEABDAFF8877.description2}"
-				"{ftbquests.chapter.blood_magic.quest7AA3DEABDAFF8877.description3}"
-				"{ftbquests.chapter.blood_magic.quest7AA3DEABDAFF8877.description4}"
-				"{ftbquests.chapter.blood_magic.quest7AA3DEABDAFF8877.description5}"
-				"{ftbquests.chapter.blood_magic.quest7AA3DEABDAFF8877.description6}"
-				"{ftbquests.chapter.blood_magic.quest7AA3DEABDAFF8877.description7}"
-				"{ftbquests.chapter.blood_magic.quest7AA3DEABDAFF8877.description8}"
-				"{ftbquests.chapter.blood_magic.quest7AA3DEABDAFF8877.description9}"
-				"{ftbquests.chapter.blood_magic.quest7AA3DEABDAFF8877.description10}"
-				"{ftbquests.chapter.blood_magic.quest7AA3DEABDAFF8877.description11}"
-				"{ftbquests.chapter.blood_magic.quest7AA3DEABDAFF8877.description12}"
-				"{ftbquests.chapter.blood_magic.quest7AA3DEABDAFF8877.description13}"
-				"{ftbquests.chapter.blood_magic.quest7AA3DEABDAFF8877.description14}"
-				"{ftbquests.chapter.blood_magic.quest7AA3DEABDAFF8877.description15}"
-				"{ftbquests.chapter.blood_magic.quest7AA3DEABDAFF8877.description16}"
+				"{ftbquests.chapter.blood_magic.quest54.description1}"
+				"{ftbquests.chapter.blood_magic.quest54.description2}"
+				"{ftbquests.chapter.blood_magic.quest54.description3}"
+				"{ftbquests.chapter.blood_magic.quest54.description4}"
+				"{ftbquests.chapter.blood_magic.quest54.description5}"
+				"{ftbquests.chapter.blood_magic.quest54.description6}"
+				"{ftbquests.chapter.blood_magic.quest54.description7}"
+				"{ftbquests.chapter.blood_magic.quest54.description8}"
+				"{ftbquests.chapter.blood_magic.quest54.description9}"
+				"{ftbquests.chapter.blood_magic.quest54.description10}"
+				"{ftbquests.chapter.blood_magic.quest54.description11}"
+				"{ftbquests.chapter.blood_magic.quest54.description12}"
+				"{ftbquests.chapter.blood_magic.quest54.description13}"
+				"{ftbquests.chapter.blood_magic.quest54.description14}"
+				"{ftbquests.chapter.blood_magic.quest54.description15}"
+				"{ftbquests.chapter.blood_magic.quest54.description16}"
 			]
 			id: "7AA3DEABDAFF8877"
 			size: 1.1d
@@ -1869,7 +1985,7 @@
 				}
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.blood_magic.quest7AA3DEABDAFF8877.title}"
+			title: "{ftbquests.chapter.blood_magic.quest54.title}"
 			x: 0.0d
 			y: 3.0d
 		}
@@ -1879,47 +1995,47 @@
 				"7AA3DEABDAFF8877"
 			]
 			description: [
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description1}"
+				"{ftbquests.chapter.blood_magic.quest55.description1}"
 				""
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description2}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description3}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description4}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description5}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description6}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description7}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description8}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description9}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description10}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description11}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description12}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description13}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description14}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description15}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description16}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description17}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description18}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description19}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description20}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description21}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description22}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description23}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description24}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description25}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description26}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description27}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description28}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description29}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description30}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description31}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description32}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description33}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description34}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description35}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description36}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description37}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description38}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description39}"
-				"{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.description40}"
+				"{ftbquests.chapter.blood_magic.quest55.description2}"
+				"{ftbquests.chapter.blood_magic.quest55.description3}"
+				"{ftbquests.chapter.blood_magic.quest55.description4}"
+				"{ftbquests.chapter.blood_magic.quest55.description5}"
+				"{ftbquests.chapter.blood_magic.quest55.description6}"
+				"{ftbquests.chapter.blood_magic.quest55.description7}"
+				"{ftbquests.chapter.blood_magic.quest55.description8}"
+				"{ftbquests.chapter.blood_magic.quest55.description9}"
+				"{ftbquests.chapter.blood_magic.quest55.description10}"
+				"{ftbquests.chapter.blood_magic.quest55.description11}"
+				"{ftbquests.chapter.blood_magic.quest55.description12}"
+				"{ftbquests.chapter.blood_magic.quest55.description13}"
+				"{ftbquests.chapter.blood_magic.quest55.description14}"
+				"{ftbquests.chapter.blood_magic.quest55.description15}"
+				"{ftbquests.chapter.blood_magic.quest55.description16}"
+				"{ftbquests.chapter.blood_magic.quest55.description17}"
+				"{ftbquests.chapter.blood_magic.quest55.description18}"
+				"{ftbquests.chapter.blood_magic.quest55.description19}"
+				"{ftbquests.chapter.blood_magic.quest55.description20}"
+				"{ftbquests.chapter.blood_magic.quest55.description21}"
+				"{ftbquests.chapter.blood_magic.quest55.description22}"
+				"{ftbquests.chapter.blood_magic.quest55.description23}"
+				"{ftbquests.chapter.blood_magic.quest55.description24}"
+				"{ftbquests.chapter.blood_magic.quest55.description25}"
+				"{ftbquests.chapter.blood_magic.quest55.description26}"
+				"{ftbquests.chapter.blood_magic.quest55.description27}"
+				"{ftbquests.chapter.blood_magic.quest55.description28}"
+				"{ftbquests.chapter.blood_magic.quest55.description29}"
+				"{ftbquests.chapter.blood_magic.quest55.description30}"
+				"{ftbquests.chapter.blood_magic.quest55.description31}"
+				"{ftbquests.chapter.blood_magic.quest55.description32}"
+				"{ftbquests.chapter.blood_magic.quest55.description33}"
+				"{ftbquests.chapter.blood_magic.quest55.description34}"
+				"{ftbquests.chapter.blood_magic.quest55.description35}"
+				"{ftbquests.chapter.blood_magic.quest55.description36}"
+				"{ftbquests.chapter.blood_magic.quest55.description37}"
+				"{ftbquests.chapter.blood_magic.quest55.description38}"
+				"{ftbquests.chapter.blood_magic.quest55.description39}"
+				"{ftbquests.chapter.blood_magic.quest55.description40}"
 			]
 			id: "7AEE495FBEC4FF13"
 			min_width: 350
@@ -1972,44 +2088,44 @@
 				}
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.blood_magic.quest7AEE495FBEC4FF13.title}"
+			title: "{ftbquests.chapter.blood_magic.quest55.title}"
 			x: 0.0d
 			y: 7.0d
 		}
 		{
 			dependencies: ["7AA3DEABDAFF8877"]
 			description: [
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description1}"
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description2}"
+				"{ftbquests.chapter.blood_magic.quest56.description1}"
+				"{ftbquests.chapter.blood_magic.quest56.description2}"
 				""
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description3}"
+				"{ftbquests.chapter.blood_magic.quest56.description3}"
 				""
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description4}"
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description5}"
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description6}"
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description7}"
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description8}"
+				"{ftbquests.chapter.blood_magic.quest56.description4}"
+				"{ftbquests.chapter.blood_magic.quest56.description5}"
+				"{ftbquests.chapter.blood_magic.quest56.description6}"
+				"{ftbquests.chapter.blood_magic.quest56.description7}"
+				"{ftbquests.chapter.blood_magic.quest56.description8}"
 				""
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description9}"
+				"{ftbquests.chapter.blood_magic.quest56.description9}"
 				""
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description10}"
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description11}"
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description12}"
+				"{ftbquests.chapter.blood_magic.quest56.description10}"
+				"{ftbquests.chapter.blood_magic.quest56.description11}"
+				"{ftbquests.chapter.blood_magic.quest56.description12}"
 				""
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description13}"
+				"{ftbquests.chapter.blood_magic.quest56.description13}"
 				""
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description14}"
+				"{ftbquests.chapter.blood_magic.quest56.description14}"
 				""
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description15}"
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description16}"
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description17}"
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description18}"
+				"{ftbquests.chapter.blood_magic.quest56.description15}"
+				"{ftbquests.chapter.blood_magic.quest56.description16}"
+				"{ftbquests.chapter.blood_magic.quest56.description17}"
+				"{ftbquests.chapter.blood_magic.quest56.description18}"
 				""
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description19}"
+				"{ftbquests.chapter.blood_magic.quest56.description19}"
 				""
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description20}"
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description21}"
-				"{ftbquests.chapter.blood_magic.quest16277DB0453E241C.description22}"
+				"{ftbquests.chapter.blood_magic.quest56.description20}"
+				"{ftbquests.chapter.blood_magic.quest56.description21}"
+				"{ftbquests.chapter.blood_magic.quest56.description22}"
 			]
 			icon_scale: 1.2d
 			id: "16277DB0453E241C"
@@ -2018,81 +2134,81 @@
 			size: 1.5d
 			tasks: [{
 				id: "1C161B19F9FC886D"
-				title: "{ftbquests.chapter.blood_magic.quest16277DB0453E241C.task.2023834880931825773.title}"
+				title: "{ftbquests.chapter.blood_magic.quest56.task_2023834880931825773.title}"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.blood_magic.quest16277DB0453E241C.title}"
+			title: "{ftbquests.chapter.blood_magic.quest56.title}"
 			x: 1.5d
 			y: 3.0d
 		}
 		{
 			dependencies: ["7AEE495FBEC4FF13"]
 			description: [
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description1}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description2}"
+				"{ftbquests.chapter.blood_magic.quest57.description1}"
+				"{ftbquests.chapter.blood_magic.quest57.description2}"
 				""
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description3}"
+				"{ftbquests.chapter.blood_magic.quest57.description3}"
 				""
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description4}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description5}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description6}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description7}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description8}"
+				"{ftbquests.chapter.blood_magic.quest57.description4}"
+				"{ftbquests.chapter.blood_magic.quest57.description5}"
+				"{ftbquests.chapter.blood_magic.quest57.description6}"
+				"{ftbquests.chapter.blood_magic.quest57.description7}"
+				"{ftbquests.chapter.blood_magic.quest57.description8}"
 				""
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description9}"
+				"{ftbquests.chapter.blood_magic.quest57.description9}"
 				""
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description10}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description11}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description12}"
+				"{ftbquests.chapter.blood_magic.quest57.description10}"
+				"{ftbquests.chapter.blood_magic.quest57.description11}"
+				"{ftbquests.chapter.blood_magic.quest57.description12}"
 				""
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description13}"
+				"{ftbquests.chapter.blood_magic.quest57.description13}"
 				""
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description14}"
+				"{ftbquests.chapter.blood_magic.quest57.description14}"
 				""
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description15}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description16}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description17}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description18}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description19}"
+				"{ftbquests.chapter.blood_magic.quest57.description15}"
+				"{ftbquests.chapter.blood_magic.quest57.description16}"
+				"{ftbquests.chapter.blood_magic.quest57.description17}"
+				"{ftbquests.chapter.blood_magic.quest57.description18}"
+				"{ftbquests.chapter.blood_magic.quest57.description19}"
 				""
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description20}"
+				"{ftbquests.chapter.blood_magic.quest57.description20}"
 				""
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description21}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description22}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description23}"
+				"{ftbquests.chapter.blood_magic.quest57.description21}"
+				"{ftbquests.chapter.blood_magic.quest57.description22}"
+				"{ftbquests.chapter.blood_magic.quest57.description23}"
 				""
 				""
 				""
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description24}"
+				"{ftbquests.chapter.blood_magic.quest57.description24}"
 				"{@pagebreak}"
 				""
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description25}"
+				"{ftbquests.chapter.blood_magic.quest57.description25}"
 				""
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description26}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description27}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description28}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description29}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description30}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description31}"
+				"{ftbquests.chapter.blood_magic.quest57.description26}"
+				"{ftbquests.chapter.blood_magic.quest57.description27}"
+				"{ftbquests.chapter.blood_magic.quest57.description28}"
+				"{ftbquests.chapter.blood_magic.quest57.description29}"
+				"{ftbquests.chapter.blood_magic.quest57.description30}"
+				"{ftbquests.chapter.blood_magic.quest57.description31}"
 				""
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description32}"
+				"{ftbquests.chapter.blood_magic.quest57.description32}"
 				""
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description33}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description34}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description35}"
+				"{ftbquests.chapter.blood_magic.quest57.description33}"
+				"{ftbquests.chapter.blood_magic.quest57.description34}"
+				"{ftbquests.chapter.blood_magic.quest57.description35}"
 				""
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description36}"
+				"{ftbquests.chapter.blood_magic.quest57.description36}"
 				""
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description37}"
+				"{ftbquests.chapter.blood_magic.quest57.description37}"
 				""
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description38}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description39}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description40}"
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description41}"
+				"{ftbquests.chapter.blood_magic.quest57.description38}"
+				"{ftbquests.chapter.blood_magic.quest57.description39}"
+				"{ftbquests.chapter.blood_magic.quest57.description40}"
+				"{ftbquests.chapter.blood_magic.quest57.description41}"
 				""
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description42}"
+				"{ftbquests.chapter.blood_magic.quest57.description42}"
 				""
-				"{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.description43}"
+				"{ftbquests.chapter.blood_magic.quest57.description43}"
 			]
 			icon_scale: 1.2d
 			id: "3E288B4D778E75E7"
@@ -2101,23 +2217,23 @@
 			size: 1.5d
 			tasks: [{
 				id: "2CEC2981EAA96912"
-				title: "{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.task.3237007870137035026.title}"
+				title: "{ftbquests.chapter.blood_magic.quest57.task_3237007870137035026.title}"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.blood_magic.quest3E288B4D778E75E7.title}"
+			title: "{ftbquests.chapter.blood_magic.quest57.title}"
 			x: 1.5d
 			y: 7.0d
 		}
 		{
 			dependencies: ["22899D5B9A1D407E"]
-			description: ["{ftbquests.chapter.blood_magic.quest568475B8F2C7DDEB.description1}"]
+			description: ["{ftbquests.chapter.blood_magic.quest58.description1}"]
 			id: "568475B8F2C7DDEB"
 			tasks: [{
 				id: "4A9FB5D25D1505EE"
-				title: "{ftbquests.chapter.blood_magic.quest568475B8F2C7DDEB.task.5377216395213080046.title}"
+				title: "{ftbquests.chapter.blood_magic.quest58.task_5377216395213080046.title}"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.blood_magic.quest568475B8F2C7DDEB.title}"
+			title: "{ftbquests.chapter.blood_magic.quest58.title}"
 			x: -8.0d
 			y: -1.0d
 		}
@@ -2133,10 +2249,10 @@
 				disable_toast: true
 				elapsedTime: 1L
 				id: "7DCE1838020C8A78"
-				title: "{ftbquests.chapter.blood_magic.quest7D58AFC63E8AC33C.task.9065209728774998648.title}"
+				title: "{ftbquests.chapter.blood_magic.quest59.task_9065209728774998648.title}"
 				type: "questsadditions:time"
 			}]
-			title: "{ftbquests.chapter.blood_magic.quest7D58AFC63E8AC33C.title}"
+			title: "{ftbquests.chapter.blood_magic.quest59.title}"
 			x: -4.5d
 			y: 6.5d
 		}
@@ -2152,10 +2268,10 @@
 				disable_toast: true
 				elapsedTime: 1L
 				id: "1928AECBC133ED07"
-				title: "{ftbquests.chapter.blood_magic.quest4D44F2B0C8347DBC.task.1812891040159624455.title}"
+				title: "{ftbquests.chapter.blood_magic.quest60.task_1812891040159624455.title}"
 				type: "questsadditions:time"
 			}]
-			title: "{ftbquests.chapter.blood_magic.quest4D44F2B0C8347DBC.title}"
+			title: "{ftbquests.chapter.blood_magic.quest60.title}"
 			x: -8.0d
 			y: 6.5d
 		}
@@ -2170,10 +2286,10 @@
 			tasks: [{
 				elapsedTime: 1L
 				id: "538D437AE092DF4E"
-				title: "{ftbquests.chapter.blood_magic.quest420BD72B57A688CF.task.6020542471897014094.title}"
+				title: "{ftbquests.chapter.blood_magic.quest61.task_6020542471897014094.title}"
 				type: "questsadditions:time"
 			}]
-			title: "{ftbquests.chapter.blood_magic.quest420BD72B57A688CF.title}"
+			title: "{ftbquests.chapter.blood_magic.quest61.title}"
 			x: -4.0d
 			y: 0.0d
 		}
@@ -2182,10 +2298,10 @@
 			id: "4541205BD493984A"
 			tasks: [{
 				id: "6DA79271F8D7CFFC"
-				title: "{ftbquests.chapter.blood_magic.quest4541205BD493984A.task.7901445089448677372.title}"
+				title: "{ftbquests.chapter.blood_magic.quest62.task_7901445089448677372.title}"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.blood_magic.quest4541205BD493984A.title}"
+			title: "{ftbquests.chapter.blood_magic.quest62.title}"
 			x: -9.0d
 			y: -4.0d
 		}

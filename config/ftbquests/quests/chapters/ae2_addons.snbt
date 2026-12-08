@@ -55,13 +55,29 @@
 		{
 			dependencies: ["32317607D34C7CA5"]
 			description: [
+				"{ftbquests.chapter.ae2_addons.quest1.description1}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest1.description2}"
+				"{ftbquests.chapter.ae2_addons.quest1.description3}"
+				"{ftbquests.chapter.ae2_addons.quest1.description4}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest1.description5}"
+				"{ftbquests.chapter.ae2_addons.quest1.description6}"
+				"{ftbquests.chapter.ae2_addons.quest1.description7}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest1.description8}"
+				"{ftbquests.chapter.ae2_addons.quest1.description9}"
+				"{ftbquests.chapter.ae2_addons.quest1.description10}"
+				"{ftbquests.chapter.ae2_addons.quest1.description11}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest1.description12}"
+				"{ftbquests.chapter.ae2_addons.quest1.description13}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest1.description14}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest1.description15}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest1.description16}"
 			]
 			icon: "advanced_ae:quantum_core"
 			id: "0B737B8EE54BAB03"
@@ -95,7 +111,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.ae2_addons.questB737B8EE54BAB03.task.2630393248492061494.title}"
+					title: "{ftbquests.chapter.ae2_addons.quest1.task_2630393248492061494.title}"
 					type: "item"
 				}
 				{
@@ -119,12 +135,17 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.ae2_addons.questB737B8EE54BAB03.title}"
+			title: "{ftbquests.chapter.ae2_addons.quest1.title}"
 			x: 3.5d
 			y: -2.0d
 		}
 		{
-			description: [""]
+			description: [
+				"{ftbquests.chapter.ae2_addons.quest2.description1}"
+				"{ftbquests.chapter.ae2_addons.quest2.description2}"
+				""
+				"{ftbquests.chapter.ae2_addons.quest2.description3}"
+			]
 			id: "3E7BA0C70B5569D4"
 			optional: true
 			rewards: [{
@@ -137,23 +158,48 @@
 				id: "6D9F7615BA3221F1"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.ae2_addons.quest3E7BA0C70B5569D4.title}"
+			title: "{ftbquests.chapter.ae2_addons.quest2.title}"
 			x: -1.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["6AC49CA40C6B2AC5"]
 			description: [
+				"{ftbquests.chapter.ae2_addons.quest3.description1}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest3.description2}"
+				"{ftbquests.chapter.ae2_addons.quest3.description3}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest3.description4}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest3.description5}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest3.description6}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest3.description7}"
+				"{ftbquests.chapter.ae2_addons.quest3.description8}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest3.description9}"
+				"{ftbquests.chapter.ae2_addons.quest3.description10}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest3.description11}"
+				"{ftbquests.chapter.ae2_addons.quest3.description12}"
+				"{ftbquests.chapter.ae2_addons.quest3.description13}"
+				"{ftbquests.chapter.ae2_addons.quest3.description14}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest3.description15}"
+				"{ftbquests.chapter.ae2_addons.quest3.description16}"
+				"{ftbquests.chapter.ae2_addons.quest3.description17}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest3.description18}"
+				"{ftbquests.chapter.ae2_addons.quest3.description19}"
+				"{ftbquests.chapter.ae2_addons.quest3.description20}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest3.description21}"
+				"{ftbquests.chapter.ae2_addons.quest3.description22}"
+				"{ftbquests.chapter.ae2_addons.quest3.description23}"
+				"{ftbquests.chapter.ae2_addons.quest3.description24}"
+				"{ftbquests.chapter.ae2_addons.quest3.description25}"
 			]
 			id: "5750DF0292AEB823"
 			min_width: 400
@@ -186,7 +232,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.ae2_addons.quest5750DF0292AEB823.task.1718240042708409118.title}"
+					title: "{ftbquests.chapter.ae2_addons.quest3.task_1718240042708409118.title}"
 					type: "item"
 				}
 				{
@@ -207,7 +253,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.ae2_addons.quest5750DF0292AEB823.task.2592019656041699917.title}"
+					title: "{ftbquests.chapter.ae2_addons.quest3.task_2592019656041699917.title}"
 					type: "item"
 				}
 				{
@@ -228,7 +274,7 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.ae2_addons.quest5750DF0292AEB823.task.1764460315655432273.title}"
+					title: "{ftbquests.chapter.ae2_addons.quest3.task_1764460315655432273.title}"
 					type: "item"
 				}
 				{
@@ -249,11 +295,11 @@
 							]
 						}
 					}
-					title: "{ftbquests.chapter.ae2_addons.quest5750DF0292AEB823.task.6247401884921276602.title}"
+					title: "{ftbquests.chapter.ae2_addons.quest3.task_6247401884921276602.title}"
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.ae2_addons.quest5750DF0292AEB823.title}"
+			title: "{ftbquests.chapter.ae2_addons.quest3.title}"
 			x: -1.5d
 			y: -2.0d
 		}
@@ -263,11 +309,18 @@
 				"6AC49CA40C6B2AC5"
 			]
 			description: [
+				"{ftbquests.chapter.ae2_addons.quest4.description1}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest4.description2}"
+				"{ftbquests.chapter.ae2_addons.quest4.description3}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest4.description4}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest4.description5}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest4.description6}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest4.description7}"
 			]
 			id: "0EB492FCD3747F13"
 			rewards: [{
@@ -280,7 +333,7 @@
 				item: "extendedae_plus:assembler_matrix_upload_core"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.ae2_addons.questEB492FCD3747F13.title}"
+			title: "{ftbquests.chapter.ae2_addons.quest4.title}"
 			x: -2.5d
 			y: -2.0d
 		}
@@ -303,7 +356,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "37719F8BBF5C1945"
-				title: "{ftbquests.chapter.ae2_addons.quest188E19A8DFF4F494.task.3995149767014095173.title}"
+				title: "{ftbquests.chapter.ae2_addons.quest6.task_3995149767014095173.title}"
 				type: "checkmark"
 			}]
 			x: -5.0d
@@ -311,6 +364,7 @@
 		}
 		{
 			dependencies: ["3E7BA0C70B5569D4"]
+			description: ["{ftbquests.chapter.ae2_addons.quest7.description1}"]
 			icon: "insaneae2addons:super_singularity"
 			id: "37C1E9E74F83826F"
 			rewards: [{
@@ -321,7 +375,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "0FFCA7FFEB122AE9"
-				title: "{ftbquests.chapter.ae2_addons.quest37C1E9E74F83826F.task.1151980322302339817.title}"
+				title: "{ftbquests.chapter.ae2_addons.quest7.task_1151980322302339817.title}"
 				type: "checkmark"
 			}]
 			x: -5.0d
@@ -330,8 +384,24 @@
 		{
 			dependencies: ["3E7BA0C70B5569D4"]
 			description: [
+				"{ftbquests.chapter.ae2_addons.quest8.description1}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest8.description2}"
+				"{ftbquests.chapter.ae2_addons.quest8.description3}"
+				"{ftbquests.chapter.ae2_addons.quest8.description4}"
+				"{ftbquests.chapter.ae2_addons.quest8.description5}"
+				"{ftbquests.chapter.ae2_addons.quest8.description6}"
+				"{ftbquests.chapter.ae2_addons.quest8.description7}"
+				"{ftbquests.chapter.ae2_addons.quest8.description8}"
+				"{ftbquests.chapter.ae2_addons.quest8.description9}"
+				"{ftbquests.chapter.ae2_addons.quest8.description10}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest8.description11}"
+				"{ftbquests.chapter.ae2_addons.quest8.description12}"
+				"{ftbquests.chapter.ae2_addons.quest8.description13}"
+				"{ftbquests.chapter.ae2_addons.quest8.description14}"
+				"{ftbquests.chapter.ae2_addons.quest8.description15}"
+				"{ftbquests.chapter.ae2_addons.quest8.description16}"
 			]
 			hide_dependent_lines: true
 			icon: "expatternprovider:assembler_matrix_frame"
@@ -339,22 +409,23 @@
 			size: 2.0d
 			tasks: [{
 				id: "181A82700BAF08C5"
-				title: "{ftbquests.chapter.ae2_addons.quest6AC49CA40C6B2AC5.task.1736844024048715973.title}"
+				title: "{ftbquests.chapter.ae2_addons.quest8.task_1736844024048715973.title}"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.ae2_addons.quest6AC49CA40C6B2AC5.title}"
+			title: "{ftbquests.chapter.ae2_addons.quest8.title}"
 			x: -1.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["3E7BA0C70B5569D4"]
+			description: ["{ftbquests.chapter.ae2_addons.quest9.description1}"]
 			hide_dependent_lines: true
 			icon: "advanced_ae:quantum_alloy"
 			id: "32317607D34C7CA5"
 			size: 2.0d
 			tasks: [{
 				id: "2A5DE0CA82F5C03F"
-				title: "{ftbquests.chapter.ae2_addons.quest32317607D34C7CA5.task.3052843282812223551.title}"
+				title: "{ftbquests.chapter.ae2_addons.quest9.task_3052843282812223551.title}"
 				type: "checkmark"
 			}]
 			x: 3.0d
@@ -363,21 +434,30 @@
 		{
 			dependencies: ["3E7BA0C70B5569D4"]
 			description: [
+				"{ftbquests.chapter.ae2_addons.quest10.description1}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest10.description2}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest10.description3}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest10.description4}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest10.description5}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest10.description6}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest10.description7}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest10.description8}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest10.description9}"
 			]
 			icon: "neoecoae:energized_crystal"
 			id: "2A8BE548681A5CD5"
 			size: 2.0d
 			tasks: [{
 				id: "4ABC918EFB8B409D"
-				title: "{ftbquests.chapter.ae2_addons.quest2A8BE548681A5CD5.task.5385339297719861405.title}"
+				title: "{ftbquests.chapter.ae2_addons.quest10.task_5385339297719861405.title}"
 				type: "checkmark"
 			}]
 			x: 3.0d
@@ -390,7 +470,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "3C074690BB134F29"
-				title: "{ftbquests.chapter.ae2_addons.quest35693ED4BCB29DFA.task.4325503554540490537.title}"
+				title: "{ftbquests.chapter.ae2_addons.quest11.task_4325503554540490537.title}"
 				type: "checkmark"
 			}]
 			x: 3.0d
@@ -407,7 +487,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "60C27F4744C9DAB8"
-				title: "{ftbquests.chapter.ae2_addons.quest709EEC95F59AF7C1.task.6972275117196434104.title}"
+				title: "{ftbquests.chapter.ae2_addons.quest12.task_6972275117196434104.title}"
 				type: "checkmark"
 			}]
 			x: -5.0d
@@ -415,7 +495,11 @@
 		}
 		{
 			dependencies: ["6AC49CA40C6B2AC5"]
-			description: [""]
+			description: [
+				"{ftbquests.chapter.ae2_addons.quest13.description1}"
+				""
+				"{ftbquests.chapter.ae2_addons.quest13.description2}"
+			]
 			id: "7F9EFE01915D6BB4"
 			tasks: [{
 				id: "1E75BA9826CD4C96"
@@ -557,7 +641,7 @@
 						]
 					}
 				}
-				title: "{ftbquests.chapter.ae2_addons.quest7F9EFE01915D6BB4.task.2194865556061768854.title}"
+				title: "{ftbquests.chapter.ae2_addons.quest13.task_2194865556061768854.title}"
 				type: "item"
 			}]
 			x: -0.5d
@@ -565,7 +649,11 @@
 		}
 		{
 			dependencies: ["6AC49CA40C6B2AC5"]
-			description: [""]
+			description: [
+				"{ftbquests.chapter.ae2_addons.quest14.description1}"
+				""
+				"{ftbquests.chapter.ae2_addons.quest14.description2}"
+			]
 			id: "25531495682B5C7C"
 			tasks: [
 				{
@@ -579,13 +667,17 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.ae2_addons.quest25531495682B5C7C.title}"
+			title: "{ftbquests.chapter.ae2_addons.quest14.title}"
 			x: 0.5d
 			y: -2.0d
 		}
 		{
 			dependencies: ["6AC49CA40C6B2AC5"]
-			description: [""]
+			description: [
+				"{ftbquests.chapter.ae2_addons.quest15.description1}"
+				""
+				"{ftbquests.chapter.ae2_addons.quest15.description2}"
+			]
 			id: "72DFA70BEBBA7A13"
 			tasks: [{
 				id: "735344A88B0970C2"
@@ -597,7 +689,12 @@
 		}
 		{
 			dependencies: ["6AC49CA40C6B2AC5"]
-			description: [""]
+			description: [
+				"{ftbquests.chapter.ae2_addons.quest16.description1}"
+				"{ftbquests.chapter.ae2_addons.quest16.description2}"
+				""
+				"{ftbquests.chapter.ae2_addons.quest16.description3}"
+			]
 			id: "6EFF07C8B2647AC4"
 			tasks: [
 				{
@@ -616,7 +713,11 @@
 		}
 		{
 			dependencies: ["6AC49CA40C6B2AC5"]
-			description: [""]
+			description: [
+				"{ftbquests.chapter.ae2_addons.quest17.description1}"
+				""
+				"{ftbquests.chapter.ae2_addons.quest17.description2}"
+			]
 			id: "5D3C1D51D721CD9A"
 			tasks: [{
 				id: "721C2BD363A61046"
@@ -628,7 +729,11 @@
 		}
 		{
 			dependencies: ["6AC49CA40C6B2AC5"]
-			description: [""]
+			description: [
+				"{ftbquests.chapter.ae2_addons.quest18.description1}"
+				""
+				"{ftbquests.chapter.ae2_addons.quest18.description2}"
+			]
 			id: "14AA0A797643E635"
 			tasks: [{
 				id: "3C53DF93B1A8D4B9"
@@ -641,8 +746,11 @@
 		{
 			dependencies: ["6AC49CA40C6B2AC5"]
 			description: [
+				"{ftbquests.chapter.ae2_addons.quest19.description1}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest19.description2}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest19.description3}"
 			]
 			id: "45EFBBB707F48607"
 			tasks: [{
@@ -656,8 +764,11 @@
 		{
 			dependencies: ["6AC49CA40C6B2AC5"]
 			description: [
+				"{ftbquests.chapter.ae2_addons.quest20.description1}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest20.description2}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest20.description3}"
 			]
 			id: "7C1E0996C1FF18C1"
 			tasks: [{
@@ -671,9 +782,13 @@
 		{
 			dependencies: ["6AC49CA40C6B2AC5"]
 			description: [
+				"{ftbquests.chapter.ae2_addons.quest21.description1}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest21.description2}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest21.description3}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest21.description4}"
 			]
 			id: "2E3C4ECC926E9FE1"
 			tasks: [{
@@ -687,8 +802,11 @@
 		{
 			dependencies: ["6AC49CA40C6B2AC5"]
 			description: [
+				"{ftbquests.chapter.ae2_addons.quest22.description1}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest22.description2}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest22.description3}"
 			]
 			id: "61770BE75E7C81D9"
 			tasks: [{
@@ -702,9 +820,13 @@
 		{
 			dependencies: ["6AC49CA40C6B2AC5"]
 			description: [
+				"{ftbquests.chapter.ae2_addons.quest23.description1}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest23.description2}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest23.description3}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest23.description4}"
 			]
 			id: "6ABCE5A68448E852"
 			tasks: [{
@@ -737,7 +859,7 @@
 						]
 					}
 				}
-				title: "{ftbquests.chapter.ae2_addons.quest6ABCE5A68448E852.task.4008985993716004940.title}"
+				title: "{ftbquests.chapter.ae2_addons.quest23.task_4008985993716004940.title}"
 				type: "item"
 			}]
 			x: -3.5d
@@ -859,18 +981,44 @@
 		{
 			dependencies: ["3E7BA0C70B5569D4"]
 			description: [
+				"{ftbquests.chapter.ae2_addons.quest32.description1}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest32.description2}"
+				"{ftbquests.chapter.ae2_addons.quest32.description3}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest32.description4}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest32.description5}"
+				"{ftbquests.chapter.ae2_addons.quest32.description6}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest32.description7}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest32.description8}"
+				"{ftbquests.chapter.ae2_addons.quest32.description9}"
+				"{ftbquests.chapter.ae2_addons.quest32.description10}"
+				"{ftbquests.chapter.ae2_addons.quest32.description11}"
+				"{ftbquests.chapter.ae2_addons.quest32.description12}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest32.description13}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest32.description14}"
+				"{ftbquests.chapter.ae2_addons.quest32.description15}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest32.description16}"
+				"{ftbquests.chapter.ae2_addons.quest32.description17}"
+				"{ftbquests.chapter.ae2_addons.quest32.description18}"
+				"{ftbquests.chapter.ae2_addons.quest32.description19}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest32.description20}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest32.description21}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest32.description22}"
+				"{ftbquests.chapter.ae2_addons.quest32.description23}"
+				"{ftbquests.chapter.ae2_addons.quest32.description24}"
+				"{ftbquests.chapter.ae2_addons.quest32.description25}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest32.description26}"
 			]
 			icon: "molecularmanipulator:molecular_center_controller"
 			id: "13A47F2EB18B8951"
@@ -878,7 +1026,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "7CB4DC0079B27013"
-				title: "{ftbquests.chapter.ae2_addons.quest13A47F2EB18B8951.task.8986049051110830099.title}"
+				title: "{ftbquests.chapter.ae2_addons.quest32.task_8986049051110830099.title}"
 				type: "checkmark"
 			}]
 			x: -1.0d
@@ -1021,15 +1169,34 @@
 		{
 			dependencies: ["63465F6B67C8633A"]
 			description: [
+				"{ftbquests.chapter.ae2_addons.quest39.description1}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest39.description2}"
+				"{ftbquests.chapter.ae2_addons.quest39.description3}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest39.description4}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest39.description5}"
+				"{ftbquests.chapter.ae2_addons.quest39.description6}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest39.description7}"
+				"{ftbquests.chapter.ae2_addons.quest39.description8}"
+				"{ftbquests.chapter.ae2_addons.quest39.description9}"
+				"{ftbquests.chapter.ae2_addons.quest39.description10}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest39.description11}"
+				"{ftbquests.chapter.ae2_addons.quest39.description12}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest39.description13}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest39.description14}"
+				"{ftbquests.chapter.ae2_addons.quest39.description15}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest39.description16}"
+				"{ftbquests.chapter.ae2_addons.quest39.description17}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest39.description18}"
+				"{ftbquests.chapter.ae2_addons.quest39.description19}"
 			]
 			id: "39466F9FC8385BA2"
 			min_width: 450
@@ -1044,16 +1211,43 @@
 		{
 			dependencies: ["63465F6B67C8633A"]
 			description: [
+				"{ftbquests.chapter.ae2_addons.quest40.description1}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest40.description2}"
+				"{ftbquests.chapter.ae2_addons.quest40.description3}"
+				"{ftbquests.chapter.ae2_addons.quest40.description4}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest40.description5}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest40.description6}"
+				"{ftbquests.chapter.ae2_addons.quest40.description7}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest40.description8}"
+				"{ftbquests.chapter.ae2_addons.quest40.description9}"
+				"{ftbquests.chapter.ae2_addons.quest40.description10}"
+				"{ftbquests.chapter.ae2_addons.quest40.description11}"
+				"{ftbquests.chapter.ae2_addons.quest40.description12}"
+				"{ftbquests.chapter.ae2_addons.quest40.description13}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest40.description14}"
+				"{ftbquests.chapter.ae2_addons.quest40.description15}"
+				"{ftbquests.chapter.ae2_addons.quest40.description16}"
 				"{@pagebreak}"
+				"{ftbquests.chapter.ae2_addons.quest40.description17}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest40.description18}"
+				"{ftbquests.chapter.ae2_addons.quest40.description19}"
+				"{ftbquests.chapter.ae2_addons.quest40.description20}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest40.description21}"
+				"{ftbquests.chapter.ae2_addons.quest40.description22}"
+				"{ftbquests.chapter.ae2_addons.quest40.description23}"
+				"{ftbquests.chapter.ae2_addons.quest40.description24}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest40.description25}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest40.description26}"
+				"{ftbquests.chapter.ae2_addons.quest40.description27}"
 				"{@pagebreak}"
 				""
 				""
@@ -1108,14 +1302,36 @@
 		{
 			dependencies: ["13A47F2EB18B8951"]
 			description: [
+				"{ftbquests.chapter.ae2_addons.quest41.description1}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest41.description2}"
+				"{ftbquests.chapter.ae2_addons.quest41.description3}"
+				"{ftbquests.chapter.ae2_addons.quest41.description4}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest41.description5}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest41.description6}"
+				"{ftbquests.chapter.ae2_addons.quest41.description7}"
+				"{ftbquests.chapter.ae2_addons.quest41.description8}"
+				"{ftbquests.chapter.ae2_addons.quest41.description9}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest41.description10}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest41.description11}"
+				"{ftbquests.chapter.ae2_addons.quest41.description12}"
+				"{ftbquests.chapter.ae2_addons.quest41.description13}"
+				"{ftbquests.chapter.ae2_addons.quest41.description14}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest41.description15}"
+				"{ftbquests.chapter.ae2_addons.quest41.description16}"
+				"{ftbquests.chapter.ae2_addons.quest41.description17}"
+				"{ftbquests.chapter.ae2_addons.quest41.description18}"
 				"{@pagebreak}"
+				"{ftbquests.chapter.ae2_addons.quest41.description19}"
 				""
+				"{ftbquests.chapter.ae2_addons.quest41.description20}"
+				"{ftbquests.chapter.ae2_addons.quest41.description21}"
+				"{ftbquests.chapter.ae2_addons.quest41.description22}"
 				""
 			]
 			id: "63465F6B67C8633A"

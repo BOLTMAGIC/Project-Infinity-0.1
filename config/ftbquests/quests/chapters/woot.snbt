@@ -27,6 +27,13 @@
 	quest_links: [ ]
 	quests: [
 		{
+			description: [
+				"{ftbquests.chapter.woot.quest1.description1}"
+				""
+				"{ftbquests.chapter.woot.quest1.description2}"
+				""
+				"{ftbquests.chapter.woot.quest1.description3}"
+			]
 			id: "47F7A992EB772464"
 			rewards: [
 				{
@@ -40,9 +47,10 @@
 					type: "item"
 				}
 			]
+			subtitle: "{ftbquests.chapter.woot.quest1.subtitle}"
 			tasks: [{
 				id: "033C41B1F247ED9B"
-				title: "Welcome to Woot"
+				title: "{ftbquests.chapter.woot.quest1.task_233133513246240155.title}"
 				type: "checkmark"
 			}]
 			x: -1.0d
@@ -50,12 +58,18 @@
 		}
 		{
 			dependencies: ["6D4E0799E6FFA709"]
+			description: [
+				"{ftbquests.chapter.woot.quest2.description1}"
+				""
+				"{ftbquests.chapter.woot.quest2.description2}"
+			]
 			id: "198B0683CEA92650"
 			rewards: [{
 				id: "127A6CA3D4D9D437"
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
+			subtitle: "{ftbquests.chapter.woot.quest2.subtitle}"
 			tasks: [
 				{
 					id: "32056A6892CB5C3E"
@@ -66,6 +80,7 @@
 							value: "forge:dyes/yellow"
 						}
 					}
+					title: "{ftbquests.chapter.woot.quest2.task_3604404074151894078.title}"
 					type: "item"
 				}
 				{
@@ -77,6 +92,7 @@
 							value: "forge:dyes/red"
 						}
 					}
+					title: "{ftbquests.chapter.woot.quest2.task_5230178948943198723.title}"
 					type: "item"
 				}
 				{
@@ -88,6 +104,7 @@
 							value: "forge:dyes/blue"
 						}
 					}
+					title: "{ftbquests.chapter.woot.quest2.task_6937668338404105054.title}"
 					type: "item"
 				}
 				{
@@ -99,9 +116,11 @@
 							value: "forge:dyes/white"
 						}
 					}
+					title: "{ftbquests.chapter.woot.quest2.task_5712805485730781511.title}"
 					type: "item"
 				}
 			]
+			title: "{ftbquests.chapter.woot.quest2.title}"
 			x: 5.0d
 			y: 1.0d
 		}
@@ -122,11 +141,18 @@
 					type: "item"
 				}
 			]
-			tasks: [{
-				id: "1D2C909481140C33"
-				item: "woot_revived:pure_dye_fluid_bucket"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "1D2C909481140C33"
+					item: "woot_revived:pure_dye_fluid_bucket"
+					type: "item"
+				}
+				{
+					id: "4348B570EC4C7DE6"
+					title: "{ftbquests.chapter.woot.quest3.task_4848324495469739494.title}"
+					type: "checkmark"
+				}
+			]
 			x: 6.0d
 			y: 1.0d
 		}
@@ -138,6 +164,7 @@
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
+			subtitle: "{ftbquests.chapter.woot.quest4.subtitle}"
 			tasks: [{
 				id: "5A18A96886F311B2"
 				item: "woot_revived:dye_liquifier"
@@ -164,13 +191,14 @@
 		}
 		{
 			dependencies: ["6275C512B72FCB89"]
-			description: ["{ftbquests.chapter.woot.quest624853F4A24DBF05.description1}"]
+			description: ["{ftbquests.chapter.woot.quest6.description1}"]
 			id: "624853F4A24DBF05"
 			rewards: [{
 				id: "7A77B46B35DD9A68"
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
+			subtitle: "{ftbquests.chapter.woot.quest6.subtitle}"
 			tasks: [
 				{
 					id: "384F600F7F7A76EC"
@@ -196,6 +224,11 @@
 				"5A157D0B9D1FC996"
 				"4B2E834139B72ACC"
 			]
+			description: [
+				"{ftbquests.chapter.woot.quest7.description1}"
+				""
+				"{ftbquests.chapter.woot.quest7.description2}"
+			]
 			id: "6A87587FE33ED621"
 			min_required_tasks: 1
 			rewards: [{
@@ -203,6 +236,7 @@
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
+			subtitle: "{ftbquests.chapter.woot.quest7.subtitle}"
 			tasks: [{
 				id: "08360B4CED20EA1A"
 				item: {
@@ -275,6 +309,7 @@
 				}
 				type: "item"
 			}]
+			title: "{ftbquests.chapter.woot.quest7.title}"
 			x: 7.0d
 			y: 1.0d
 		}
@@ -287,7 +322,7 @@
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
-			subtitle: "{ftbquests.chapter.woot.quest250A93D9CB798267.subtitle}"
+			subtitle: "{ftbquests.chapter.woot.quest8.subtitle}"
 			tasks: [{
 				id: "3CA2890DBD91726D"
 				item: "woot_revived:factory_base"
@@ -305,11 +340,11 @@
 				"202218039D3147F8"
 			]
 			description: [
-				"{ftbquests.chapter.woot.quest42CBFE605060FF20.description1}"
+				"{ftbquests.chapter.woot.quest9.description1}"
 				""
-				"{ftbquests.chapter.woot.quest42CBFE605060FF20.description2}"
+				"{ftbquests.chapter.woot.quest9.description2}"
 				""
-				"{ftbquests.chapter.woot.quest42CBFE605060FF20.description3}"
+				"{ftbquests.chapter.woot.quest9.description3}"
 			]
 			icon: "woot_revived:copper_cell"
 			id: "42CBFE605060FF20"
@@ -366,11 +401,17 @@
 					type: "item"
 				}
 			]
+			title: "{ftbquests.chapter.woot.quest9.title}"
 			x: 9.0d
 			y: -0.5d
 		}
 		{
 			dependencies: ["7346253B0663AAC6"]
+			description: [
+				"{ftbquests.chapter.woot.quest10.description1}"
+				""
+				"{ftbquests.chapter.woot.quest10.description2}"
+			]
 			id: "148DE7A379D310AE"
 			rewards: [
 				{
@@ -393,6 +434,7 @@
 					type: "item"
 				}
 			]
+			subtitle: "{ftbquests.chapter.woot.quest10.subtitle}"
 			tasks: [{
 				id: "323889FCBDCFB896"
 				item: {
@@ -432,6 +474,17 @@
 		}
 		{
 			dependencies: ["148DE7A379D310AE"]
+			description: [
+				"{ftbquests.chapter.woot.quest12.description1}"
+				""
+				""
+				"{ftbquests.chapter.woot.quest12.description2}"
+				""
+				"{ftbquests.chapter.woot.quest12.description3}"
+				""
+				"{ftbquests.chapter.woot.quest12.description4}"
+				"{ftbquests.chapter.woot.quest12.description5}"
+			]
 			id: "202218039D3147F8"
 			rewards: [{
 				id: "5C70214AAFE69B48"
@@ -482,6 +535,11 @@
 		}
 		{
 			dependencies: ["56E50500670FDCAB"]
+			description: [
+				"{ftbquests.chapter.woot.quest14.description1}"
+				""
+				"{ftbquests.chapter.woot.quest14.description2}"
+			]
 			icon: "woot_revived:vitality_fuel_fluid_bucket"
 			id: "0FF053D2FF21C2F8"
 			min_required_tasks: 1
@@ -490,11 +548,19 @@
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
-			tasks: [{
-				id: "4EFE82DD6685E77F"
-				item: "woot_revived:vitality_fuel_fluid_bucket"
-				type: "item"
-			}]
+			subtitle: "{ftbquests.chapter.woot.quest14.subtitle}"
+			tasks: [
+				{
+					id: "4EFE82DD6685E77F"
+					item: "woot_revived:vitality_fuel_fluid_bucket"
+					type: "item"
+				}
+				{
+					id: "1DB8B172E6F65A09"
+					title: "{ftbquests.chapter.woot.quest14.task_2141656729873963529.title}"
+					type: "checkmark"
+				}
+			]
 			x: 7.0d
 			y: -3.5d
 		}
@@ -508,11 +574,18 @@
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
-			tasks: [{
-				id: "030EB6BC93B02E85"
-				item: "woot_revived:mob_tears_fluid_bucket"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "030EB6BC93B02E85"
+					item: "woot_revived:mob_tears_fluid_bucket"
+					type: "item"
+				}
+				{
+					id: "16848ADBCA7DC041"
+					title: "{ftbquests.chapter.woot.quest15.task_1622574442359930945.title}"
+					type: "checkmark"
+				}
+			]
 			x: 5.5d
 			y: -3.5d
 		}
@@ -1105,6 +1178,7 @@
 				"42CBFE605060FF20"
 				"0D10194315F6BCC7"
 			]
+			description: ["{ftbquests.chapter.woot.quest52.description1}"]
 			icon: "woot_revived:iron_cell"
 			id: "33F7680769B9FD4E"
 			rewards: [{
@@ -1144,6 +1218,7 @@
 					type: "item"
 				}
 			]
+			title: "{ftbquests.chapter.woot.quest52.title}"
 			x: 9.0d
 			y: 4.0d
 		}
@@ -1179,6 +1254,7 @@
 					type: "item"
 				}
 			]
+			title: "{ftbquests.chapter.woot.quest53.title}"
 			x: 9.0d
 			y: 6.0d
 		}
@@ -1214,6 +1290,7 @@
 					type: "item"
 				}
 			]
+			title: "{ftbquests.chapter.woot.quest54.title}"
 			x: 9.0d
 			y: 8.0d
 		}
@@ -1249,6 +1326,7 @@
 					type: "item"
 				}
 			]
+			title: "{ftbquests.chapter.woot.quest55.title}"
 			x: 9.0d
 			y: 10.0d
 		}
@@ -1260,6 +1338,7 @@
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
+			subtitle: "{ftbquests.chapter.woot.quest56.subtitle}"
 			tasks: [
 				{
 					id: "5E8019B16678BFBD"
@@ -1274,17 +1353,18 @@
 					type: "item"
 				}
 			]
+			title: "{ftbquests.chapter.woot.quest56.title}"
 			x: 0.0d
 			y: -0.5d
 		}
 		{
 			dependencies: ["624853F4A24DBF05"]
 			description: [
-				"{ftbquests.chapter.woot.quest39284D579D009F83.description1}"
+				"{ftbquests.chapter.woot.quest57.description1}"
 				""
-				"{ftbquests.chapter.woot.quest39284D579D009F83.description2}"
+				"{ftbquests.chapter.woot.quest57.description2}"
 				""
-				"{ftbquests.chapter.woot.quest39284D579D009F83.description3}"
+				"{ftbquests.chapter.woot.quest57.description3}"
 			]
 			id: "39284D579D009F83"
 			rewards: [{
@@ -1333,11 +1413,18 @@
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
-			tasks: [{
-				id: "103DE6F03EA7DFE8"
-				item: "woot_revived:enchanted_fluid_bucket"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "103DE6F03EA7DFE8"
+					item: "woot_revived:enchanted_fluid_bucket"
+					type: "item"
+				}
+				{
+					id: "4DDAA6D586F40DA0"
+					title: "{ftbquests.chapter.woot.quest59.task_5609979721865760160.title}"
+					type: "checkmark"
+				}
+			]
 			x: 5.5d
 			y: -2.0d
 		}
@@ -1381,6 +1468,13 @@
 		}
 		{
 			dependencies: ["624853F4A24DBF05"]
+			description: [
+				"{ftbquests.chapter.woot.quest62.description1}"
+				"{ftbquests.chapter.woot.quest62.description2}"
+				"{ftbquests.chapter.woot.quest62.description3}"
+				"{ftbquests.chapter.woot.quest62.description4}"
+				"{ftbquests.chapter.woot.quest62.description5}"
+			]
 			id: "72E5B2325AD23667"
 			optional: true
 			rewards: [{
@@ -1388,39 +1482,20 @@
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
+			subtitle: "{ftbquests.chapter.woot.quest62.subtitle}"
 			tasks: [{
-				id: "29FBF5FF6E56E4CE"
+				id: "2FE760AD83DD273F"
 				item: {
 					Count: 1
-					id: "itemfilters:or"
+					id: "itemfilters:id_regex"
 					tag: {
-						items: [
-							{
-								Count: 1b
-								id: "woot_revived:copper_magmator"
-							}
-							{
-								Count: 1b
-								id: "woot_revived:iron_magmator"
-							}
-							{
-								Count: 1b
-								id: "woot_revived:gold_magmator"
-							}
-							{
-								Count: 1b
-								id: "woot_revived:diamond_magmator"
-							}
-							{
-								Count: 1b
-								id: "woot_revived:netherite_magmator"
-							}
-						]
+						value: ".*magmator$"
 					}
 				}
-				title: "Magmator"
+				title: "{ftbquests.chapter.woot.quest62.task_3451833937760692031.title}"
 				type: "item"
 			}]
+			title: "{ftbquests.chapter.woot.quest62.title}"
 			x: 1.0d
 			y: -2.0d
 		}
@@ -1460,6 +1535,7 @@
 		}
 		{
 			dependencies: ["5651019672601E3C"]
+			description: ["{ftbquests.chapter.woot.quest65.description1}"]
 			hide_dependency_lines: true
 			id: "405320B5E5B9B6AC"
 			rewards: [{
@@ -1483,6 +1559,7 @@
 		}
 		{
 			dependencies: ["5651019672601E3C"]
+			description: ["{ftbquests.chapter.woot.quest66.description1}"]
 			hide_dependency_lines: true
 			id: "02A81F7521B32AA3"
 			rewards: [{
@@ -1497,6 +1574,22 @@
 			}]
 			x: 3.0d
 			y: 4.0d
+		}
+		{
+			description: [
+				"We know descriptions are broken, will be fixed next update, don't have enough time until 0.0.53.0."
+				""
+				"Please don't report it, thanks !"
+			]
+			id: "6A5D75423A7C3083"
+			size: 2.0d
+			tasks: [{
+				id: "7E84E8CA3F42D399"
+				title: "Yes we know"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: -0.5d
 		}
 	]
 	title: "{ftbquests.chapter.woot.title}"

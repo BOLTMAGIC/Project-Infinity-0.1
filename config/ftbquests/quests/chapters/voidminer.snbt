@@ -180,17 +180,43 @@
 	quests: [
 		{
 			description: [
+				"{ftbquests.chapter.voidminer.quest1.description1}"
 				""
+				"{ftbquests.chapter.voidminer.quest1.description2}"
+				"{ftbquests.chapter.voidminer.quest1.description3}"
 				""
+				"{ftbquests.chapter.voidminer.quest1.description4}"
 				""
+				"{ftbquests.chapter.voidminer.quest1.description5}"
+				"{ftbquests.chapter.voidminer.quest1.description6}"
+				"{ftbquests.chapter.voidminer.quest1.description7}"
+				"{ftbquests.chapter.voidminer.quest1.description8}"
 				""
+				"{ftbquests.chapter.voidminer.quest1.description9}"
+				"{ftbquests.chapter.voidminer.quest1.description10}"
 				""
+				"{ftbquests.chapter.voidminer.quest1.description11}"
 				""
+				"{ftbquests.chapter.voidminer.quest1.description12}"
+				"{ftbquests.chapter.voidminer.quest1.description13}"
+				"{ftbquests.chapter.voidminer.quest1.description14}"
+				"{ftbquests.chapter.voidminer.quest1.description15}"
 				""
+				"{ftbquests.chapter.voidminer.quest1.description16}"
+				"{ftbquests.chapter.voidminer.quest1.description17}"
 				"{@pagebreak}"
+				"{ftbquests.chapter.voidminer.quest1.description18}"
 				""
+				"{ftbquests.chapter.voidminer.quest1.description19}"
+				"{ftbquests.chapter.voidminer.quest1.description20}"
 				""
+				"{ftbquests.chapter.voidminer.quest1.description21}"
+				"{ftbquests.chapter.voidminer.quest1.description22}"
+				"{ftbquests.chapter.voidminer.quest1.description23}"
 				""
+				"{ftbquests.chapter.voidminer.quest1.description24}"
+				"{ftbquests.chapter.voidminer.quest1.description25}"
+				"{ftbquests.chapter.voidminer.quest1.description26}"
 			]
 			hide_dependent_lines: true
 			id: "10650AD3F8696D4C"
@@ -204,32 +230,33 @@
 			size: 2.0d
 			tasks: [{
 				id: "25FADFE2900B9911"
-				title: "{ftbquests.chapter.voidminer.quest10650AD3F8696D4C.task.2736745887753279761.title}"
+				title: "{ftbquests.chapter.voidminer.quest1.task_2736745887753279761.title}"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest10650AD3F8696D4C.title}"
+			title: "{ftbquests.chapter.voidminer.quest1.title}"
 			x: -10.7d
 			y: -8.56496598639454d
 		}
 		{
 			dependencies: ["613DA71A509DC39C"]
 			description: [
+				"{ftbquests.chapter.voidminer.quest2.description1}"
 				""
-				"{ftbquests.chapter.voidminer.quest6A5C0FD659ACF33A.description1}"
+				"{ftbquests.chapter.voidminer.quest2.description2}"
 				""
-				"{ftbquests.chapter.voidminer.quest6A5C0FD659ACF33A.description2}"
+				"{ftbquests.chapter.voidminer.quest2.description3}"
 				""
-				"{ftbquests.chapter.voidminer.quest6A5C0FD659ACF33A.description3}"
+				"{ftbquests.chapter.voidminer.quest2.description4}"
 				""
-				"{ftbquests.chapter.voidminer.quest6A5C0FD659ACF33A.description4}"
+				"{ftbquests.chapter.voidminer.quest2.description5}"
 				""
-				"{ftbquests.chapter.voidminer.quest6A5C0FD659ACF33A.description5}"
-				"{ftbquests.chapter.voidminer.quest6A5C0FD659ACF33A.description6}"
+				"{ftbquests.chapter.voidminer.quest2.description6}"
+				"{ftbquests.chapter.voidminer.quest2.description7}"
 				""
-				"{ftbquests.chapter.voidminer.quest6A5C0FD659ACF33A.description7}"
-				"{ftbquests.chapter.voidminer.quest6A5C0FD659ACF33A.description8}"
-				"{ftbquests.chapter.voidminer.quest6A5C0FD659ACF33A.description9}"
-				"{ftbquests.chapter.voidminer.quest6A5C0FD659ACF33A.description10}"
+				"{ftbquests.chapter.voidminer.quest2.description8}"
+				"{ftbquests.chapter.voidminer.quest2.description9}"
+				"{ftbquests.chapter.voidminer.quest2.description10}"
+				"{ftbquests.chapter.voidminer.quest2.description11}"
 			]
 			icon: "voidminers:rubetine_miner"
 			id: "6A5C0FD659ACF33A"
@@ -257,7 +284,7 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.voidminer.quest6A5C0FD659ACF33A.title}"
+			title: "{ftbquests.chapter.voidminer.quest2.title}"
 			x: -8.5d
 			y: -4.5d
 		}
@@ -267,7 +294,7 @@
 				"4A1B83D6B3D68FA8"
 				"24CC64ABC1D2FADE"
 			]
-			description: ["{ftbquests.chapter.voidminer.quest613DA71A509DC39C.description1}"]
+			description: ["{ftbquests.chapter.voidminer.quest3.description1}"]
 			id: "613DA71A509DC39C"
 			tasks: [{
 				count: 100L
@@ -332,15 +359,15 @@
 		{
 			dependencies: ["6A5C0FD659ACF33A"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest4447B5220839E9E6.description1}"
-				"{ftbquests.chapter.voidminer.quest4447B5220839E9E6.description2}"
+				"{ftbquests.chapter.voidminer.quest7.description1}"
+				"{ftbquests.chapter.voidminer.quest7.description2}"
 				""
-				"{ftbquests.chapter.voidminer.quest4447B5220839E9E6.description3}"
-				"{ftbquests.chapter.voidminer.quest4447B5220839E9E6.description4}"
-				"{ftbquests.chapter.voidminer.quest4447B5220839E9E6.description5}"
-				"{ftbquests.chapter.voidminer.quest4447B5220839E9E6.description6}"
+				"{ftbquests.chapter.voidminer.quest7.description3}"
+				"{ftbquests.chapter.voidminer.quest7.description4}"
+				"{ftbquests.chapter.voidminer.quest7.description5}"
+				"{ftbquests.chapter.voidminer.quest7.description6}"
 				""
-				"{ftbquests.chapter.voidminer.quest4447B5220839E9E6.description7}"
+				"{ftbquests.chapter.voidminer.quest7.description7}"
 			]
 			icon: "voidminers:aurantium_miner"
 			id: "4447B5220839E9E6"
@@ -374,27 +401,27 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.voidminer.quest4447B5220839E9E6.title}"
+			title: "{ftbquests.chapter.voidminer.quest7.title}"
 			x: -8.5d
 			y: -3.5d
 		}
 		{
 			dependencies: ["4447B5220839E9E6"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest192B8110318C3955.description1}"
-				"{ftbquests.chapter.voidminer.quest192B8110318C3955.description2}"
+				"{ftbquests.chapter.voidminer.quest8.description1}"
+				"{ftbquests.chapter.voidminer.quest8.description2}"
 				""
-				"{ftbquests.chapter.voidminer.quest192B8110318C3955.description3}"
-				"{ftbquests.chapter.voidminer.quest192B8110318C3955.description4}"
-				"{ftbquests.chapter.voidminer.quest192B8110318C3955.description5}"
-				"{ftbquests.chapter.voidminer.quest192B8110318C3955.description6}"
+				"{ftbquests.chapter.voidminer.quest8.description3}"
+				"{ftbquests.chapter.voidminer.quest8.description4}"
+				"{ftbquests.chapter.voidminer.quest8.description5}"
+				"{ftbquests.chapter.voidminer.quest8.description6}"
 				""
-				"{ftbquests.chapter.voidminer.quest192B8110318C3955.description7}"
+				"{ftbquests.chapter.voidminer.quest8.description7}"
 				""
-				"{ftbquests.chapter.voidminer.quest192B8110318C3955.description8}"
-				"{ftbquests.chapter.voidminer.quest192B8110318C3955.description9}"
-				"{ftbquests.chapter.voidminer.quest192B8110318C3955.description10}"
-				"{ftbquests.chapter.voidminer.quest192B8110318C3955.description11}"
+				"{ftbquests.chapter.voidminer.quest8.description8}"
+				"{ftbquests.chapter.voidminer.quest8.description9}"
+				"{ftbquests.chapter.voidminer.quest8.description10}"
+				"{ftbquests.chapter.voidminer.quest8.description11}"
 			]
 			icon: "voidminers:citrinetine_miner"
 			id: "192B8110318C3955"
@@ -428,27 +455,27 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.voidminer.quest192B8110318C3955.title}"
+			title: "{ftbquests.chapter.voidminer.quest8.title}"
 			x: -8.5d
 			y: -2.5d
 		}
 		{
 			dependencies: ["192B8110318C3955"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest6B9BB75EDF5BD254.description1}"
-				"{ftbquests.chapter.voidminer.quest6B9BB75EDF5BD254.description2}"
-				"{ftbquests.chapter.voidminer.quest6B9BB75EDF5BD254.description3}"
-				"{ftbquests.chapter.voidminer.quest6B9BB75EDF5BD254.description4}"
-				"{ftbquests.chapter.voidminer.quest6B9BB75EDF5BD254.description5}"
-				"{ftbquests.chapter.voidminer.quest6B9BB75EDF5BD254.description6}"
-				"{ftbquests.chapter.voidminer.quest6B9BB75EDF5BD254.description7}"
+				"{ftbquests.chapter.voidminer.quest9.description1}"
+				"{ftbquests.chapter.voidminer.quest9.description2}"
+				"{ftbquests.chapter.voidminer.quest9.description3}"
+				"{ftbquests.chapter.voidminer.quest9.description4}"
+				"{ftbquests.chapter.voidminer.quest9.description5}"
+				"{ftbquests.chapter.voidminer.quest9.description6}"
+				"{ftbquests.chapter.voidminer.quest9.description7}"
 				""
-				"{ftbquests.chapter.voidminer.quest6B9BB75EDF5BD254.description8}"
+				"{ftbquests.chapter.voidminer.quest9.description8}"
 				""
-				"{ftbquests.chapter.voidminer.quest6B9BB75EDF5BD254.description9}"
-				"{ftbquests.chapter.voidminer.quest6B9BB75EDF5BD254.description10}"
-				"{ftbquests.chapter.voidminer.quest6B9BB75EDF5BD254.description11}"
-				"{ftbquests.chapter.voidminer.quest6B9BB75EDF5BD254.description12}"
+				"{ftbquests.chapter.voidminer.quest9.description9}"
+				"{ftbquests.chapter.voidminer.quest9.description10}"
+				"{ftbquests.chapter.voidminer.quest9.description11}"
+				"{ftbquests.chapter.voidminer.quest9.description12}"
 			]
 			icon: "voidminers:verdium_miner"
 			id: "6B9BB75EDF5BD254"
@@ -482,27 +509,27 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.voidminer.quest6B9BB75EDF5BD254.title}"
+			title: "{ftbquests.chapter.voidminer.quest9.title}"
 			x: -8.5d
 			y: -1.5d
 		}
 		{
 			dependencies: ["6B9BB75EDF5BD254"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest19E0BEAB98B9F41E.description1}"
-				"{ftbquests.chapter.voidminer.quest19E0BEAB98B9F41E.description2}"
+				"{ftbquests.chapter.voidminer.quest10.description1}"
+				"{ftbquests.chapter.voidminer.quest10.description2}"
 				""
-				"{ftbquests.chapter.voidminer.quest19E0BEAB98B9F41E.description3}"
-				"{ftbquests.chapter.voidminer.quest19E0BEAB98B9F41E.description4}"
-				"{ftbquests.chapter.voidminer.quest19E0BEAB98B9F41E.description5}"
-				"{ftbquests.chapter.voidminer.quest19E0BEAB98B9F41E.description6}"
-				"{ftbquests.chapter.voidminer.quest19E0BEAB98B9F41E.description7}"
-				"{ftbquests.chapter.voidminer.quest19E0BEAB98B9F41E.description8}"
-				"{ftbquests.chapter.voidminer.quest19E0BEAB98B9F41E.description9}"
-				"{ftbquests.chapter.voidminer.quest19E0BEAB98B9F41E.description10}"
-				"{ftbquests.chapter.voidminer.quest19E0BEAB98B9F41E.description11}"
-				"{ftbquests.chapter.voidminer.quest19E0BEAB98B9F41E.description12}"
-				"{ftbquests.chapter.voidminer.quest19E0BEAB98B9F41E.description13}"
+				"{ftbquests.chapter.voidminer.quest10.description3}"
+				"{ftbquests.chapter.voidminer.quest10.description4}"
+				"{ftbquests.chapter.voidminer.quest10.description5}"
+				"{ftbquests.chapter.voidminer.quest10.description6}"
+				"{ftbquests.chapter.voidminer.quest10.description7}"
+				"{ftbquests.chapter.voidminer.quest10.description8}"
+				"{ftbquests.chapter.voidminer.quest10.description9}"
+				"{ftbquests.chapter.voidminer.quest10.description10}"
+				"{ftbquests.chapter.voidminer.quest10.description11}"
+				"{ftbquests.chapter.voidminer.quest10.description12}"
+				"{ftbquests.chapter.voidminer.quest10.description13}"
 			]
 			icon: "voidminers:azurine_miner"
 			id: "19E0BEAB98B9F41E"
@@ -536,33 +563,33 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.voidminer.quest19E0BEAB98B9F41E.title}"
+			title: "{ftbquests.chapter.voidminer.quest10.title}"
 			x: -8.5d
 			y: -0.5d
 		}
 		{
 			dependencies: ["19E0BEAB98B9F41E"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest42A2799543E39385.description1}"
-				"{ftbquests.chapter.voidminer.quest42A2799543E39385.description2}"
+				"{ftbquests.chapter.voidminer.quest11.description1}"
+				"{ftbquests.chapter.voidminer.quest11.description2}"
 				""
-				"{ftbquests.chapter.voidminer.quest42A2799543E39385.description3}"
-				"{ftbquests.chapter.voidminer.quest42A2799543E39385.description4}"
-				"{ftbquests.chapter.voidminer.quest42A2799543E39385.description5}"
-				"{ftbquests.chapter.voidminer.quest42A2799543E39385.description6}"
+				"{ftbquests.chapter.voidminer.quest11.description3}"
+				"{ftbquests.chapter.voidminer.quest11.description4}"
+				"{ftbquests.chapter.voidminer.quest11.description5}"
+				"{ftbquests.chapter.voidminer.quest11.description6}"
 				""
-				"{ftbquests.chapter.voidminer.quest42A2799543E39385.description7}"
+				"{ftbquests.chapter.voidminer.quest11.description7}"
 				""
-				"{ftbquests.chapter.voidminer.quest42A2799543E39385.description8}"
-				"{ftbquests.chapter.voidminer.quest42A2799543E39385.description9}"
-				"{ftbquests.chapter.voidminer.quest42A2799543E39385.description10}"
-				"{ftbquests.chapter.voidminer.quest42A2799543E39385.description11}"
-				"{ftbquests.chapter.voidminer.quest42A2799543E39385.description12}"
-				"{ftbquests.chapter.voidminer.quest42A2799543E39385.description13}"
-				"{ftbquests.chapter.voidminer.quest42A2799543E39385.description14}"
-				"{ftbquests.chapter.voidminer.quest42A2799543E39385.description15}"
-				"{ftbquests.chapter.voidminer.quest42A2799543E39385.description16}"
-				"{ftbquests.chapter.voidminer.quest42A2799543E39385.description17}"
+				"{ftbquests.chapter.voidminer.quest11.description8}"
+				"{ftbquests.chapter.voidminer.quest11.description9}"
+				"{ftbquests.chapter.voidminer.quest11.description10}"
+				"{ftbquests.chapter.voidminer.quest11.description11}"
+				"{ftbquests.chapter.voidminer.quest11.description12}"
+				"{ftbquests.chapter.voidminer.quest11.description13}"
+				"{ftbquests.chapter.voidminer.quest11.description14}"
+				"{ftbquests.chapter.voidminer.quest11.description15}"
+				"{ftbquests.chapter.voidminer.quest11.description16}"
+				"{ftbquests.chapter.voidminer.quest11.description17}"
 			]
 			icon: "voidminers:caerium_miner"
 			id: "42A2799543E39385"
@@ -596,36 +623,36 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.voidminer.quest42A2799543E39385.title}"
+			title: "{ftbquests.chapter.voidminer.quest11.title}"
 			x: -8.5d
 			y: 0.5d
 		}
 		{
 			dependencies: ["42A2799543E39385"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.description1}"
-				"{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.description2}"
+				"{ftbquests.chapter.voidminer.quest12.description1}"
+				"{ftbquests.chapter.voidminer.quest12.description2}"
 				""
-				"{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.description3}"
-				"{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.description4}"
-				"{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.description5}"
-				"{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.description6}"
-				"{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.description7}"
-				"{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.description8}"
-				"{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.description9}"
-				"{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.description10}"
-				"{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.description11}"
+				"{ftbquests.chapter.voidminer.quest12.description3}"
+				"{ftbquests.chapter.voidminer.quest12.description4}"
+				"{ftbquests.chapter.voidminer.quest12.description5}"
+				"{ftbquests.chapter.voidminer.quest12.description6}"
+				"{ftbquests.chapter.voidminer.quest12.description7}"
+				"{ftbquests.chapter.voidminer.quest12.description8}"
+				"{ftbquests.chapter.voidminer.quest12.description9}"
+				"{ftbquests.chapter.voidminer.quest12.description10}"
+				"{ftbquests.chapter.voidminer.quest12.description11}"
 				""
-				"{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.description12}"
-				"{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.description13}"
-				"{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.description14}"
-				"{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.description15}"
-				"{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.description16}"
-				"{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.description17}"
-				"{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.description18}"
-				"{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.description19}"
-				"{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.description20}"
-				"{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.description21}"
+				"{ftbquests.chapter.voidminer.quest12.description12}"
+				"{ftbquests.chapter.voidminer.quest12.description13}"
+				"{ftbquests.chapter.voidminer.quest12.description14}"
+				"{ftbquests.chapter.voidminer.quest12.description15}"
+				"{ftbquests.chapter.voidminer.quest12.description16}"
+				"{ftbquests.chapter.voidminer.quest12.description17}"
+				"{ftbquests.chapter.voidminer.quest12.description18}"
+				"{ftbquests.chapter.voidminer.quest12.description19}"
+				"{ftbquests.chapter.voidminer.quest12.description20}"
+				"{ftbquests.chapter.voidminer.quest12.description21}"
 			]
 			icon: "voidminers:amethystine_miner"
 			id: "304EEA2DC9E23142"
@@ -659,35 +686,35 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.voidminer.quest304EEA2DC9E23142.title}"
+			title: "{ftbquests.chapter.voidminer.quest12.title}"
 			x: -8.5d
 			y: 1.5d
 		}
 		{
 			dependencies: ["304EEA2DC9E23142"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest2AA3081EC2F565CC.description1}"
-				"{ftbquests.chapter.voidminer.quest2AA3081EC2F565CC.description2}"
+				"{ftbquests.chapter.voidminer.quest13.description1}"
+				"{ftbquests.chapter.voidminer.quest13.description2}"
 				""
-				"{ftbquests.chapter.voidminer.quest2AA3081EC2F565CC.description3}"
-				"{ftbquests.chapter.voidminer.quest2AA3081EC2F565CC.description4}"
-				"{ftbquests.chapter.voidminer.quest2AA3081EC2F565CC.description5}"
-				"{ftbquests.chapter.voidminer.quest2AA3081EC2F565CC.description6}"
-				"{ftbquests.chapter.voidminer.quest2AA3081EC2F565CC.description7}"
-				"{ftbquests.chapter.voidminer.quest2AA3081EC2F565CC.description8}"
-				"{ftbquests.chapter.voidminer.quest2AA3081EC2F565CC.description9}"
-				"{ftbquests.chapter.voidminer.quest2AA3081EC2F565CC.description10}"
+				"{ftbquests.chapter.voidminer.quest13.description3}"
+				"{ftbquests.chapter.voidminer.quest13.description4}"
+				"{ftbquests.chapter.voidminer.quest13.description5}"
+				"{ftbquests.chapter.voidminer.quest13.description6}"
+				"{ftbquests.chapter.voidminer.quest13.description7}"
+				"{ftbquests.chapter.voidminer.quest13.description8}"
+				"{ftbquests.chapter.voidminer.quest13.description9}"
+				"{ftbquests.chapter.voidminer.quest13.description10}"
 				""
-				"{ftbquests.chapter.voidminer.quest2AA3081EC2F565CC.description11}"
-				"{ftbquests.chapter.voidminer.quest2AA3081EC2F565CC.description12}"
-				"{ftbquests.chapter.voidminer.quest2AA3081EC2F565CC.description13}"
-				"{ftbquests.chapter.voidminer.quest2AA3081EC2F565CC.description14}"
-				"{ftbquests.chapter.voidminer.quest2AA3081EC2F565CC.description15}"
-				"{ftbquests.chapter.voidminer.quest2AA3081EC2F565CC.description16}"
-				"{ftbquests.chapter.voidminer.quest2AA3081EC2F565CC.description17}"
-				"{ftbquests.chapter.voidminer.quest2AA3081EC2F565CC.description18}"
-				"{ftbquests.chapter.voidminer.quest2AA3081EC2F565CC.description19}"
-				"{ftbquests.chapter.voidminer.quest2AA3081EC2F565CC.description20}"
+				"{ftbquests.chapter.voidminer.quest13.description11}"
+				"{ftbquests.chapter.voidminer.quest13.description12}"
+				"{ftbquests.chapter.voidminer.quest13.description13}"
+				"{ftbquests.chapter.voidminer.quest13.description14}"
+				"{ftbquests.chapter.voidminer.quest13.description15}"
+				"{ftbquests.chapter.voidminer.quest13.description16}"
+				"{ftbquests.chapter.voidminer.quest13.description17}"
+				"{ftbquests.chapter.voidminer.quest13.description18}"
+				"{ftbquests.chapter.voidminer.quest13.description19}"
+				"{ftbquests.chapter.voidminer.quest13.description20}"
 			]
 			icon: "voidminers:rosarium_miner"
 			id: "2AA3081EC2F565CC"
@@ -723,19 +750,32 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.voidminer.quest2AA3081EC2F565CC.title}"
+			title: "{ftbquests.chapter.voidminer.quest13.title}"
 			x: -8.55d
 			y: 3.0d
 		}
 		{
 			dependencies: ["4447B5220839E9E6"]
 			description: [
+				"{ftbquests.chapter.voidminer.quest14.description1}"
 				""
+				"{ftbquests.chapter.voidminer.quest14.description2}"
+				"{ftbquests.chapter.voidminer.quest14.description3}"
 				""
+				"{ftbquests.chapter.voidminer.quest14.description4}"
+				"{ftbquests.chapter.voidminer.quest14.description5}"
 				""
+				"{ftbquests.chapter.voidminer.quest14.description6}"
+				"{ftbquests.chapter.voidminer.quest14.description7}"
+				"{ftbquests.chapter.voidminer.quest14.description8}"
 				""
+				"{ftbquests.chapter.voidminer.quest14.description9}"
 				""
+				"{ftbquests.chapter.voidminer.quest14.description10}"
 				""
+				"{ftbquests.chapter.voidminer.quest14.description11}"
+				"{ftbquests.chapter.voidminer.quest14.description12}"
+				"{ftbquests.chapter.voidminer.quest14.description13}"
 			]
 			id: "7A53D218AE346717"
 			min_width: 300
@@ -748,7 +788,7 @@
 				id: "323BFA1B7512E1A5"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest7A53D218AE346717.title}"
+			title: "{ftbquests.chapter.voidminer.quest14.title}"
 			x: -9.5d
 			y: -3.5d
 		}
@@ -758,7 +798,7 @@
 				"4A1B83D6B3D68FA8"
 				"24CC64ABC1D2FADE"
 			]
-			description: ["{ftbquests.chapter.voidminer.quest6FF80530D4F0FD81.description1}"]
+			description: ["{ftbquests.chapter.voidminer.quest15.description1}"]
 			id: "6FF80530D4F0FD81"
 			rewards: [{
 				id: "576F9BA3F7EF3A6F"
@@ -777,15 +817,15 @@
 		{
 			dependencies: ["6FF80530D4F0FD81"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest6E34E7248F1B7E27.description1}"
-				"{ftbquests.chapter.voidminer.quest6E34E7248F1B7E27.description2}"
-				"{ftbquests.chapter.voidminer.quest6E34E7248F1B7E27.description3}"
-				"{ftbquests.chapter.voidminer.quest6E34E7248F1B7E27.description4}"
-				"{ftbquests.chapter.voidminer.quest6E34E7248F1B7E27.description5}"
-				"{ftbquests.chapter.voidminer.quest6E34E7248F1B7E27.description6}"
+				"{ftbquests.chapter.voidminer.quest16.description1}"
+				"{ftbquests.chapter.voidminer.quest16.description2}"
+				"{ftbquests.chapter.voidminer.quest16.description3}"
+				"{ftbquests.chapter.voidminer.quest16.description4}"
+				"{ftbquests.chapter.voidminer.quest16.description5}"
+				"{ftbquests.chapter.voidminer.quest16.description6}"
 				""
 				""
-				"{ftbquests.chapter.voidminer.quest6E34E7248F1B7E27.description7}"
+				"{ftbquests.chapter.voidminer.quest16.description7}"
 			]
 			id: "6E34E7248F1B7E27"
 			rewards: [{
@@ -798,24 +838,24 @@
 				item: "voidminers:solar_rubetine_panel"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest6E34E7248F1B7E27.title}"
+			title: "{ftbquests.chapter.voidminer.quest16.title}"
 			x: -13.0d
 			y: -4.5d
 		}
 		{
 			dependencies: ["6E34E7248F1B7E27"]
 			description: [
-				"{ftbquests.chapter.voidminer.questBFF2A289A45C93.description1}"
+				"{ftbquests.chapter.voidminer.quest17.description1}"
 				""
-				"{ftbquests.chapter.voidminer.questBFF2A289A45C93.description2}"
-				"{ftbquests.chapter.voidminer.questBFF2A289A45C93.description3}"
-				"{ftbquests.chapter.voidminer.questBFF2A289A45C93.description4}"
-				"{ftbquests.chapter.voidminer.questBFF2A289A45C93.description5}"
-				"{ftbquests.chapter.voidminer.questBFF2A289A45C93.description6}"
-				"{ftbquests.chapter.voidminer.questBFF2A289A45C93.description7}"
-				"{ftbquests.chapter.voidminer.questBFF2A289A45C93.description8}"
-				"{ftbquests.chapter.voidminer.questBFF2A289A45C93.description9}"
-				"{ftbquests.chapter.voidminer.questBFF2A289A45C93.description10}"
+				"{ftbquests.chapter.voidminer.quest17.description2}"
+				"{ftbquests.chapter.voidminer.quest17.description3}"
+				"{ftbquests.chapter.voidminer.quest17.description4}"
+				"{ftbquests.chapter.voidminer.quest17.description5}"
+				"{ftbquests.chapter.voidminer.quest17.description6}"
+				"{ftbquests.chapter.voidminer.quest17.description7}"
+				"{ftbquests.chapter.voidminer.quest17.description8}"
+				"{ftbquests.chapter.voidminer.quest17.description9}"
+				"{ftbquests.chapter.voidminer.quest17.description10}"
 			]
 			id: "00BFF2A289A45C93"
 			rewards: [{
@@ -828,24 +868,24 @@
 				item: "voidminers:solar_aurantium_panel"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.questBFF2A289A45C93.title}"
+			title: "{ftbquests.chapter.voidminer.quest17.title}"
 			x: -13.0d
 			y: -3.5d
 		}
 		{
 			dependencies: ["00BFF2A289A45C93"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest7A90741510A28F4B.description1}"
-				"{ftbquests.chapter.voidminer.quest7A90741510A28F4B.description2}"
-				"{ftbquests.chapter.voidminer.quest7A90741510A28F4B.description3}"
-				"{ftbquests.chapter.voidminer.quest7A90741510A28F4B.description4}"
-				"{ftbquests.chapter.voidminer.quest7A90741510A28F4B.description5}"
-				"{ftbquests.chapter.voidminer.quest7A90741510A28F4B.description6}"
-				"{ftbquests.chapter.voidminer.quest7A90741510A28F4B.description7}"
+				"{ftbquests.chapter.voidminer.quest18.description1}"
+				"{ftbquests.chapter.voidminer.quest18.description2}"
+				"{ftbquests.chapter.voidminer.quest18.description3}"
+				"{ftbquests.chapter.voidminer.quest18.description4}"
+				"{ftbquests.chapter.voidminer.quest18.description5}"
+				"{ftbquests.chapter.voidminer.quest18.description6}"
+				"{ftbquests.chapter.voidminer.quest18.description7}"
 				""
-				"{ftbquests.chapter.voidminer.quest7A90741510A28F4B.description8}"
-				"{ftbquests.chapter.voidminer.quest7A90741510A28F4B.description9}"
-				"{ftbquests.chapter.voidminer.quest7A90741510A28F4B.description10}"
+				"{ftbquests.chapter.voidminer.quest18.description8}"
+				"{ftbquests.chapter.voidminer.quest18.description9}"
+				"{ftbquests.chapter.voidminer.quest18.description10}"
 			]
 			id: "7A90741510A28F4B"
 			rewards: [{
@@ -858,24 +898,24 @@
 				item: "voidminers:solar_citrinetine_panel"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest7A90741510A28F4B.title}"
+			title: "{ftbquests.chapter.voidminer.quest18.title}"
 			x: -13.0d
 			y: -2.5d
 		}
 		{
 			dependencies: ["7A90741510A28F4B"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest1C9447B840223651.description1}"
-				"{ftbquests.chapter.voidminer.quest1C9447B840223651.description2}"
-				"{ftbquests.chapter.voidminer.quest1C9447B840223651.description3}"
-				"{ftbquests.chapter.voidminer.quest1C9447B840223651.description4}"
-				"{ftbquests.chapter.voidminer.quest1C9447B840223651.description5}"
-				"{ftbquests.chapter.voidminer.quest1C9447B840223651.description6}"
-				"{ftbquests.chapter.voidminer.quest1C9447B840223651.description7}"
-				"{ftbquests.chapter.voidminer.quest1C9447B840223651.description8}"
-				"{ftbquests.chapter.voidminer.quest1C9447B840223651.description9}"
-				"{ftbquests.chapter.voidminer.quest1C9447B840223651.description10}"
-				"{ftbquests.chapter.voidminer.quest1C9447B840223651.description11}"
+				"{ftbquests.chapter.voidminer.quest19.description1}"
+				"{ftbquests.chapter.voidminer.quest19.description2}"
+				"{ftbquests.chapter.voidminer.quest19.description3}"
+				"{ftbquests.chapter.voidminer.quest19.description4}"
+				"{ftbquests.chapter.voidminer.quest19.description5}"
+				"{ftbquests.chapter.voidminer.quest19.description6}"
+				"{ftbquests.chapter.voidminer.quest19.description7}"
+				"{ftbquests.chapter.voidminer.quest19.description8}"
+				"{ftbquests.chapter.voidminer.quest19.description9}"
+				"{ftbquests.chapter.voidminer.quest19.description10}"
+				"{ftbquests.chapter.voidminer.quest19.description11}"
 			]
 			id: "1C9447B840223651"
 			rewards: [{
@@ -888,24 +928,24 @@
 				item: "voidminers:solar_verdium_panel"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest1C9447B840223651.title}"
+			title: "{ftbquests.chapter.voidminer.quest19.title}"
 			x: -13.0d
 			y: -1.5d
 		}
 		{
 			dependencies: ["1C9447B840223651"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest60875F3B7C81315.description1}"
-				"{ftbquests.chapter.voidminer.quest60875F3B7C81315.description2}"
-				"{ftbquests.chapter.voidminer.quest60875F3B7C81315.description3}"
-				"{ftbquests.chapter.voidminer.quest60875F3B7C81315.description4}"
-				"{ftbquests.chapter.voidminer.quest60875F3B7C81315.description5}"
-				"{ftbquests.chapter.voidminer.quest60875F3B7C81315.description6}"
-				"{ftbquests.chapter.voidminer.quest60875F3B7C81315.description7}"
-				"{ftbquests.chapter.voidminer.quest60875F3B7C81315.description8}"
-				"{ftbquests.chapter.voidminer.quest60875F3B7C81315.description9}"
-				"{ftbquests.chapter.voidminer.quest60875F3B7C81315.description10}"
-				"{ftbquests.chapter.voidminer.quest60875F3B7C81315.description11}"
+				"{ftbquests.chapter.voidminer.quest20.description1}"
+				"{ftbquests.chapter.voidminer.quest20.description2}"
+				"{ftbquests.chapter.voidminer.quest20.description3}"
+				"{ftbquests.chapter.voidminer.quest20.description4}"
+				"{ftbquests.chapter.voidminer.quest20.description5}"
+				"{ftbquests.chapter.voidminer.quest20.description6}"
+				"{ftbquests.chapter.voidminer.quest20.description7}"
+				"{ftbquests.chapter.voidminer.quest20.description8}"
+				"{ftbquests.chapter.voidminer.quest20.description9}"
+				"{ftbquests.chapter.voidminer.quest20.description10}"
+				"{ftbquests.chapter.voidminer.quest20.description11}"
 			]
 			id: "060875F3B7C81315"
 			rewards: [{
@@ -918,24 +958,24 @@
 				item: "voidminers:solar_azurine_panel"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest60875F3B7C81315.title}"
+			title: "{ftbquests.chapter.voidminer.quest20.title}"
 			x: -13.0d
 			y: -0.5d
 		}
 		{
 			dependencies: ["060875F3B7C81315"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest39D243515A8CCB04.description1}"
-				"{ftbquests.chapter.voidminer.quest39D243515A8CCB04.description2}"
-				"{ftbquests.chapter.voidminer.quest39D243515A8CCB04.description3}"
-				"{ftbquests.chapter.voidminer.quest39D243515A8CCB04.description4}"
-				"{ftbquests.chapter.voidminer.quest39D243515A8CCB04.description5}"
-				"{ftbquests.chapter.voidminer.quest39D243515A8CCB04.description6}"
-				"{ftbquests.chapter.voidminer.quest39D243515A8CCB04.description7}"
-				"{ftbquests.chapter.voidminer.quest39D243515A8CCB04.description8}"
-				"{ftbquests.chapter.voidminer.quest39D243515A8CCB04.description9}"
-				"{ftbquests.chapter.voidminer.quest39D243515A8CCB04.description10}"
-				"{ftbquests.chapter.voidminer.quest39D243515A8CCB04.description11}"
+				"{ftbquests.chapter.voidminer.quest21.description1}"
+				"{ftbquests.chapter.voidminer.quest21.description2}"
+				"{ftbquests.chapter.voidminer.quest21.description3}"
+				"{ftbquests.chapter.voidminer.quest21.description4}"
+				"{ftbquests.chapter.voidminer.quest21.description5}"
+				"{ftbquests.chapter.voidminer.quest21.description6}"
+				"{ftbquests.chapter.voidminer.quest21.description7}"
+				"{ftbquests.chapter.voidminer.quest21.description8}"
+				"{ftbquests.chapter.voidminer.quest21.description9}"
+				"{ftbquests.chapter.voidminer.quest21.description10}"
+				"{ftbquests.chapter.voidminer.quest21.description11}"
 			]
 			id: "39D243515A8CCB04"
 			rewards: [{
@@ -948,28 +988,28 @@
 				item: "voidminers:solar_caerium_panel"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest39D243515A8CCB04.title}"
+			title: "{ftbquests.chapter.voidminer.quest21.title}"
 			x: -13.0d
 			y: 0.5d
 		}
 		{
 			dependencies: ["39D243515A8CCB04"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest3B023D3A72B6DB76.description1}"
-				"{ftbquests.chapter.voidminer.quest3B023D3A72B6DB76.description2}"
-				"{ftbquests.chapter.voidminer.quest3B023D3A72B6DB76.description3}"
-				"{ftbquests.chapter.voidminer.quest3B023D3A72B6DB76.description4}"
-				"{ftbquests.chapter.voidminer.quest3B023D3A72B6DB76.description5}"
-				"{ftbquests.chapter.voidminer.quest3B023D3A72B6DB76.description6}"
-				"{ftbquests.chapter.voidminer.quest3B023D3A72B6DB76.description7}"
-				"{ftbquests.chapter.voidminer.quest3B023D3A72B6DB76.description8}"
-				"{ftbquests.chapter.voidminer.quest3B023D3A72B6DB76.description9}"
-				"{ftbquests.chapter.voidminer.quest3B023D3A72B6DB76.description10}"
-				"{ftbquests.chapter.voidminer.quest3B023D3A72B6DB76.description11}"
+				"{ftbquests.chapter.voidminer.quest22.description1}"
+				"{ftbquests.chapter.voidminer.quest22.description2}"
+				"{ftbquests.chapter.voidminer.quest22.description3}"
+				"{ftbquests.chapter.voidminer.quest22.description4}"
+				"{ftbquests.chapter.voidminer.quest22.description5}"
+				"{ftbquests.chapter.voidminer.quest22.description6}"
+				"{ftbquests.chapter.voidminer.quest22.description7}"
+				"{ftbquests.chapter.voidminer.quest22.description8}"
+				"{ftbquests.chapter.voidminer.quest22.description9}"
+				"{ftbquests.chapter.voidminer.quest22.description10}"
+				"{ftbquests.chapter.voidminer.quest22.description11}"
 				""
-				"{ftbquests.chapter.voidminer.quest3B023D3A72B6DB76.description12}"
+				"{ftbquests.chapter.voidminer.quest22.description12}"
 				""
-				"{ftbquests.chapter.voidminer.quest3B023D3A72B6DB76.description13}"
+				"{ftbquests.chapter.voidminer.quest22.description13}"
 			]
 			id: "3B023D3A72B6DB76"
 			rewards: [{
@@ -982,30 +1022,30 @@
 				item: "voidminers:solar_amethystine_panel"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest3B023D3A72B6DB76.title}"
+			title: "{ftbquests.chapter.voidminer.quest22.title}"
 			x: -13.0d
 			y: 1.5d
 		}
 		{
 			dependencies: ["3B023D3A72B6DB76"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest224DA46DAC47E550.description1}"
+				"{ftbquests.chapter.voidminer.quest23.description1}"
 				""
-				"{ftbquests.chapter.voidminer.quest224DA46DAC47E550.description2}"
-				"{ftbquests.chapter.voidminer.quest224DA46DAC47E550.description3}"
-				"{ftbquests.chapter.voidminer.quest224DA46DAC47E550.description4}"
-				"{ftbquests.chapter.voidminer.quest224DA46DAC47E550.description5}"
-				"{ftbquests.chapter.voidminer.quest224DA46DAC47E550.description6}"
-				"{ftbquests.chapter.voidminer.quest224DA46DAC47E550.description7}"
-				"{ftbquests.chapter.voidminer.quest224DA46DAC47E550.description8}"
-				"{ftbquests.chapter.voidminer.quest224DA46DAC47E550.description9}"
-				"{ftbquests.chapter.voidminer.quest224DA46DAC47E550.description10}"
+				"{ftbquests.chapter.voidminer.quest23.description2}"
+				"{ftbquests.chapter.voidminer.quest23.description3}"
+				"{ftbquests.chapter.voidminer.quest23.description4}"
+				"{ftbquests.chapter.voidminer.quest23.description5}"
+				"{ftbquests.chapter.voidminer.quest23.description6}"
+				"{ftbquests.chapter.voidminer.quest23.description7}"
+				"{ftbquests.chapter.voidminer.quest23.description8}"
+				"{ftbquests.chapter.voidminer.quest23.description9}"
+				"{ftbquests.chapter.voidminer.quest23.description10}"
 				""
-				"{ftbquests.chapter.voidminer.quest224DA46DAC47E550.description11}"
+				"{ftbquests.chapter.voidminer.quest23.description11}"
 				""
-				"{ftbquests.chapter.voidminer.quest224DA46DAC47E550.description12}"
-				"{ftbquests.chapter.voidminer.quest224DA46DAC47E550.description13}"
-				"{ftbquests.chapter.voidminer.quest224DA46DAC47E550.description14}"
+				"{ftbquests.chapter.voidminer.quest23.description12}"
+				"{ftbquests.chapter.voidminer.quest23.description13}"
+				"{ftbquests.chapter.voidminer.quest23.description14}"
 			]
 			id: "224DA46DAC47E550"
 			rewards: [{
@@ -1019,28 +1059,28 @@
 				item: "voidminers:solar_rosarium_panel"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest224DA46DAC47E550.title}"
+			title: "{ftbquests.chapter.voidminer.quest23.title}"
 			x: -12.95d
 			y: 3.0d
 		}
 		{
 			dependencies: ["56B12812539BC8D2"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest1F7ACEEDD4FE9EBA.description1}"
+				"{ftbquests.chapter.voidminer.quest24.description1}"
 				""
-				"{ftbquests.chapter.voidminer.quest1F7ACEEDD4FE9EBA.description2}"
-				"{ftbquests.chapter.voidminer.quest1F7ACEEDD4FE9EBA.description3}"
-				"{ftbquests.chapter.voidminer.quest1F7ACEEDD4FE9EBA.description4}"
-				"{ftbquests.chapter.voidminer.quest1F7ACEEDD4FE9EBA.description5}"
-				"{ftbquests.chapter.voidminer.quest1F7ACEEDD4FE9EBA.description6}"
+				"{ftbquests.chapter.voidminer.quest24.description2}"
+				"{ftbquests.chapter.voidminer.quest24.description3}"
+				"{ftbquests.chapter.voidminer.quest24.description4}"
+				"{ftbquests.chapter.voidminer.quest24.description5}"
+				"{ftbquests.chapter.voidminer.quest24.description6}"
 				""
-				"{ftbquests.chapter.voidminer.quest1F7ACEEDD4FE9EBA.description7}"
-				"{ftbquests.chapter.voidminer.quest1F7ACEEDD4FE9EBA.description8}"
-				"{ftbquests.chapter.voidminer.quest1F7ACEEDD4FE9EBA.description9}"
+				"{ftbquests.chapter.voidminer.quest24.description7}"
+				"{ftbquests.chapter.voidminer.quest24.description8}"
+				"{ftbquests.chapter.voidminer.quest24.description9}"
 				""
 				""
 				""
-				"{ftbquests.chapter.voidminer.quest1F7ACEEDD4FE9EBA.description10}"
+				"{ftbquests.chapter.voidminer.quest24.description10}"
 			]
 			id: "1F7ACEEDD4FE9EBA"
 			rewards: [{
@@ -1055,29 +1095,29 @@
 				item: "voidminers:solar_ultimate_panel"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest1F7ACEEDD4FE9EBA.title}"
+			title: "{ftbquests.chapter.voidminer.quest24.title}"
 			x: -11.589115646258506d
 			y: 8.559183673469384d
 		}
 		{
 			dependencies: ["56B12812539BC8D2"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest1680C380DBB6EC24.description1}"
-				"{ftbquests.chapter.voidminer.quest1680C380DBB6EC24.description2}"
+				"{ftbquests.chapter.voidminer.quest25.description1}"
+				"{ftbquests.chapter.voidminer.quest25.description2}"
 				""
-				"{ftbquests.chapter.voidminer.quest1680C380DBB6EC24.description3}"
-				"{ftbquests.chapter.voidminer.quest1680C380DBB6EC24.description4}"
-				"{ftbquests.chapter.voidminer.quest1680C380DBB6EC24.description5}"
-				"{ftbquests.chapter.voidminer.quest1680C380DBB6EC24.description6}"
-				"{ftbquests.chapter.voidminer.quest1680C380DBB6EC24.description7}"
-				"{ftbquests.chapter.voidminer.quest1680C380DBB6EC24.description8}"
-				"{ftbquests.chapter.voidminer.quest1680C380DBB6EC24.description9}"
-				"{ftbquests.chapter.voidminer.quest1680C380DBB6EC24.description10}"
-				"{ftbquests.chapter.voidminer.quest1680C380DBB6EC24.description11}"
+				"{ftbquests.chapter.voidminer.quest25.description3}"
+				"{ftbquests.chapter.voidminer.quest25.description4}"
+				"{ftbquests.chapter.voidminer.quest25.description5}"
+				"{ftbquests.chapter.voidminer.quest25.description6}"
+				"{ftbquests.chapter.voidminer.quest25.description7}"
+				"{ftbquests.chapter.voidminer.quest25.description8}"
+				"{ftbquests.chapter.voidminer.quest25.description9}"
+				"{ftbquests.chapter.voidminer.quest25.description10}"
+				"{ftbquests.chapter.voidminer.quest25.description11}"
 				""
 				""
 				""
-				"[\"\",{\"translate\":\"ftbquests.chapter.voidminer.quest1680C380DBB6EC24.rich_description1\"},{\"underlined\":true,\"translate\":\"ftbquests.chapter.voidminer.quest1680C380DBB6EC24.rich_description2\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"49F7A2C0AB76A359\"}},{\"translate\":\"ftbquests.chapter.voidminer.quest1680C380DBB6EC24.rich_description3\"}]"
+				"[\"\",{\"translate\":\"ftbquests.chapter.voidminer.quest25.rich_description1\"},{\"underlined\":1,\"translate\":\"ftbquests.chapter.voidminer.quest25.rich_description2\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"49F7A2C0AB76A359\"},{\"translate\":\"ftbquests.chapter.voidminer.quest25.rich_description3\"}}]"
 			]
 			id: "1680C380DBB6EC24"
 			rewards: [{
@@ -1092,13 +1132,14 @@
 				item: "voidminers:ultimate_miner"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest1680C380DBB6EC24.title}"
+			title: "{ftbquests.chapter.voidminer.quest25.title}"
 			x: -9.762585034013618d
 			y: 8.581292517006801d
 		}
 		{
 			dependencies: ["7A53D218AE346717"]
 			description: [
+				"{ftbquests.chapter.voidminer.quest26.description1}"
 				""
 				""
 			]
@@ -1113,13 +1154,14 @@
 				item: "voidminers:rubetine_energy_modifier"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.questD2BC09A7E0549CE.title}"
+			title: "{ftbquests.chapter.voidminer.quest26.title}"
 			x: -9.5d
 			y: -2.5d
 		}
 		{
 			dependencies: ["7A53D218AE346717"]
 			description: [
+				"{ftbquests.chapter.voidminer.quest27.description1}"
 				""
 				""
 			]
@@ -1134,13 +1176,14 @@
 				item: "voidminers:rubetine_speed_modifier"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest2A16003D6E868DAC.title}"
+			title: "{ftbquests.chapter.voidminer.quest27.title}"
 			x: -9.5d
 			y: -0.5d
 		}
 		{
 			dependencies: ["7A53D218AE346717"]
 			description: [
+				"{ftbquests.chapter.voidminer.quest28.description1}"
 				""
 				""
 			]
@@ -1155,12 +1198,13 @@
 				item: "voidminers:rubetine_item_modifier"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest38A172F647EEFD6.title}"
+			title: "{ftbquests.chapter.voidminer.quest28.title}"
 			x: -9.5d
 			y: -1.5d
 		}
 		{
 			dependencies: ["13D8005BEF796C17"]
+			description: ["{ftbquests.chapter.voidminer.quest29.description1}"]
 			id: "05A5749D17D78A93"
 			rewards: [{
 				id: "79C550B5BCFADC98"
@@ -1172,12 +1216,13 @@
 				item: "voidminers:upgrade_max_storage_t1"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest5A5749D17D78A93.title}"
+			title: "{ftbquests.chapter.voidminer.quest29.title}"
 			x: -7.5d
 			y: -2.5d
 		}
 		{
 			dependencies: ["05A5749D17D78A93"]
+			description: ["{ftbquests.chapter.voidminer.quest30.description1}"]
 			id: "39308E4C2876748C"
 			rewards: [{
 				id: "66D7FBB71A19B14A"
@@ -1189,12 +1234,13 @@
 				item: "voidminers:upgrade_max_storage_t2"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest39308E4C2876748C.title}"
+			title: "{ftbquests.chapter.voidminer.quest30.title}"
 			x: -7.5d
 			y: -1.5d
 		}
 		{
 			dependencies: ["39308E4C2876748C"]
+			description: ["{ftbquests.chapter.voidminer.quest31.description1}"]
 			id: "0722324B602B3832"
 			rewards: [{
 				id: "519E08F3173576E0"
@@ -1206,13 +1252,15 @@
 				item: "voidminers:upgrade_max_storage_t3"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest722324B602B3832.title}"
+			title: "{ftbquests.chapter.voidminer.quest31.title}"
 			x: -7.5d
 			y: -0.5d
 		}
 		{
 			dependencies: ["6A5C0FD659ACF33A"]
 			description: [
+				"{ftbquests.chapter.voidminer.quest32.description1}"
+				"{ftbquests.chapter.voidminer.quest32.description2}"
 				""
 				""
 			]
@@ -1225,7 +1273,7 @@
 			}]
 			tasks: [{
 				id: "129C403BF76E0C7F"
-				title: "{ftbquests.chapter.voidminer.quest13D8005BEF796C17.task.1341017415347997823.title}"
+				title: "{ftbquests.chapter.voidminer.quest32.task_1341017415347997823.title}"
 				type: "checkmark"
 			}]
 			x: -7.5d
@@ -1234,7 +1282,9 @@
 		{
 			dependencies: ["6547673342C07AE1"]
 			description: [
+				"{ftbquests.chapter.voidminer.quest33.description1}"
 				""
+				"{ftbquests.chapter.voidminer.quest33.description2}"
 				""
 			]
 			id: "457A6496FA02E39E"
@@ -1248,13 +1298,15 @@
 				item: "voidminers:solar_rubetine_efficiency_modifier"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest457A6496FA02E39E.title}"
+			title: "{ftbquests.chapter.voidminer.quest33.title}"
 			x: -12.0d
 			y: -2.5d
 		}
 		{
 			dependencies: ["6547673342C07AE1"]
 			description: [
+				"{ftbquests.chapter.voidminer.quest34.description1}"
+				"{ftbquests.chapter.voidminer.quest34.description2}"
 				""
 				""
 			]
@@ -1269,24 +1321,24 @@
 				item: "voidminers:solar_rubetine_weather_modifier"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest399AB99920896FE3.title}"
+			title: "{ftbquests.chapter.voidminer.quest34.title}"
 			x: -12.0d
 			y: -1.5d
 		}
 		{
 			dependencies: ["00BFF2A289A45C93"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest6547673342C07AE1.description1}"
+				"{ftbquests.chapter.voidminer.quest35.description1}"
 				""
-				"{ftbquests.chapter.voidminer.quest6547673342C07AE1.description2}"
+				"{ftbquests.chapter.voidminer.quest35.description2}"
 			]
 			id: "6547673342C07AE1"
 			tasks: [{
 				id: "3FF35141627B3147"
-				title: "{ftbquests.chapter.voidminer.quest6547673342C07AE1.task.4608116184997114183.title}"
+				title: "{ftbquests.chapter.voidminer.quest35.task_4608116184997114183.title}"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest6547673342C07AE1.title}"
+			title: "{ftbquests.chapter.voidminer.quest35.title}"
 			x: -12.0d
 			y: -3.5d
 		}
@@ -1296,27 +1348,27 @@
 				"224DA46DAC47E550"
 			]
 			description: [
-				"{ftbquests.chapter.voidminer.quest58F6EAA18D2F908F.description1}"
+				"{ftbquests.chapter.voidminer.quest36.description1}"
 				""
-				"{ftbquests.chapter.voidminer.quest58F6EAA18D2F908F.description2}"
+				"{ftbquests.chapter.voidminer.quest36.description2}"
 			]
 			id: "58F6EAA18D2F908F"
 			min_width: 250
 			tasks: [{
 				id: "6EBEF37BCC628243"
-				title: "{ftbquests.chapter.voidminer.quest58F6EAA18D2F908F.task.7980083302782632515.title}"
+				title: "{ftbquests.chapter.voidminer.quest36.task_7980083302782632515.title}"
 				type: "checkmark"
 			}]
-			title: "{ftbquests.chapter.voidminer.quest58F6EAA18D2F908F.title}"
+			title: "{ftbquests.chapter.voidminer.quest36.title}"
 			x: -10.7d
 			y: 3.025d
 		}
 		{
 			dependencies: ["58F6EAA18D2F908F"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest5C9BB19048D84834.description1}"
+				"{ftbquests.chapter.voidminer.quest37.description1}"
 				""
-				"{ftbquests.chapter.voidminer.quest5C9BB19048D84834.description2}"
+				"{ftbquests.chapter.voidminer.quest37.description2}"
 			]
 			id: "5C9BB19048D84834"
 			tasks: [
@@ -1332,18 +1384,18 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.voidminer.quest5C9BB19048D84834.title}"
+			title: "{ftbquests.chapter.voidminer.quest37.title}"
 			x: -10.7d
 			y: 4.0d
 		}
 		{
 			dependencies: ["5C9BB19048D84834"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest3AE8F089B22622A4.description1}"
+				"{ftbquests.chapter.voidminer.quest38.description1}"
 				""
-				"{ftbquests.chapter.voidminer.quest3AE8F089B22622A4.description2}"
+				"{ftbquests.chapter.voidminer.quest38.description2}"
 				""
-				"{ftbquests.chapter.voidminer.quest3AE8F089B22622A4.description3}"
+				"{ftbquests.chapter.voidminer.quest38.description3}"
 			]
 			id: "3AE8F089B22622A4"
 			min_width: 260
@@ -1397,21 +1449,21 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.voidminer.quest3AE8F089B22622A4.title}"
+			title: "{ftbquests.chapter.voidminer.quest38.title}"
 			x: -10.7d
 			y: 5.0d
 		}
 		{
 			dependencies: ["3AE8F089B22622A4"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest6A5C790DE08EA3C6.description1}"
+				"{ftbquests.chapter.voidminer.quest39.description1}"
 				""
-				"{ftbquests.chapter.voidminer.quest6A5C790DE08EA3C6.description2}"
-				"{ftbquests.chapter.voidminer.quest6A5C790DE08EA3C6.description3}"
+				"{ftbquests.chapter.voidminer.quest39.description2}"
+				"{ftbquests.chapter.voidminer.quest39.description3}"
 				""
-				"{ftbquests.chapter.voidminer.quest6A5C790DE08EA3C6.description4}"
+				"{ftbquests.chapter.voidminer.quest39.description4}"
 				""
-				"{ftbquests.chapter.voidminer.quest6A5C790DE08EA3C6.description5}"
+				"{ftbquests.chapter.voidminer.quest39.description5}"
 			]
 			id: "6A5C790DE08EA3C6"
 			min_width: 260
@@ -1437,21 +1489,21 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.voidminer.quest6A5C790DE08EA3C6.title}"
+			title: "{ftbquests.chapter.voidminer.quest39.title}"
 			x: -10.7d
 			y: 6.0d
 		}
 		{
 			dependencies: ["6A5C790DE08EA3C6"]
 			description: [
-				"{ftbquests.chapter.voidminer.quest56B12812539BC8D2.description1}"
+				"{ftbquests.chapter.voidminer.quest40.description1}"
 				""
-				"{ftbquests.chapter.voidminer.quest56B12812539BC8D2.description2}"
-				"{ftbquests.chapter.voidminer.quest56B12812539BC8D2.description3}"
+				"{ftbquests.chapter.voidminer.quest40.description2}"
+				"{ftbquests.chapter.voidminer.quest40.description3}"
 				""
-				"{ftbquests.chapter.voidminer.quest56B12812539BC8D2.description4}"
+				"{ftbquests.chapter.voidminer.quest40.description4}"
 				""
-				"{ftbquests.chapter.voidminer.quest56B12812539BC8D2.description5}"
+				"{ftbquests.chapter.voidminer.quest40.description5}"
 			]
 			id: "56B12812539BC8D2"
 			min_width: 260
@@ -1511,7 +1563,7 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.voidminer.quest56B12812539BC8D2.title}"
+			title: "{ftbquests.chapter.voidminer.quest40.title}"
 			x: -10.7d
 			y: 7.0d
 		}
@@ -1522,11 +1574,11 @@
 			]
 			dependency_requirement: "one_completed"
 			description: [
-				"{ftbquests.chapter.voidminer.quest6D9733E86B1CFE18.description1}"
+				"{ftbquests.chapter.voidminer.quest41.description1}"
 				""
-				"{ftbquests.chapter.voidminer.quest6D9733E86B1CFE18.description2}"
+				"{ftbquests.chapter.voidminer.quest41.description2}"
 				""
-				"{ftbquests.chapter.voidminer.quest6D9733E86B1CFE18.description3}"
+				"{ftbquests.chapter.voidminer.quest41.description3}"
 			]
 			icon: "bloodmagic:dungeon_alternator"
 			id: "6D9733E86B1CFE18"
@@ -1583,7 +1635,7 @@
 					type: "item"
 				}
 			]
-			title: "{ftbquests.chapter.voidminer.quest6D9733E86B1CFE18.title}"
+			title: "{ftbquests.chapter.voidminer.quest41.title}"
 			x: -10.66734693877553d
 			y: 10.390816326530611d
 		}
@@ -1594,16 +1646,16 @@
 			]
 			dependency_requirement: "one_completed"
 			description: [
-				"{ftbquests.chapter.voidminer.quest7632F0FFADD1E44A.description1}"
+				"{ftbquests.chapter.voidminer.quest42.description1}"
 				""
-				"{ftbquests.chapter.voidminer.quest7632F0FFADD1E44A.description2}"
+				"{ftbquests.chapter.voidminer.quest42.description2}"
 			]
 			id: "7632F0FFADD1E44A"
 			min_width: 250
 			size: 1.1d
 			tasks: [{
 				id: "28419087D12556D7"
-				title: "{ftbquests.chapter.voidminer.quest7632F0FFADD1E44A.task.2900758548007179991.title}"
+				title: "{ftbquests.chapter.voidminer.quest42.task_2900758548007179991.title}"
 				type: "checkmark"
 			}]
 			x: -10.7d

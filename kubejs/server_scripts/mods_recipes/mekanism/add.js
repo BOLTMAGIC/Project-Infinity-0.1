@@ -34,4 +34,28 @@ ServerEvents.recipes((event) => {
     'kubejs:infinity_4',
     'mekanism:pellet_antimatter',
   ]);
+
+  create3x3(event, 'mekanism:basic_induction_cell', [
+    'mekanism:dust_lithium',
+    'mekanism:energy_tablet',
+    'mekanism:dust_lithium',
+    'mekanism:energy_tablet',
+    'mekanism:basic_energy_cube',
+    'mekanism:energy_tablet',
+    'mekanism:dust_lithium',
+    'mekanism:energy_tablet',
+    'mekanism:dust_lithium',
+  ]);
+
+  create3x3(event, 'mekanism:basic_induction_provider', [
+    'mekanism:dust_lithium',
+    'mekanism:basic_control_circuit',
+    'mekanism:dust_lithium',
+    'mekanism:basic_control_circuit',
+    'mekanism:basic_energy_cube',
+    'mekanism:basic_control_circuit',
+    'mekanism:dust_lithium',
+    'mekanism:basic_control_circuit',
+    'mekanism:dust_lithium',
+  ]);
 });

@@ -28,7 +28,8 @@ Recipe changes and fixes:
 - small tooltip for VoidLords Drops (thx to Genos)
 - removed the incorrect blood generator recipe
 - fixed VoidLords bosses in woot tiers
-- 
+- Removed NuclearCraft Lithium from Mekanism Induction Provider and Cell recipes
+- Removed NuclearCraft Lithium from Mekanism Lithium gas recipe
 
 Quests changes:
 - 

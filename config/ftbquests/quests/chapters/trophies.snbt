@@ -2162,6 +2162,11 @@
 					item: "void_lords:abyss_heart"
 					type: "item"
 				}
+				{
+					id: "4F45B7D17C1839C0"
+					item: "void_lords:ancient_eye"
+					type: "item"
+				}
 			]
 			x: -7.0d
 			y: -1.0d

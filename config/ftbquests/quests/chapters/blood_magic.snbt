@@ -1636,7 +1636,7 @@
 			y: -1.0d
 		}
 		{
-			dependencies: ["420BD72B57A688CF"]
+			dependencies: ["22657461D5EC7233"]
 			description: ["{ftbquests.chapter.blood_magic.quest46.description1}"]
 			id: "0A3A8763FF67AC2C"
 			rewards: [{
@@ -2274,24 +2274,6 @@
 			title: "{ftbquests.chapter.blood_magic.quest60.title}"
 			x: -8.0d
 			y: 6.5d
-		}
-		{
-			dependencies: ["22657461D5EC7233"]
-			disable_toast: true
-			hide_lock_icon: true
-			icon: "minecraft:oak_button"
-			icon_scale: 0.1d
-			id: "420BD72B57A688CF"
-			shape: "none"
-			tasks: [{
-				elapsedTime: 1L
-				id: "538D437AE092DF4E"
-				title: "{ftbquests.chapter.blood_magic.quest61.task_6020542471897014094.title}"
-				type: "questsadditions:time"
-			}]
-			title: "{ftbquests.chapter.blood_magic.quest61.title}"
-			x: -4.0d
-			y: 0.0d
 		}
 		{
 			dependencies: ["22899D5B9A1D407E"]

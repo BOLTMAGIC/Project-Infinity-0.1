@@ -42,4 +42,6 @@ showToolkitHotbars = true
 patternManagementAutoCompactEmptySlots = true
 #If true: when uploading a pattern and multiple providers share the same name, open the EAEP provider-select screen instead of silently skipping. Requires ExtendedAE Plus.
 patternUploadMultiMatchOpenEaepScreen = true
+#Fill Provider Search as soon as a processing recipe is transferred into the pattern encoder.
+autoFillPatternProviderSearchOnRecipeTransfer = false
 

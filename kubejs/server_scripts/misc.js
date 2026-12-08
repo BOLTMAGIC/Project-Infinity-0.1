@@ -389,7 +389,7 @@ ServerEvents.recipes((event) => {
     'kubejs:blaze_gold_dust',
     '2x kubejs:azure_silver_dust',
     'kubejs:azure_electrum_dust',
-    'ender_dragon_loot:dragon_shard',
+    'mysticalagradditions:dragon_scale',
   ]);
 
   create3x3(event, 'entangled:block', [

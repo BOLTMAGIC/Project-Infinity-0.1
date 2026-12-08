@@ -101,6 +101,11 @@ WootStartupEvents.registerFactoryMob('allthemodium:piglich', (event) => {
     'allthemodium:allthemodium_boots',
     'allthemodium:allthemodium_carrot',
     'allthemodium:allthemodium_apple',
+    'void_lords:ancient_golem',
+    'void_lords:ul_thaar',
+    'void_lords:nyx_arrath',
+    'void_lords:gormakh',
+    'void_lords:void_warden',
   ];
 
   event.registerDropsModifier((properties) => {

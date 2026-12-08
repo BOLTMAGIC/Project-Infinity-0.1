@@ -625,7 +625,7 @@ const removeRecipebyRecipeID = [
   'justdirethings:eclipsealloy_hoe',
   'mm:pattern_port',
   'thermal_extra:machine/fluid_mixer/flux_infused_oil',
-  '',
+  'bmaddon:bloodmagic/soulforge/blood_generator',
   '',
   '',
   '',

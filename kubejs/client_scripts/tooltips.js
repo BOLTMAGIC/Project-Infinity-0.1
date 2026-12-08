@@ -91,6 +91,29 @@ ItemEvents.tooltip((event) => {
     Text.translate('tooltip.kubejs.wip')
   );
 
+  // --- VoidLords Tooltips ---
+
+  event.add(
+    ['void_lords:ancient_eye'],
+    Text.translate('tooltip.voidlords.ancient_eye')
+  );
+  event.add(
+    ['void_lords:storm_feather'],
+    Text.translate('tooltip.voidlords.storm_feather')
+  );
+  event.add(
+    ['void_lords:tide_pearl'],
+    Text.translate('tooltip.voidlords.tide_pearl')
+  );
+  event.add(
+    ['void_lords:earth_core'],
+    Text.translate('tooltip.voidlords.earth_core')
+  );
+  event.add(
+    ['void_lords:ember_core'],
+    Text.translate('tooltip.voidlords.ember_core')
+  );
+
   // --- Master Machinery Ports Tooltips ---
 
   // Item Ports

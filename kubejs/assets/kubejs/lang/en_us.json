@@ -1,5 +1,5 @@
 {
-  "project_infinity_01.version": "0.0.52.2",
+  "project_infinity_01.version": "0.0.53.1",
   "item.kubejs.zahraanite": "Zahraanite",
   "item.kubejs.ultimate_gem": "§dUltimate Gem",
   "item.kubejs.ultimate_prediction": "§dUltimate Prediction",
@@ -362,6 +362,12 @@
   "tooltip.nuclearcraft.water_collector": "%s mB every 2 sec. Put this item inside the Pump(Nuclearcraft). You can Upgrade the speed and energy.",
   
   "tooltip.enderio.conduit_transfer": "Energy Transfer Value: %s RF/t",
+
+  "tooltip.voidlords.ancient_eye": "Kill Elder Guardians to get this item.",
+  "tooltip.voidlords.storm_feather": "Kill Phantoms to get this item.",
+  "tooltip.voidlords.tide_pearl": "Kill Drowned to get this item.",
+  "tooltip.voidlords.earth_core": "Kill Ravager to get this item.",
+  "tooltip.voidlords.ember_core": "Kill Blaze to get this item.",
   
   "tooltip.kubejs.texture_credit": "Texture is from %s. Thank you a lot!",
   "tooltip.kubejs.wip": "This Recipe is in WIP. Will be changed soon",

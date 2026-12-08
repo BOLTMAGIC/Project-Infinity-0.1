@@ -1,3 +1,23 @@
+# 0.0.53.1
+
+## Mods Updated
+
+* AE2 WCWT `1.20.1.11` -> `1.20.1.12` (`wcwt-1.20.1.11.jar` -> `wcwt-1.20.1.12.jar`)
+* Applied Enhancements `1.2.0-forge` -> `1.2.1-forge` (`appliedenhancements-1.2.0-forge.jar` -> `appliedenhancements-1.2.1-forge.jar`)
+* Flowline `0.3.37+1.20.1` -> `0.3.38+1.20.1` (`flowline-0.3.37-1.20.1.jar` -> `flowline-0.3.38-1.20.1.jar`)
+* Iron Jetpacks `7.0.9` -> `7.0.10` (`IronJetpacks-1.20.1-7.0.9.jar` -> `IronJetpacks-1.20.1-7.0.10.jar`)
+* OmniSequence: Transfinite `2.1.1-forge` -> `2.1.2-forge` (`omnisequence-transfinite-2.1.1-forge.jar` -> `omnisequence-transfinite-2.1.2-forge.jar`)
+* Polycore `0.5.0` -> `0.5.1` (`polycore-forge-1.20.1-0.5.0.jar` -> `polycore-forge-1.20-1.20.1-0.5.1.jar`)
+* Twilight Boss Plus `1.3.2` -> `1.3.3` (`twilightbossplus-1.20.1-forge-1.3.2.jar` -> `twilightbossplus-1.20.1-forge-1.3.3.jar`)
+
+## Mods Downgraded
+
+* Kotlin for Forge `9695363` -> `7291067` (`kotlinforforge-4.13.0-all.jar` -> `kotlinforforge-4.12.0-all.jar`)
+
+## Mods Removed
+
+* Sleepium (`1.4.20`) (`sleepium-1.4.20-mc1.20.1-forge.jar`)
+
 # 0.0.53.0
 
 ## Mods Updated
@@ -123,6 +143,7 @@
 * RSInfinityBooster (`1.20.1-1.0+41`) (`RSInfinityBooster-1.20.1-1.0+41.jar`)
 * RSRequestify (`2.3.3`) (`rsrequestify-1.20.1-2.3.3.jar`)
 * Universal Grid (`1.20.1-1.1`) (`universalgrid-1.20.1-1.1.jar`)
+* No Chat Reports (`1.20.1-v2.2.3`) (`NoChatReports-FORGE-1.20.1-v2.2.3.jar`)
 
 # 0.0.52.1
 

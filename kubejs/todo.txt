@@ -33,7 +33,7 @@ Recipe changes and fixes:
 - removed NuclearCraft Thorium to Polonium and Plutonium Pellets recipes
 
 Quests changes:
-- 
+- Updated Functional Storage Questline (thx to _itsluke)
 
 Other changes:
 - logfilters config is empty for now. will be changed in the next updates

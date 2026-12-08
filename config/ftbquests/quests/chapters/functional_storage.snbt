@@ -7,27 +7,37 @@
 	id: "638D292438C9FAE8"
 	images: [
 		{
-			height: 11.0d
+			height: 12.0d
 			image: "functionalstorage:block/simple_compacting_drawer_front"
 			rotation: 0.0d
-			width: 11.0d
-			x: 4.5d
-			y: 3.5d
+			width: 12.0d
+			x: 4.714285714285715d
+			y: 3.750000000000007d
 		}
 		{
-			height: 12.0d
+			height: 13.0d
 			image: "cyclic:block/_unused/plate_vector"
 			order: -1
 			rotation: 0.0d
-			width: 12.0d
-			x: 4.5d
-			y: 3.5d
+			width: 13.0d
+			x: 4.714285714285708d
+			y: 3.767857142857139d
 		}
 	]
 	order_index: 7
 	quest_links: [ ]
 	quests: [
 		{
+			description: [
+				"Holds a lot of one item (32 stacks to be exact = 2048 for most items without upgrades)."
+				""
+				""
+				"-> &9Right Click&r the face of the drawer to store an item in it, &9double Right Click&r to quickly store all of that type of item from your inventory."
+				""
+				"-> &9Left Click&r the face to take out an item, &9Shift+Left Click&r to take out a whole stack of items."
+				""
+				"-> &9Right Click&r any non-face side of the drawer (or the border on the front) to open its GUI."
+			]
 			icon: "functionalstorage:oak_1"
 			id: "44585421ED625DAF"
 			rewards: [{
@@ -88,10 +98,11 @@
 				type: "item"
 			}]
 			title: "{ftbquests.chapter.functional_storage.quest1.title}"
-			x: 1.5d
+			x: 2.5d
 			y: 0.5d
 		}
 		{
+			description: ["Holds a lot of 2 items (1024 of each item without upgrades)."]
 			icon: "functionalstorage:oak_2"
 			id: "7EE6EE130340B0F5"
 			rewards: [{
@@ -152,10 +163,11 @@
 				type: "item"
 			}]
 			title: "{ftbquests.chapter.functional_storage.quest2.title}"
-			x: 3.0d
+			x: 4.0d
 			y: 0.5d
 		}
 		{
+			description: ["Holds a lot of 4 items (256 of each item without upgrades)."]
 			icon: "functionalstorage:oak_4"
 			id: "4258424A4D66E294"
 			rewards: [{
@@ -216,10 +228,20 @@
 				type: "item"
 			}]
 			title: "{ftbquests.chapter.functional_storage.quest3.title}"
-			x: 4.5d
+			x: 5.5d
 			y: 0.5d
 		}
 		{
+			description: [
+				"Stores a lot of one fluid (32 buckets or 32000mb without upgrades)."
+				""
+				""
+				"-> &9Right Click&r with a filled bucket to store fluid in the drawer."
+				""
+				"-> &9Left Click&r with an empty bucket to take a bucket of fluid out."
+				""
+				"-> &9Right Click&r any non-face side of the drawer (or the border on the front) to open its GUI."
+			]
 			id: "15176CF455B21CE6"
 			rewards: [{
 				id: "483D2A7DDB40B75F"
@@ -231,10 +253,11 @@
 				item: "functionalstorage:fluid_1"
 				type: "item"
 			}]
-			x: 1.5d
+			x: 2.5d
 			y: 1.5d
 		}
 		{
+			description: ["Holds a lot of 2 fluids (16 buckets of each fluid without upgrades)."]
 			id: "2C97083BD6001E12"
 			rewards: [{
 				id: "12442F01E7B04DD3"
@@ -246,10 +269,11 @@
 				item: "functionalstorage:fluid_2"
 				type: "item"
 			}]
-			x: 3.0d
+			x: 4.0d
 			y: 1.5d
 		}
 		{
+			description: ["Holds a lot of 4 fluids (8 buckets of each fluid without upgrades)."]
 			id: "1670BC83664CE438"
 			rewards: [{
 				id: "53E0F662786FD737"
@@ -261,10 +285,15 @@
 				item: "functionalstorage:fluid_4"
 				type: "item"
 			}]
-			x: 4.5d
+			x: 5.5d
 			y: 1.5d
 		}
 		{
+			description: [
+				"&6REDUCES&r storage capacity to 64 items."
+				""
+				"Can be combined with other storage upgrades for fine-tuned limiting."
+			]
 			id: "4545C91FF3871B61"
 			rewards: [{
 				id: "2D739D26142D727B"
@@ -276,10 +305,15 @@
 				item: "functionalstorage:iron_downgrade"
 				type: "item"
 			}]
-			x: 3.5d
-			y: 6.0d
+			x: 1.5357142857142847d
+			y: 6.785714285714292d
 		}
 		{
+			description: [
+				"&6x8 Item Storage&r"
+				"&9x4 Fluid Storage&r"
+				"&2+2 Controller Range&r"
+			]
 			id: "67A80EF67431E324"
 			rewards: [{
 				id: "2C13BA592D8A7ECB"
@@ -291,11 +325,16 @@
 				item: "functionalstorage:copper_upgrade"
 				type: "item"
 			}]
-			x: 1.5d
-			y: 5.0d
+			x: 1.5357142857142847d
+			y: 5.785714285714292d
 		}
 		{
 			dependencies: ["67A80EF67431E324"]
+			description: [
+				"&6x16 Item Storage&r"
+				"&9x8 Fluid Storage&r"
+				"&2+4 Controller Range&r"
+			]
 			id: "0A8C9FC1C159BCF2"
 			rewards: [{
 				id: "74440561D3F5B445"
@@ -307,11 +346,16 @@
 				item: "functionalstorage:gold_upgrade"
 				type: "item"
 			}]
-			x: 1.5d
-			y: 6.0d
+			x: 2.5357142857142847d
+			y: 5.785714285714292d
 		}
 		{
 			dependencies: ["0A8C9FC1C159BCF2"]
+			description: [
+				"&6x24 Item Storage&r"
+				"&9x12 Fluid Storage&r"
+				"&2+6 Controller Range&r"
+			]
 			id: "28612FDBB4527BD6"
 			rewards: [{
 				id: "05392106CBC183FF"
@@ -323,11 +367,16 @@
 				item: "functionalstorage:diamond_upgrade"
 				type: "item"
 			}]
-			x: 1.5d
-			y: 7.0d
+			x: 3.5357142857142847d
+			y: 5.785714285714292d
 		}
 		{
 			dependencies: ["28612FDBB4527BD6"]
+			description: [
+				"&6x32 Item Storage&r"
+				"&9x16 Fluid Storage&r"
+				"&2+8 Controller Range&r"
+			]
 			id: "77B969D857ED3ABD"
 			rewards: [{
 				id: "24712A4312198F75"
@@ -339,11 +388,19 @@
 				item: "functionalstorage:netherite_upgrade"
 				type: "item"
 			}]
-			x: 2.5d
-			y: 5.0d
+			x: 2.5357142857142847d
+			y: 6.785714285714292d
 		}
 		{
-			dependencies: ["77B969D857ED3ABD"]
+			dependencies: [
+				"77B969D857ED3ABD"
+				"3F546D112F96CB64"
+			]
+			description: [
+				"&6MAX INT Item Storage&r"
+				"&91/2 MAX INT Fluid Storage&r"
+				"&21/4 MAX INT Controller Range&r"
+			]
 			id: "2073E85441D9AA96"
 			rewards: [{
 				id: "0E9741D5DB052A76"
@@ -355,8 +412,8 @@
 				item: "functionalstorage:max_storage_upgrade"
 				type: "item"
 			}]
-			x: 2.5d
-			y: 6.0d
+			x: 3.5357142857142847d
+			y: 6.785714285714292d
 		}
 		{
 			dependencies: [
@@ -366,10 +423,20 @@
 				"15176CF455B21CE6"
 				"2C97083BD6001E12"
 				"1670BC83664CE438"
-				"6FFD5ABA7AC975F5"
+				"691FEDF7BF8BF075"
 			]
 			dependency_requirement: "one_completed"
+			description: [
+				"Connects all your drawers in an area together wirelessly!"
+				""
+				"Link nearby drawers with the &bLinking Tool&r. Use Upgrades to extend the range of the controller (&9Sneak + Right Click&r to open GUI)"
+				""
+				"Automation connected to this Controller will be able to access all connected drawers."
+				""
+				"Can be interacted with like a regular drawer via &9Right Clicking&r to insert stacks into all connected drawers."
+			]
 			hide_dependency_lines: true
+			icon: "functionalstorage:storage_controller"
 			id: "0D29E9D8BE2BCA34"
 			rewards: [{
 				id: "4CEB7EAA6138FC8B"
@@ -377,15 +444,33 @@
 				type: "item"
 			}]
 			tasks: [{
-				id: "75C0396376184A85"
-				item: "functionalstorage:storage_controller"
+				id: "5B694AB6E45CB58A"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "functionalstorage:storage_controller"
+							}
+							{
+								Count: 1b
+								id: "functionalstorage:framed_storage_controller"
+							}
+						]
+					}
+				}
 				type: "item"
 			}]
-			x: 3.0d
+			title: "Storage Controller"
+			x: 4.0d
 			y: 2.5d
 		}
 		{
 			dependencies: ["0D29E9D8BE2BCA34"]
+			description: ["Connect to a &7Storage Controller&r with the &bLinking Tool&r and this will function as an extension of that block, allowing import/export as if it were the &7Storage Controller&r itself."]
+			icon: "functionalstorage:controller_extension"
 			id: "6878318C9CDF1DB9"
 			rewards: [{
 				id: "20812DEA70D80498"
@@ -394,43 +479,34 @@
 			}]
 			tasks: [{
 				id: "6550166C8BE9E982"
-				item: "functionalstorage:controller_extension"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "functionalstorage:controller_extension"
+							}
+							{
+								Count: 1b
+								id: "functionalstorage:framed_controller_extension"
+							}
+						]
+					}
+				}
 				type: "item"
 			}]
-			x: 4.5d
+			title: "Controller Access Point"
+			x: 2.5d
 			y: 2.5d
 		}
 		{
-			dependencies: ["2073E85441D9AA96"]
-			id: "50287CB5D6B5678D"
-			rewards: [
-				{
-					exclude_from_claim_all: true
-					id: "25D38075104FC471"
-					table_id: 5196609362437981520L
-					type: "random"
-				}
-				{
-					id: "1A140516EEB48CC1"
-					item: "kubejs:ascended_coin"
-					type: "item"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "5AB2FA190252D82B"
-					table_id: 5196609362437981520L
-					type: "random"
-				}
+			description: [
+				"Pushes items from the drawer into an adjacent inventory."
+				""
+				"&9Right Click&r in your inventory or a GUI to change its side."
 			]
-			tasks: [{
-				id: "54DAB5B91CABEDB7"
-				item: "functionalstorage:creative_vending_upgrade"
-				type: "item"
-			}]
-			x: 2.5d
-			y: 7.0d
-		}
-		{
 			id: "57FE2F37230E6253"
 			rewards: [{
 				id: "79AC4C85C0EB94FF"
@@ -442,20 +518,26 @@
 				item: "functionalstorage:pusher_upgrade"
 				type: "item"
 			}]
-			x: 7.0d
-			y: 5.0d
+			x: 5.857142857142854d
+			y: 5.785714285714292d
 		}
 		{
+			description: [
+				"Pulls items from an adjacent inventory into the drawer."
+				""
+				"&9Right Click&r in your inventory or a GUI to change its side."
+			]
 			id: "66CF9498987AA4C0"
 			tasks: [{
 				id: "00930AAB63A90B66"
 				item: "functionalstorage:puller_upgrade"
 				type: "item"
 			}]
-			x: 8.0d
-			y: 5.0d
+			x: 6.857142857142854d
+			y: 5.785714285714292d
 		}
 		{
+			description: ["Collects nearby items on the ground into its inventory."]
 			id: "31AAC3970D47FCAE"
 			rewards: [{
 				id: "56BC7921C235C9BC"
@@ -467,10 +549,15 @@
 				item: "functionalstorage:collector_upgrade"
 				type: "item"
 			}]
-			x: 7.0d
-			y: 6.0d
+			x: 7.857142857142854d
+			y: 5.785714285714292d
 		}
 		{
+			description: [
+				"Allows reading drawer fullness via comparator."
+				""
+				"Right Clicking in your inventory or a GUI allows you to change which Slot is read by the comparator."
+			]
 			id: "62F4BE8C71C1A426"
 			rewards: [{
 				id: "5D919C2A628D2A8C"
@@ -486,10 +573,11 @@
 				}
 				type: "item"
 			}]
-			x: 8.0d
-			y: 6.0d
+			x: 7.357142857142854d
+			y: 6.785714285714292d
 		}
 		{
+			description: ["Deletes any overflow items that are inserted into the drawer over its storage capacity."]
 			id: "3BBE44979F88941F"
 			rewards: [{
 				id: "6187BD05F9A526CE"
@@ -501,10 +589,12 @@
 				item: "functionalstorage:void_upgrade"
 				type: "item"
 			}]
-			x: 7.5d
-			y: 7.0d
+			x: 6.357142857142854d
+			y: 6.785714285714292d
 		}
 		{
+			dependencies: ["315A420D1B79A840"]
+			description: ["Copy an &2Ender Drawer&r frequency by &9Left Clicking&r it with a &bLinking Tool.&r Then you can right click another &2Ender Drawer&r and they will have their contents synced."]
 			id: "6FFD5ABA7AC975F5"
 			rewards: [{
 				id: "56B45686FF6AA497"
@@ -516,11 +606,22 @@
 				item: "functionalstorage:ender_drawer"
 				type: "item"
 			}]
-			x: 1.5d
-			y: 2.5d
+			x: 7.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["0D29E9D8BE2BCA34"]
+			description: [
+				"&9Right Click&r a drawer to change its settings - or a &7Storage Controller&r to change the settings of all connected drawers at once."
+				""
+				"&9Sneak + Right Click&r to change modes:"
+				""
+				"-> Locking - Prevent unwanted items from entering a drawer when empty."
+				""
+				"-> Hide/Show Amounts, Item Renders, or Upgrades - Cosmetic, may improve performance hidden."
+				""
+				"-> Swap Indicator Modes - Can show a progress bar to indicate fullness."
+			]
 			hide_dependency_lines: true
 			id: "2D8E63A51FEC4D23"
 			rewards: [{
@@ -534,11 +635,19 @@
 				type: "item"
 			}]
 			x: 7.0d
-			y: 0.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["0D29E9D8BE2BCA34"]
-			hide_dependency_lines: true
+			description: [
+				"&9Right Click&r a Storage Controller to configure the tool to it and see its range. Then &9Right Click&r a drawer within range to link the two."
+				""
+				"-> &9Right Click&r the air to swap between Add/Remove"
+				""
+				"-> &9Sneak+Right Click&r to swap selection modes: Multiple/Single"
+				""
+				"-> &9Left Click&r an &2Ender Drawer&r to store its frequency. &9Sneak+Right Click&r to clear it."
+			]
 			id: "315A420D1B79A840"
 			rewards: [{
 				id: "1C804D73F1E1153E"
@@ -554,8 +663,8 @@
 				}
 				type: "item"
 			}]
-			x: 8.0d
-			y: 0.0d
+			x: 5.5d
+			y: 2.5d
 		}
 		{
 			id: "07C990C0D5F95781"
@@ -572,16 +681,21 @@
 		}
 		{
 			description: [
-				"{ftbquests.chapter.functional_storage.quest25.description1}"
+				"Auto compresses items for you. &9Right click&r an empty drawer with the item you wish to be the smallest in the compacting chain."
 				""
-				"{ftbquests.chapter.functional_storage.quest25.description2}"
+				"Check uses on these drawers in JEI to see custom compacting recipes added!"
+				""
+				"&4*WARNING*&r"
+				"Can cause issues with storage systems when read. These drawers will create ghost items for each compacting step, which will then be viewed by a connected system. If, for example, a connected AE2 storage bus tries to pull iron blocks and iron ingots at the same time for an autocrafting job, you can get errors."
 			]
+			icon: "functionalstorage:compacting_drawer"
 			id: "691FEDF7BF8BF075"
 			rewards: [{
 				id: "56B74F78257C370D"
 				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
+			subtitle: "Works on Chunks->Ores!"
 			tasks: [{
 				id: "656A36C39C5E11D8"
 				item: {
@@ -611,9 +725,46 @@
 				type: "item"
 			}]
 			title: "{ftbquests.chapter.functional_storage.quest25.title}"
-			x: 6.0d
-			y: 1.5d
+			x: 7.0d
+			y: 0.5d
+		}
+		{
+			description: [
+				"Most drawers can accept 3 Utility Upgrades and 4 Storage Upgrades (Compacting Drawers only accept 3 Storage Upgrades)."
+				""
+				"The effects of multiple or duplicate upgrades stack!"
+			]
+			id: "0D00BC0ECC483DD3"
+			shape: "gear"
+			tasks: [{
+				id: "4EEDFFF53FA104E6"
+				title: "Upgrades"
+				type: "checkmark"
+			}]
+			title: "Functional Upgrades"
+			x: 4.714285714285715d
+			y: 6.321428571428569d
+		}
+		{
+			description: [
+				"Increases a drawers storage to &6MAX SIZE&r and fills it with &dINFINITE&r resources!"
+				""
+				"(Note: if you're having trouble with this, make sure you have at least 1 item you wish to duplicate in a drawer, and then add the creative vending upgrade.)"
+			]
+			id: "05A01B270D0A9425"
+			rewards: [{
+				id: "047D5AB89903EE40"
+				item: "kubejs:ascended_coin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0FAD4A38A6BBD032"
+				item: "functionalstorage:creative_vending_upgrade"
+				type: "item"
+			}]
+			x: 4.714285714285715d
+			y: 7.625d
 		}
 	]
-	title: "{ftbquests.chapter.functional_storage.title}"
+	title: "Functional Storage"
 }

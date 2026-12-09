@@ -1,4 +1,35 @@
+%#red%**Version 0.0.53.2**%#%
+
+MAKE A BACKUP AND UPDATE TO A NEW INSTANCE!!!
+
+Known issues:
+- NeoEco JEI tabs will show 2 number values. This will be fixed soon
+
+Mod Info:
+- MODS CHANGES:
+    - See https://github.com/BOLTMAGIC/Project-Infinity-0.1/blob/main/mods_info.md 
+
+----------
+Recipe changes and fixes:
+- removed all tags from Industrial Foregoing's gears so it stops appearing in recipes instead of Thermal gears
+- replaced Curvy Pipes Huge Energy Pipe with Enderio' Energy Conduit in Creative ME FE Cell craft
+- removed emc from quantum omni components
+- make grass and dirt give Exdeorum's Pebble instead of Botania's Pebble
+- added Infinity 4 recipes to Advanced Awakening altar (thx to iSithin)
+- removed Awakened Supremium Furnace recipes from Advanced Awakening altar
+- removed Restonia Crystal Block catalyst in Mechanical Empowerer Tier 2 Restonia Crystal Block recipe
+
+Other changes:
+- added logfilters config back without the log breaking config
+- added a script which prevents higher tier then Ultimate Mekanism Logistical Transporters from being created when right clicking with alloys (thanks to solardaisy!)
+- made flowline max speed closer to Curvy Pipes
+
+----------
+----------
+----------
+
 %#red%**Version 0.0.53.1**%#%
+
 MAKE A BACKUP AND UPDATE TO A NEW INSTANCE!!!
 
 Known issues:
@@ -32,6 +63,7 @@ Other changes:
 ----------
 
 %#red%**Version 0.0.53.0**%#%
+
 MAKE A BACKUP AND UPDATE TO A NEW INSTANCE!!!
 
 Known issues:

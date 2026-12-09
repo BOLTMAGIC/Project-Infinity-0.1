@@ -19,7 +19,7 @@ ServerEvents.recipes((event) => {
           item: 'appflux:core_256m',
         },
         B: {
-          item: 'curvy_pipes:huge_energy_pipe',
+          item: 'enderio:energy_conduit',
         },
         C: {
           item: 'avaritia:infinity_ingot',

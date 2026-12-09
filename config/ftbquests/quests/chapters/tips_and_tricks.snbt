@@ -505,11 +505,6 @@
 					item: "curvy_pipes:small_fluid_pipe"
 					type: "item"
 				}
-				{
-					id: "6774107743FBAF40"
-					item: "curvy_pipes:small_energy_pipe"
-					type: "item"
-				}
 			]
 			title: "{ftbquests.chapter.tips_and_tricks.quest17.title}"
 			x: -8.0d

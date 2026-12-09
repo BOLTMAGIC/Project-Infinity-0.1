@@ -36,3 +36,4 @@ Quests changes:
 
 Other changes:
 - added a script which prevents higher tier then Ultimate Mekanism Logistical Transporters from being created when right clicking with alloys (thanks to solardaisy!)
+- made flowline max speed closer to Curvy Pipes

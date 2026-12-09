@@ -30,6 +30,7 @@ Recipe changes and fixes:
 - make grass and dirt give Exdeorum's Pebble instead of Botania's Pebble
 - added Infinity 4 recipes to Advanced Awakening altar (thx to iSithin)
 - removed Awakened Supremium Furnace recipes from Advanced Awakening altar
+- removed Restonia Crystal Block catalyst in Mechanical Empowerer Tier 2 Restonia Crystal Block recipe
 
 Quests changes:
 

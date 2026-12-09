@@ -8,7 +8,7 @@ https://www.curseforge.com/minecraft/mc-mods/ae2-catalyst-patterns
 https://www.curseforge.com/minecraft/mc-mods/lattice-for-ae2
 https://www.curseforge.com/minecraft/mc-mods/trading-cards
 ----------
-changelog v. 0.0.53.1
+changelog v. 0.0.53.2
 
 MAKE A BACKUP AND UPDATE TO A NEW INSTANCE!!!
 
@@ -24,17 +24,8 @@ Mod Info:
 
 ----------
 Recipe changes and fixes:
-- Starmetal Dust recipe fix (thx to Genos)
-- small tooltip for VoidLords Drops (thx to Genos)
-- removed the incorrect blood generator recipe
-- fixed VoidLords bosses in woot tiers
-- removed NuclearCraft Lithium from Mekanism Induction Provider and Cell recipes
-- removed NuclearCraft Lithium from Mekanism Lithium gas recipe
-- removed NuclearCraft Thorium to Polonium and Plutonium Pellets recipes
 
 Quests changes:
-- Updated Functional Storage Questline (thx to _itsluke)
 
 Other changes:
-- logfilters config is empty for now. will be changed in the next updates
-- fixed OmniSequence config blacklists
+- added a script which prevents higher tier then Ultimate Mekanism Logistical Transporters from being created when right clicking with alloys (thanks to solardaisy!)

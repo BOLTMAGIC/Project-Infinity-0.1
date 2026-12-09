@@ -24,6 +24,7 @@ Mod Info:
 
 ----------
 Recipe changes and fixes:
+- removed all tags from Industrial Foregoing's gears so it stops appearing in recipes instead of Thermal gears
 
 Quests changes:
 

@@ -5,15 +5,6 @@
     "232323"
   ],
   "timeRequired": 240,
-  "conditions": [
-    {
-      "type": "forge:not",
-      "value": {
-        "tag": "forge:ingots/steel",
-        "type": "forge:tag_empty"
-      }
-    }
-  ],
   "ingredient": {
     "tag": "forge:ingots/steel"
   },

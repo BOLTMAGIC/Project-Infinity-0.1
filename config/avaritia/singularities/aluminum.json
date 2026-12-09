@@ -5,15 +5,6 @@
     "9a9ca6"
   ],
   "timeRequired": 240,
-  "conditions": [
-    {
-      "type": "forge:not",
-      "value": {
-        "tag": "forge:ingots/aluminum",
-        "type": "forge:tag_empty"
-      }
-    }
-  ],
   "ingredient": {
     "tag": "forge:ingots/aluminum"
   },

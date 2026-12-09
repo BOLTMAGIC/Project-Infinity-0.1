@@ -5,15 +5,6 @@
     "323562"
   ],
   "timeRequired": 240,
-  "conditions": [
-    {
-      "type": "forge:not",
-      "value": {
-        "tag": "forge:ingots/lead",
-        "type": "forge:tag_empty"
-      }
-    }
-  ],
   "ingredient": {
     "tag": "forge:ingots/lead"
   },

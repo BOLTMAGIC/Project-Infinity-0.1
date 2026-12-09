@@ -5,15 +5,6 @@
     "57b8bc"
   ],
   "timeRequired": 240,
-  "conditions": [
-    {
-      "type": "forge:not",
-      "value": {
-        "tag": "forge:ingots/platinum",
-        "type": "forge:tag_empty"
-      }
-    }
-  ],
   "ingredient": {
     "tag": "forge:ingots/platinum"
   },

@@ -1,2 +1,0 @@
-// Compost colors for cursedearth. You may add your own colors, change existing ones, or remove colors that aren't needed.
-blessed_flower, #f7fffc

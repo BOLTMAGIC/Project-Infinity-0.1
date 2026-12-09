@@ -1,2 +1,0 @@
-// Compost colors for dragonlib. You may add your own colors, change existing ones, or remove colors that aren't needed.
-dragon, #c3836f

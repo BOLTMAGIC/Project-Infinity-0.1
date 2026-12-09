@@ -503,6 +503,10 @@
     {
       "item": "botania:livingrock",
       "emc": 32
+    },
+    {
+      "item": "ae2omnicells:quantum_omni_cell_component_1k",
+      "emc": 0
     }
   ]
 }

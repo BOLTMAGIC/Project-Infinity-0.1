@@ -28,6 +28,8 @@ Recipe changes and fixes:
 - replaced Curvy Pipes Huge Energy Pipe with Enderio' Energy Conduit in Creative ME FE Cell craft
 - removed emc from quantum omni components
 - make grass and dirt give Exdeorum's Pebble instead of Botania's Pebble
+- added Infinity 4 recipes to Advanced Awakening altar (thx to iSithin)
+- removed Awakened Supremium Furnace recipes from Advanced Awakening altar
 
 Quests changes:
 

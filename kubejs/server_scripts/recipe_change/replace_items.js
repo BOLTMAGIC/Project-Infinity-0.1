@@ -601,9 +601,7 @@ ServerEvents.recipes((event) => {
   );
   //Ender IO Filled Soul Vials
   event.replaceInput(
-    {
-      output: 'enderio:sentient_ender',
-    },
+    { output: 'enderio:sentient_ender' },
     Item.of(
       'enderio:filled_soul_vial',
       '{BlockEntityTag:{EntityStorage:{Entity:{id:"minecraft:witch"}}}}'
@@ -611,9 +609,7 @@ ServerEvents.recipes((event) => {
     'kubejs:filled_witch_soul_vial'
   );
   event.replaceInput(
-    {
-      output: 'enderio:sentient_ender',
-    },
+    { output: 'enderio:sentient_ender' },
     Item.of(
       'enderio:filled_soul_vial',
       '{BlockEntityTag:{EntityStorage:{Entity:{id:"minecraft:zombie"}}}}'
@@ -621,9 +617,7 @@ ServerEvents.recipes((event) => {
     'kubejs:filled_zombie_soul_vial'
   );
   event.replaceInput(
-    {
-      output: 'enderio:prescient_crystal',
-    },
+    { output: 'enderio:prescient_crystal' },
     Item.of(
       'enderio:filled_soul_vial',
       '{BlockEntityTag:{EntityStorage:{Entity:{id:"minecraft:shulker"}}}}'
@@ -631,9 +625,7 @@ ServerEvents.recipes((event) => {
     'kubejs:filled_shulker_soul_vial'
   );
   event.replaceInput(
-    {
-      output: 'enderio:ender_crystal',
-    },
+    { output: 'enderio:ender_crystal' },
     Item.of(
       'enderio:filled_soul_vial',
       '{BlockEntityTag:{EntityStorage:{Entity:{id:"minecraft:enderman"}}}}'
@@ -641,13 +633,16 @@ ServerEvents.recipes((event) => {
     'kubejs:filled_enderman_soul_vial'
   );
   event.replaceInput(
-    {
-      output: 'enderio:sentient_ender',
-    },
+    { output: 'enderio:sentient_ender' },
     Item.of(
       'enderio:filled_soul_vial',
       '{BlockEntityTag:{EntityStorage:{Entity:{id:"minecraft:villager"}}}}'
     ),
     'kubejs:filled_villager_soul_vial'
+  );
+  event.replaceInput(
+    { output: 'mysticalagradditions:insanium_block' },
+    'mysticalagriculture:supremium_block',
+    'mysticalagriculture:awakened_supremium_block'
   );
 });

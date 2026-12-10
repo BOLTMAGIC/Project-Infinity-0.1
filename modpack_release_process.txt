@@ -1,3 +1,5 @@
+Client:
+
 Make sure every mod is updated in Curseforge except if it's a mod we have locked to a version
 Locked mods:
 - Project Expansion (1.1.3)
@@ -9,7 +11,7 @@ Make sure kubejs\changelog.md is updated with the changelog from kubejs\todo.txt
 
 Delete config, defaultconfigs and kubejs folders from Curseforge instance
 
-Copy config, defaultconfigs and kubejs folders from Github to Curseforge instance
+Copy config, defaultconfigs and kubejs folders and server.dat from Github to Curseforge instance
 
 Launch Curseforge instance
 
@@ -25,6 +27,31 @@ Select
 - kubejs
 - mods
 - resourcepacks
+- server.dat
 
 Export
 
+
+
+
+Server:
+
+First do the client part above !
+
+I am using ServerPackCreator-8-1-2.jar with the configuration "Serverfiles_Project Infinity 0.1.conf"
+
+Select the whole Curseforge instance as the 'Modpack Directory'
+
+Make sure 'Server-files' only has:
+- config
+- defaultconfigs
+- kubejs
+- mods
+
+Click on 'Generate'
+
+Copy "start.ps1" to the newly created serverfiles overriding the existing one
+
+Go into the 'mods' folder
+
+Search for '.disabled' and delete all disabled mods

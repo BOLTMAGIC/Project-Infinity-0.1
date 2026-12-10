@@ -1483,19 +1483,29 @@
 			y: 3.0d
 		}
 		{
+			description: ["Thermal Machines are easy to make but Nuclearcraft Machines are way faster !"]
 			id: "03358A21E22401B0"
-			tasks: [
-				{
-					id: "52EEE36F6D50BC51"
-					item: "thermal:machine_bottler"
-					type: "item"
+			tasks: [{
+				id: "7B602CDAD8A2E337"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "thermal:machine_bottler"
+							}
+							{
+								Count: 1b
+								id: "nuclearcraft:fluid_infuser"
+							}
+						]
+					}
 				}
-				{
-					id: "79A586DDE73DFAFB"
-					item: "nuclearcraft:fluid_infuser"
-					type: "item"
-				}
-			]
+				type: "item"
+			}]
+			title: "Infusing"
 			x: -15.0d
 			y: -2.5d
 		}
@@ -1524,20 +1534,31 @@
 				"{ftbquests.chapter.endgame.quest69.description2}"
 				"{ftbquests.chapter.endgame.quest69.description3}"
 				"{ftbquests.chapter.endgame.quest69.description4}"
+				""
+				"Thermal Machines are easy to make but Nuclearcraft Machines are way faster !"
 			]
 			id: "317EDDB3727E8BCA"
-			tasks: [
-				{
-					id: "56A6B90F047143BD"
-					item: "nuclearcraft:melter"
-					type: "item"
+			tasks: [{
+				id: "310AE6E99371DA6E"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "nuclearcraft:melter"
+							}
+							{
+								Count: 1b
+								id: "thermal:machine_crucible"
+							}
+						]
+					}
 				}
-				{
-					id: "3597B2910AE6AF68"
-					item: "thermal:machine_crucible"
-					type: "item"
-				}
-			]
+				type: "item"
+			}]
+			title: "Melting"
 			x: -15.0d
 			y: 2.5d
 		}

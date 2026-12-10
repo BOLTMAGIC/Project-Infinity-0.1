@@ -22,6 +22,7 @@ Recipe changes and fixes:
 - added element ingot to Advanced Awakening Altar Unobtanium craft
 - removed infinity 1.333, 1.666 and 1.999 crafts from Thermal machines
 - removed molter blizz, basalz and blitz crafts from Thermal machines
+- changed recipe of Network Linker from Masterful Machinery
 
 Quests changes:
 - Fixed Blood Magic questline "Ways of making Blood" quest error

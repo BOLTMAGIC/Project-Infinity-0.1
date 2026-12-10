@@ -796,7 +796,7 @@ ServerEvents.recipes((event) => {
 
   //#region Misc
   create3x3(event, 'mm:network_linker', [
-    'projectexpansion:purple_emc_link',
+    'universalbulkcell:universal_bulk_cell',
     'allthemodium:allthemodium_ingot',
     'wcwt:wireless_comprehensive_work_terminal',
     'kubejs:infinity_1',

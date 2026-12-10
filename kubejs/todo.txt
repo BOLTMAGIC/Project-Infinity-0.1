@@ -44,3 +44,4 @@ Other changes:
 - added logfilters config back without the log breaking config
 - added a script which prevents higher tier then Ultimate Mekanism Logistical Transporters from being created when right clicking with alloys (thanks to solardaisy!)
 - made flowline max speed closer to Curvy Pipes
+- new textures for Water Ingot, Earth Ingot and Air Ingot (thx to setl1!)

@@ -1487,29 +1487,17 @@
 			y: 3.0d
 		}
 		{
-			description: ["Thermal Machines are easy to make but Nuclearcraft Machines are way faster !"]
 			id: "03358A21E22401B0"
-			tasks: [{
-				id: "7B602CDAD8A2E337"
-				item: {
-					Count: 1
-					id: "itemfilters:or"
-					tag: {
-						items: [
-							{
-								Count: 1b
-								id: "thermal:machine_bottler"
-							}
-							{
-								Count: 1b
-								id: "nuclearcraft:fluid_infuser"
-							}
-						]
-					}
-				}
+			rewards: [{
+				id: "2E2BD716D5F111DA"
+				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
-			title: "Infusing"
+			tasks: [{
+				id: "4CE38297DF501CBC"
+				item: "nuclearcraft:fluid_infuser"
+				type: "item"
+			}]
 			x: -15.0d
 			y: -2.5d
 		}
@@ -1538,31 +1526,18 @@
 				"{ftbquests.chapter.endgame.quest69.description2}"
 				"{ftbquests.chapter.endgame.quest69.description3}"
 				"{ftbquests.chapter.endgame.quest69.description4}"
-				""
-				"Thermal Machines are easy to make but Nuclearcraft Machines are way faster !"
 			]
 			id: "317EDDB3727E8BCA"
-			tasks: [{
-				id: "310AE6E99371DA6E"
-				item: {
-					Count: 1
-					id: "itemfilters:or"
-					tag: {
-						items: [
-							{
-								Count: 1b
-								id: "nuclearcraft:melter"
-							}
-							{
-								Count: 1b
-								id: "thermal:machine_crucible"
-							}
-						]
-					}
-				}
+			rewards: [{
+				id: "1229F87B2728B52C"
+				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
-			title: "Melting"
+			tasks: [{
+				id: "037AEB0A5D79BC9C"
+				item: "nuclearcraft:melter"
+				type: "item"
+			}]
 			x: -15.0d
 			y: 2.5d
 		}

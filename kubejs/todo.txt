@@ -17,10 +17,8 @@ Known issues:
 
 Mod Info:
 - MODS CHANGES:
-    - KotlinForForge got downgraded to 4.12.0-all   
 
 - MODS REMOVED:
-    - Sleepium
 
 ----------
 Recipe changes and fixes:
@@ -35,6 +33,7 @@ Recipe changes and fixes:
 - added element ingot to Advanced Awakening Altar Unobtanium craft
 
 Quests changes:
+- Fixed Blood Magic "Ways of making Blood" error
 
 Other changes:
 - added logfilters config back without the log breaking config

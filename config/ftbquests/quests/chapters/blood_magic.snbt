@@ -1817,7 +1817,8 @@
 				"{ftbquests.chapter.blood_magic.quest51.description11}"
 				""
 				"{ftbquests.chapter.blood_magic.quest51.description12}"
-				"[\"\",{\"translate\":\"ftbquests.chapter.blood_magic.quest51.rich_description1\"},{\"underlined\":1,\"translate\":\"ftbquests.chapter.blood_magic.quest51.rich_description2\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"47A2D3F9F4B9DFE7\"},{\"translate\":\"ftbquests.chapter.blood_magic.quest51.rich_description3\"}}]"
+				""
+				"[\"\",{\"translate\":\"ftbquests.chapter.blood_magic.quest51.rich_description1\"},{\"underlined\":true,\"translate\":\"ftbquests.chapter.blood_magic.quest51.rich_description2\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"47A2D3F9F4B9DFE7\"}},{\"translate\":\"ftbquests.chapter.blood_magic.quest51.rich_description3\"}]"
 				""
 				"{ftbquests.chapter.blood_magic.quest51.description14}"
 			]

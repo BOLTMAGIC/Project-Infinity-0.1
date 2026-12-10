@@ -1,3 +1,27 @@
+# 0.0.53.2
+
+## Mods Updated
+
+* Collections Of Optimizations `6.0.15` -> `6.0.16` (`collections_of_optimizations-6.0.15-all.jar` -> `collections_of_optimizations-6.0.16-all.jar`)
+* EntityCulling `1.12.2` -> `1.12.3` (`entityculling-forge-1.12.2-mc1.20.1.jar` -> `entityculling-forge-1.12.3-mc1.20.1.jar`)
+* FastChunkGen `0.48` -> `0.49` (`fastchunkgen-0.48-all.jar` -> `fastchunkgen-0.49-all.jar`)
+* Insane AE2 Addons `3.2.4` -> `3.2.5` (`insaneae2addons-3.2.4.jar` -> `insaneae2addons-3.2.5.jar`)
+* Journeymap `1.20.1-6.0.8` -> `1.20.1-6.0.9` (`journeymap-forge-1.20.1-6.0.8.jar` -> `journeymap-forge-1.20.1-6.0.9.jar`)
+* Masterful Machinery `3-1.20.1-0.1.36.8` -> `3-1.20.1-0.1.36.9` (`MasterfulMachinery-3-1.20.1-0.1.36.8.jar` -> `MasterfulMachinery-3-1.20.1-0.1.36.9.jar`)
+* MezzConfig `0.7.1` -> `0.7.3` (`mezz_config-1.20.1-forge-0.7.1.jar` -> `mezz_config-1.20.1-forge-0.7.3.jar`)
+* Moog's Structure Lib `4.1.0` -> `4.1.1` (`MoogsStructureLib-forge-1.20-4.1.0.jar` -> `MoogsStructureLib-forge-1.20-4.1.1.jar`)
+* Multibuilder Tool `1.0.32` -> `1.0.34` (`MultiBuilderTool-1.20.1-1.0.32.jar` -> `MultiBuilderTool-1.20.1-1.0.34.jar`)
+* Nuclearcraft Neoteric `1.2.39` -> `1.2.40` (`NuclearCraft-1.20.1-1.2.39.jar` -> `NuclearCraft-1.20.1-1.2.40.jar`)
+* Polycore `0.5.1` -> `0.6.0` (`polycore-forge-1.20-1.20.1-0.5.1.jar` -> `polycore-forge-1.20-1.20.1-0.6.0.jar`)
+* Sophisticated Backpacks `3.26.24.2275` -> `3.26.26.2283` (`sophisticatedbackpacks-1.20.1-3.26.24.2275.jar` -> `sophisticatedbackpacks-1.20.1-3.26.26.2283.jar`)
+* Sophisticated Core `1.5.44.2519` -> `1.5.47.2523` (`sophisticatedcore-1.20.1-1.5.44.2519.jar` -> `sophisticatedcore-1.20.1-1.5.47.2523.jar`)
+* Void Lords `1.1.0` -> `1.1.2` (`void_lords-1.1.0.jar` -> `void_lords-1.1.2.jar`)
+* Warden Plus `0.3.2` -> `0.4.0` (`wardenplus-1.20.1-forge-0.3.2.jar` -> `wardenplus-1.20.1-forge-0.4.0.jar`)
+
+## Mods Removed
+
+* FTB Quests Localizer (`3.2.0`) (`ftbquestlocalizer-1.20.1-forge-3.2.0.jar`)
+
 # 0.0.53.1
 
 ## Mods Updated

@@ -177,7 +177,11 @@
 				"09E417572962783A"
 				"1C55B400F87F2E30"
 			]
-			description: ["{ftbquests.chapter.endgame.quest5.description1}"]
+			description: [
+				"The Advanced Awakening altar is WAY faster than Fusion crafting."
+				""
+				"Switch to that as soon as you can afford it."
+			]
 			id: "1CCDE53F4A707C91"
 			rewards: [{
 				id: "67D1924670C89BBA"
@@ -302,7 +306,7 @@
 		}
 		{
 			dependencies: ["7B5143F86F4FAC74"]
-			description: ["{ftbquests.chapter.endgame.quest9.description1}"]
+			description: ["Crafting recipe is work in progress !"]
 			id: "3B7AEEE67CA9D3BC"
 			rewards: [{
 				id: "7978AB8FAF670CF9"

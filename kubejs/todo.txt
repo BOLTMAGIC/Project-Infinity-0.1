@@ -36,6 +36,7 @@ Quests changes:
 - Fixed Blood Magic questline "Ways of making Blood" quest error
 - Fixed Voidminers questline "Tier 9 - Ultimate miner" quest error
 - Changed Endgame questline "Infinity 1.333, 1.666 and 1.999" quests dependencies requiring both Thermal and NC machines to require either
+- Fixed Endgame questline Infinity 4 and Infinity 8 descriptions
 
 Other changes:
 - added logfilters config back without the log breaking config

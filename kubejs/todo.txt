@@ -33,7 +33,8 @@ Recipe changes and fixes:
 - added element ingot to Advanced Awakening Altar Unobtanium craft
 
 Quests changes:
-- Fixed Blood Magic "Ways of making Blood" error
+- Fixed Blood Magic questline "Ways of making Blood" quest error
+- Fixed Voidminers questline "Tier 9 - Ultimate miner" quest error
 
 Other changes:
 - added logfilters config back without the log breaking config

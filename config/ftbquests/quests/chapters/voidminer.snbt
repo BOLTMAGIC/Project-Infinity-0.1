@@ -1117,7 +1117,7 @@
 				""
 				""
 				""
-				"[\"\",{\"translate\":\"ftbquests.chapter.voidminer.quest25.rich_description1\"},{\"underlined\":1,\"translate\":\"ftbquests.chapter.voidminer.quest25.rich_description2\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"49F7A2C0AB76A359\"},{\"translate\":\"ftbquests.chapter.voidminer.quest25.rich_description3\"}}]"
+				"[\"\",{\"translate\":\"ftbquests.chapter.voidminer.quest25.rich_description1\"},{\"underlined\":true,\"translate\":\"ftbquests.chapter.voidminer.quest25.rich_description2\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"49F7A2C0AB76A359\"}},{\"translate\":\"ftbquests.chapter.voidminer.quest25.rich_description3\"}]"
 			]
 			id: "1680C380DBB6EC24"
 			rewards: [{

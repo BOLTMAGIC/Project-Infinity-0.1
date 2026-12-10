@@ -1,0 +1,27 @@
+Make sure every mod is updated in Curseforge except if it's a mod we have locked to a version
+Locked mods:
+- Project Expansion (1.1.3)
+- Kotlin for Forge (4.12.0-all)
+
+Make sure lang files in kubejs\assets\kubejs\lang have the right modpack version
+
+Make sure kubejs\changelog.md is updated with the changelog from kubejs\todo.txt
+
+Delete config, defaultconfigs and kubejs folders from Curseforge instance
+
+Copy config, defaultconfigs and kubejs folders from Github to Curseforge instance
+
+Launch Curseforge instance
+
+Make sure the changelog is displayed properly, do not close it with the button, close the game directly
+
+Right click the Curseforge instance > Share Profile > Export as .zip file
+
+Profile name = "Project Infinity 0.1 VERSION" i.e "Project Infinity 0.1 0.0.53.2"
+
+Select
+- config
+- defaultconfigs
+- kubejs
+- mods
+- resourcepacks

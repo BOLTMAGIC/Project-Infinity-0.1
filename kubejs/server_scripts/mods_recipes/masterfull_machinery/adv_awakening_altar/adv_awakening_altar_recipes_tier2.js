@@ -292,6 +292,14 @@ MMEvents.createProcesses((event) => {
     .input({
       type: 'mm:input/consume',
       ingredient: {
+        type: 'mm:item',
+        item: 'kubejs:element_ingot',
+        count: 4,
+      },
+    })
+    .input({
+      type: 'mm:input/consume',
+      ingredient: {
         type: 'mm:energy',
         amount: 200000000,
       },

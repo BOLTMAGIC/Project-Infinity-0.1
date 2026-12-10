@@ -32,6 +32,7 @@ Recipe changes and fixes:
 - removed Awakened Supremium Furnace recipes from Advanced Awakening altar
 - removed Restonia Crystal Block catalyst in Mechanical Empowerer Tier 2 Restonia Crystal Block recipe
 - make insanium block recipe use Awakened Supremium Blocks
+- added element ingot to Advanced Awakening Altar Unobtanium craft
 
 Quests changes:
 

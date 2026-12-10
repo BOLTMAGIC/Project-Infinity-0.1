@@ -7,7 +7,9 @@ Known issues:
 
 Mod Info:
 - MODS CHANGES:
-    - See https://github.com/BOLTMAGIC/Project-Infinity-0.1/blob/main/mods_info.md 
+    - See https://github.com/BOLTMAGIC/Project-Infinity-0.1/blob/main/mods_info.md
+- MODS that will be removed in 0.0.54.0:
+    - Modular Router
 
 ----------
 Recipe changes and fixes:

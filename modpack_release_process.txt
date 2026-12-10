@@ -29,7 +29,7 @@ Select
 - resourcepacks
 - server.dat
 
-Export
+Export > that's what goes to Curseforge
 
 
 
@@ -55,3 +55,7 @@ Copy "start.ps1" to the newly created serverfiles overriding the existing one
 Go into the 'mods' folder
 
 Search for '.disabled' and delete all disabled mods
+
+Rename the folder correctly (Serverfiles_Project_Infinity_0.1_VERSION)
+
+.zip the folder > that's what goes to Curseforge

@@ -33,7 +33,7 @@ ServerEvents.recipes((event) => {
   event.replaceInput(
     { input: 'alltheores:diamond_gear' },
     'alltheores:diamond_gear',
-    'industrialforegoing:diamond_gear'
+    'thermal:diamond_gear'
   );
   event.replaceInput(
     { input: 'industrialforegoing:diamond_gear' },

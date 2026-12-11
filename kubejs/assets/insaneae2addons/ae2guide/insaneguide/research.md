@@ -88,7 +88,7 @@ Custom blocks adding Computation just for this Modpack:
 * Neutronium Block = 25
 * Infinity Block (avaritia) = 52
 
-You need 8 Infinity Blocks to research Infinity 9 ingot.
+You need 3 Infinity Blocks to research Infinity 9 ingot.
 
 ---
 

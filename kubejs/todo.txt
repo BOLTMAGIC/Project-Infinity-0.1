@@ -4,11 +4,8 @@ finish quests high prio
 draconic evolution armor and upgrades recipe change
 https://www.curseforge.com/minecraft/mc-mods/kryzenth
 https://www.curseforge.com/minecraft/mc-mods/antarchy
-https://www.curseforge.com/minecraft/mc-mods/ae2-catalyst-patterns
-https://www.curseforge.com/minecraft/mc-mods/lattice-for-ae2
-https://www.curseforge.com/minecraft/mc-mods/trading-cards
 ----------
-changelog v. 0.0.53.2
+changelog v. 0.0.53.3
 
 MAKE A BACKUP AND UPDATE TO A NEW INSTANCE!!!
 
@@ -22,27 +19,11 @@ Mod Info:
 
 ----------
 Recipe changes and fixes:
-- removed all tags from Industrial Foregoing's gears so it stops appearing in recipes instead of Thermal gears
-- replaced Curvy Pipes Huge Energy Pipe with Enderio' Energy Conduit in Creative ME FE Cell craft
-- removed emc from quantum omni components
-- make grass and dirt give Exdeorum's Pebble instead of Botania's Pebble
-- added Infinity 4 recipes to Advanced Awakening altar (thx to iSithin)
-- removed Awakened Supremium Furnace recipes from Advanced Awakening altar
-- removed Restonia Crystal Block catalyst in Mechanical Empowerer Tier 2 Restonia Crystal Block recipe
-- make insanium block recipe use Awakened Supremium Blocks
-- added element ingot to Advanced Awakening Altar Unobtanium craft
-- removed infinity 1.333, 1.666 and 1.999 crafts from Thermal machines
-- removed molter blizz, basalz and blitz crafts from Thermal machines
-- changed recipe of Network Linker from Masterful Machinery
+- fixed diamond gear recipes and tags
+- 
 
 Quests changes:
-- Fixed Blood Magic questline "Ways of making Blood" quest error
-- Fixed Voidminers questline "Tier 9 - Ultimate miner" quest error
-- Changed Endgame questline "Infinity 1.333, 1.666 and 1.999" quests dependencies requiring both Thermal and NC machines to require either
-- Fixed Endgame questline Infinity 4 and Infinity 8 descriptions
+- 
 
 Other changes:
-- added logfilters config back without the log breaking config
-- added a script which prevents higher tier then Ultimate Mekanism Logistical Transporters from being created when right clicking with alloys (thanks to solardaisy!)
-- made flowline max speed closer to Curvy Pipes
-- new textures for Water Ingot, Earth Ingot and Air Ingot (thx to setl1!)
+- 

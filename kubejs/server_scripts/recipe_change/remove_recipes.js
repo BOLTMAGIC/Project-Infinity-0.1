@@ -585,7 +585,6 @@ const removeRecipebyRecipeID = [
   'avaritia:neutron_horse_armor',
   'molecularmanipulator:transfinite_compute_nexus',
   'mm:network_linker',
-  'molecularmanipulator:molecular_manipulator',
   'functionalstorage:oak_drawer_alternate_x2',
   'functionalstorage:oak_drawer_alternate_x4',
   'molecularmanipulator:assembler_matrix_molecular_core',

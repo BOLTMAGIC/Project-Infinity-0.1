@@ -31,6 +31,16 @@ ServerEvents.recipes((event) => {
     'kubejs:fake_philosophers_stone'
   );
   event.replaceInput(
+    { input: 'alltheores:diamond_gear' },
+    'alltheores:diamond_gear',
+    'industrialforegoing:diamond_gear'
+  );
+  event.replaceInput(
+    { input: 'industrialforegoing:diamond_gear' },
+    'industrialforegoing:diamond_gear',
+    'thermal:diamond_gear'
+  );
+  event.replaceInput(
     { output: 'draconicevolution:creative_capacitor' },
     'draconicevolution:chaotic_capacitor',
     'kubejs:chaotic_capacitor'

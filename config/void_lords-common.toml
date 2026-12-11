@@ -70,6 +70,10 @@
 	creativeCanBuild = true
 	#Play custom music during the Warden fight
 	bossMusic = true
+	#Generate the Void Cathedral in new chunks (turn off for skyblock/void worlds)
+	generateCathedral = false
+	#Generate the Ancient City in new chunks
+	generateAncientCity = true
 
 [ulthaar]
 

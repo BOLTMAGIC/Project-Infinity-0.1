@@ -159,9 +159,7 @@ ServerEvents.tags('item', (event) => {
     'forge:glass',
     ['botania:mana_glass', 'botania:elf_glass']
   );
-  
-  event.removeAllTagsFrom(['industrialforegoing:iron_gear', 'industrialforegoing:gold_gear', 'industrialforegoing:diamond_gear'])
-});
+  });
 
 //add Tags to Fluids
 ServerEvents.tags('fluid', (event) => {

@@ -36,7 +36,7 @@
 	#Range: 8 ~ 256
 	bossBarRange = 48
 
-#转化设置：自然生成的都是普通监守者，用物品右键转化 / Conversion: natural Wardens are vanilla, right click with an item to convert
+#转化设置：默认自然生成的都是普通监守者并可用物品右键转化，也可开启将所有监守者自动改为强化版本 / Conversion: by default natural Wardens are vanilla and converted by right-clicking with an item, or enable converting all Wardens automatically
 [conversion]
 	#是否允许右键转化 / Allow right click conversion
 	enabled = true
@@ -48,6 +48,8 @@
 	enderItem = "minecraft:ender_pearl"
 	#生存模式下是否消耗物品 / Consume the item in survival
 	consumeItem = true
+	#是否将所有普通监守者自动改为强化版（末影监守者）；开启后自然生成与已加载的普通监守者都会直接变为末影监守者，未命名且脱战后仍按原版逻辑钻地消失 / Automatically turn all vanilla Wardens into the enhanced version (Ender Warden); applies to newly spawned and loaded vanilla Wardens, while unnamed ones still dig away after leaving combat
+	enhanceAllWardens = false
 
 #末影监守者设置 / Ender Warden settings
 [ender]

@@ -873,7 +873,7 @@
 	spreadEntityTicks = true
 	#When the game runs far faster than a mob's pose needs to change, build each mob's model once every few frames and draw the same model again in between, moved to where the mob and the camera are this frame. At several hundred frames per second most of the frame goes into posing and building the same mobs again and again, and a screen can only show a new pose once per refresh, so each mob is rebuilt at least once per monitor refresh (at least 120 times a second) and only the frames in between reuse it. Below about twice the refresh rate, and with a shader pack, every frame builds every mob as before. Players, leashed or glowing mobs and any mob whose renderer draws outside the shared buffers are always built every frame. Client.
 	reuseEntityMeshes = false
-	#The same as reuseEntityMeshes for block entities with a renderer, such as chests, banners, signs, statues and notice boards: each is built at least once per monitor refresh and drawn again from that build on the frames in between. Castles and villages hold hundreds of them, and drawing them is most of what a frame does there. Client.
+	#The same as reuseEntityMeshes for block entities with a renderer, such as chests, banners, signs, statues and notice boards: each is built at least once per monitor refresh, and once two builds in a row come out the same it is drawn again from that build on the frames in between. Anything that moves from frame to frame, like a spinning core, an opening chest or a mob spawner, is built every frame. Castles and villages hold hundreds of them, and drawing them is most of what a frame does there. Client.
 	reuseBlockEntityMeshes = true
 	#With reuseEntityMeshes on, a mob shorter than this many pixels on your screen gets a new pose half as often, and one under half this height a third as often. It still moves smoothly every frame; only its limbs and animation step a little less often, which is hard to see at that size. Worked out from the mob's size, its distance, your field of view and window height. Below twice the refresh rate only mobs under half this height are drawn this way, and never under 30 poses a second. 0 turns this off. Client.
 	#Range: 0 ~ 2000
@@ -946,6 +946,10 @@
 	sleepIdleArrows = true
 	#Armor stands that stand still and have nothing wrong with them stop running their whole living entity tick. They wake up when a player uses or hits one, when its equipment or data changes, when it is moved, or when the block under it, water or fire changes. Server.
 	sleepIdleArmorStands = true
+	#Skip keyframe animations whose weight has faded to nothing. Every keyframe mob runs its walk cycle on every frame scaled by how fast it is moving, and mods that blend idle, sit or sleep animations run every one of them scaled by a fade weight, switched on or not. Neither weight ever gets back to zero once it has been used: it decays until it sticks at the smallest float there is, so a mob that has ever walked works out every bone of its walk animation forever while standing still, on the processor's slow path for tiny numbers, and adds nothing visible. Animations applied with a weight below one millionth are skipped, which moves a bone by less than a ten thousandth of a model pixel. Only animations made purely of the vanilla position, rotation and scale channels are skipped, since those only ever add the weighted value to the part. Client.
+	skipFadedKeyframeAnimations = true
+	#Only look through parked block entities again when the server's list of block ticking chunks has changed, and once a second as a safety net. Which chunks tick blocks only changes when that list changes, so a parked block entity still wakes up on the same tick its chunk starts ticking again, but standing still no longer checks every parked chunk on every tick. Needs parkServerBlockEntities.
+	unparkOnTickingChange = true
 
 #Xaero's World Map patches.
 [xaeroworldmap]
@@ -1523,6 +1527,8 @@
 	fastIncapacitatedCheck = true
 	#Keep the empty per thread capture list of the pity loot code instead of throwing it away after every loot roll. The stock code removes the thread local whenever the list is empty, so the next loot table of every roll built a brand new ArrayDeque. The list is already empty when that happens, so keeping it is the same as starting with a fresh one.
 	reusePityLootDeque = true
+	#Skip the Hivemind swarm check while no Simply Swords bee exists in a dimension. The stock check walks every entity in every dimension once per tick looking for a swarm bee. With this on, bees are counted as they enter and leave the world, and the full check only runs while at least one is present, so swarms behave exactly the same.
+	skipSwarmScanWithoutBees = true
 
 #Celestisynth patches.
 [celestisynth]
@@ -2595,4 +2601,50 @@
 [ftblibrary]
 	#Look up and parse the sidebar button JSON files of every mod on a background thread while the resources reload. The sidebar buttons are still built and announced to other mods on the main thread, in the same order, from the same parsed data; any file that cannot be prepared is read the old way. Client.
 	prepareSidebar = true
+
+#Hedge's Bestiary patches.
+[hedgesbestiary]
+	#Stop every Hedge's Bestiary egg from resending itself to the client on every tick. The egg's block entity tells the level its block changed on every server tick of its whole hatch countdown, which queues a block update and a block entity packet to every player tracking that chunk, and the packet carries an empty tag because the mod's update tag never includes its own data. The client then marks the egg's chunk section for a rebuild on receipt, twenty times a second per egg. It also flags itself changed every tick, which pokes the four neighbouring blocks for comparators even though an egg gives no comparator signal; that becomes a plain mark that the chunk needs saving. The countdown is still saved and the cracking stages still show, since those go through the block state.
+	skipEggBlockSync = true
+	#Fix the Dawn Dove and Zappet rebuilding their navigation every tick. Their flight tick swaps in the flying navigator, move control and look control whenever the current navigator is not the ground one while they are on the ground, and the other way round in the air, so from spawning or loading until their first flight they allocate a fresh set of all three on every tick on both sides and drop whatever path they were following. With this on they get the navigator that matches whether they are flying, which is what they already have after their first landing.
+	fixFlyerNavigationLoop = true
+	#Check whether a mob can be tempted at all before looking for a player holding its food. The mod's tempt goal searches for the nearest player every other tick for nine of its mobs and only then checks whether breeding needs the mob to be tamed, which throws the search away for every wild one. The answer is the same.
+	temptCheckTameFirst = true
+	#Build the Zappet's zap beam render type once per texture instead of on every frame the beam is drawn. Client.
+	cacheBeamRenderType = true
+	#Ticks between the Tearacuda's searches for predators to flee from. The stock goal collects every living entity in a twenty block wide box every other tick for every Tearacuda, and they swim in schools of up to eight. They start fleeing a few ticks later. Goals only run on even ticks, so odd values round down. 2 is stock.
+	#Range: 2 ~ 40
+	tearacudaFleeScanInterval = 4
+	#How many times less often the mod's predators look for prey. The Dawn Dove, Ferocetus, Burodon, Spotted Striker and Blurpum collect every living entity within their follow range, up to sixty blocks for the Dawn Dove, and then filter by their prey list, on average every tenth tick each. They pick up prey a little later. Only their hunting goals are affected, not their aggression towards players or their response to being hit. 1 is stock.
+	#Range: 1 ~ 10
+	huntingScanSlowdown = 2
+
+#Monster Expansion patches.
+[monsterexpansion]
+	#Skip the nearby entity list Monster Expansion's large monsters rebuild every half second. The Rakoth, Rhyza, Skrythe, Ignathos and Leivekilth collect every living entity in a 129 block wide box every ten ticks into a list that nothing in the mod ever reads. Behaviour is unchanged.
+	skipUnreadNearbyScan = true
+	#Only copy the screen for Monster Expansion's refraction effects while something draws with them. Without a shader pack the mod blits the whole frame into two extra screen-sized textures on every frame, once after cutout blocks and once after entities, whether or not anything uses them, and nothing in the current version does. With this on a copy starts the first time a refraction effect asks for it and stops two seconds after the last request. Client.
+	captureSceneOnDemand = true
+	#Do not post the per-tick living entity event for the hitbox parts of Monster Expansion's large monsters. Each part is a full living entity, so every mod's living tick handler ran for every part on both sides every tick. Parts have no health, effects or AI of their own and the mod never listens for the event on them.
+	skipPartLivingTickEvent = true
+
+#Luminous Beasts patches.
+[luminousbeasts]
+	#Stop every Luminous Beasts mob from rebuilding its size on every tick. All thirty nine of them end their base tick with a call to refresh their dimensions, on both sides, even though their size is a fixed multiple of the entity type's and never changes. Each of those calls fires Forge's entity size event through every listener on it and then rebuilds the bounding box from the position. With this on that one call is skipped when the size it would set is the size the mob already has. Every other refresh, such as the one the game does when a mob changes pose, still runs as before.
+	skipRedundantDimensionRefresh = true
+	#Reuse the model, animation and texture locations of the mod's GeckoLib models instead of building new ones every frame. Every one of its thirty nine models parses a fresh resource location each time GeckoLib asks for one, which happens several times per mob per frame. Client.
+	reuseModelLocations = true
+	#Stop the mod's animation sync handler working through every living entity in the world. It listens on the living tick event, which fires for every living entity on both sides every tick, and checks each one against all thirty nine of its mob classes in turn before doing nothing for anything that is not one of its own. With this on anything that is not a Luminous Beasts mob is turned away with a single cached class check, and its own mobs get exactly the stock handling.
+	skipForeignAnimationSync = true
+	#Build the tags two of the mod's tick handlers check once instead of on every check. The Tree Ent, Cherry Tree Ent and Gilded Ent look for leaves to break around them on every tick while they have a target, and each of their eighty block checks parses the tag name and looks the tag up again. The mod's boat handler runs for every living entity that is riding something, on both sides every tick, which includes every player on a horse and every villager in a boat or minecart, and it parses and looks up its tag each time before testing it. The tags and the answers are the same.
+	cacheProcedureTags = true
+	#Reuse one finished GeckoLib animation per name for the mod's animation controllers instead of building a new one every frame. Every mob's movement, attack and procedure controllers start a fresh animation builder, a list and a stage on each frame they are asked what to play, only for GeckoLib to compare it with the one already playing and throw it away when they match. GeckoLib only ever reads a built animation, so a shared copy plays exactly the same. Client.
+	shareAnimationBuilds = true
+	#Draw only the parts of a mob's glow layer that can actually glow. Twenty seven of the mod's mobs draw their whole model a second time for the glowing overlay, cube by cube, while most of their glow textures light only a few pixels, often just two to ten for the eyes, and everything else is fully transparent black. In the glow render type a fully transparent black texel adds nothing to the image, with or without shaders. With this on the glow pass reads its texture once, works out which faces of the model sample nothing but those texels, and skips them, so only the glowing faces are drawn. Animated glow textures and any texture it cannot read are drawn in full as before, a resource pack that changes the texture is picked up on reload, and the texture actually bound is the one checked, so texture variants from other mods are respected. Client.
+	cullDarkGlowQuads = true
+
+#FDLib patches.
+[fdlib]
+	#Check finished boss music streams on the sound thread instead of the render thread. FDLib keeps a list of the streaming sounds it is timing, and at the end of every single frame it asks OpenAL about each of them from the render thread. Every other OpenAL call in the game is made from the sound thread, so whenever the audio mixer is busy the frame simply stops and waits for it, which shows up as small hitches while music or long sounds are playing. With this on the same check is handed to the sound thread, at most four times a second and only while FDLib is timing a stream, so the frame never waits on the audio mixer. Finished streams are forgotten up to a quarter of a second later than before. Turn it off for stock behaviour.
+	sweepSourcesOnSoundThread = true
 

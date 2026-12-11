@@ -3,6 +3,7 @@
   "worldgenPoolThreads": 0,
   "worldgenPoolPriority": 5,
   "parallelStagesEnabled": false,
+  "parallelMinCores": 2,
   "fastAquiferEnabled": false,
   "parityRecordTerrain": true,
   "profilerEnabled": true,
@@ -26,5 +27,8 @@
   "guardSpawnLimit": true,
   "guardSpawnPercent": 50,
   "guardSimDistance": false,
-  "guardSimDistanceMin": 6
+  "guardSimDistanceMin": 6,
+  "guardExclusions": [],
+  "conflictIgnoredMods": [],
+  "conflictForcedOff": []
 }

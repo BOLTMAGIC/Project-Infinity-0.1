@@ -1,4 +1,4 @@
-// 1.20.1	2026-10-19T15:32:12.816586	Loot Tables
+// 1.20.1	2026-12-11T14:49:05.2440664	Loot Tables
 8fd2dc470e136f381e9a88e5277f3ef56152a284 data/mm/loot_tables/blocks/advanced_awakening_altar_controller.json
 90efe6c65cd1874e8957a020f9b3b8f79ae746ca data/mm/loot_tables/blocks/auto_crusher_controller.json
 3ca4380d19afdf65f094bb740d66ce15695ac40e data/mm/loot_tables/blocks/auto_sieve_controller.json
@@ -35,7 +35,6 @@ eac9c1d31d587ec391ac0f9d64251ed7b2b9642e data/mm/loot_tables/blocks/gigantic_flu
 180da6bad76532a2e8dc034b304917e70650abc6 data/mm/loot_tables/blocks/gigantic_fluid_port_output.json
 ebbb5ada0437c177340bf341a5b84cdde5d80710 data/mm/loot_tables/blocks/gigantic_item_port_input.json
 ba6182052e675fb3420f01f4820b8dfbf4e8181c data/mm/loot_tables/blocks/gigantic_item_port_output.json
-a7d96bcbcba12cf51b2f4479b62f7967228c59e5 data/mm/loot_tables/blocks/infinity_cell_factory_controller.json
 e28481e44f411eb194f4e8d29c16446f3f975a86 data/mm/loot_tables/blocks/infinity_crucible_controller.json
 a2d438670fb118112979aee42efdfc45de3b8e46 data/mm/loot_tables/blocks/loot_fabrication_plant_controller.json
 94678bb171d026edf158415f2a99e886b0095fbc data/mm/loot_tables/blocks/mechanical_empowerer_controller.json

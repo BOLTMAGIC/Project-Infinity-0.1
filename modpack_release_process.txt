@@ -15,7 +15,11 @@ Copy config, defaultconfigs and kubejs folders and server.dat from Github to Cur
 
 Launch Curseforge instance
 
-Make sure the changelog is displayed properly, do not close it with the button, close the game directly
+Make sure the changelog is displayed properly, exit the game
+
+Delete config, defaultconfigs and kubejs folders from Curseforge instance
+
+Copy config, defaultconfigs and kubejs folders and server.dat from Github to Curseforge instance
 
 Right click the Curseforge instance > Share Profile > Export as .zip file
 

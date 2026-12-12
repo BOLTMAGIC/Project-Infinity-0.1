@@ -1,3 +1,19 @@
+# 0.0.53.3
+
+## Mods Updated
+
+* Better P2P `1.5.0` -> `1.6.0` (`betterp2p-1.5.0-forge.jar` -> `betterp2p-1.6.0-forge.jar`)
+* Bygone Nether `1.3.2` -> `1.4.0` (`bygonenether-1.3.2-1.20.x.jar` -> `bygonenether-1.4.0-1.20.1-forge.jar`)
+* Collections Of Optimizations `6.0.16` -> `6.0.19` (`collections_of_optimizations-6.0.16-all.jar` -> `collections_of_optimizations-6.0.19-all.jar`)
+* FastChunkGen `0.49` -> `0.50` (`fastchunkgen-0.49-all.jar` -> `fastchunkgen-0.50-all.jar`)
+* Fastvancements `1.3` -> `1.4` (`fastvancements-1.3.jar` -> `fastvancements-1.4.jar`)
+* FTB Chunks `2001.3.8` -> `2001.3.9` (`ftb-chunks-forge-2001.3.8.jar` -> `ftb-chunks-forge-2001.3.9.jar`)
+* MoogsNetherStructures `3.1.0` -> `3.2.0` (`MoogsNetherStructures-universal-1.20-3.1.0.jar` -> `MoogsNetherStructures-universal-1.20-3.2.0.jar`)
+* Packaged Exact Inputs `1.1.1` -> `1.2.2` (`PackagedExactInputs-1.20.1-1.1.1.jar` -> `PackagedExactInputs-1.20.1-1.2.2.jar`)
+* Sophisticated Backpacks `3.26.26.2283` -> `3.26.27.2293` (`sophisticatedbackpacks-1.20.1-3.26.26.2283.jar` -> `sophisticatedbackpacks-1.20.1-3.26.27.2293.jar`)
+* Sophisticated Storage `1.5.28.2262` -> `1.5.29.2277` (`sophisticatedstorage-1.20.1-1.5.28.2262.jar` -> `sophisticatedstorage-1.20.1-1.5.29.2277.jar`)
+* Void Lords `1.1.2` -> `1.1.3` (`void_lords-1.1.2.jar` -> `void_lords-1.1.3.jar`)
+
 # 0.0.53.2
 
 ## Mods Updated

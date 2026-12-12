@@ -24,6 +24,7 @@ Recipe changes and fixes:
 
 Quests changes:
 - removed Botania's Pebble from The Begining quesline; added Exdeorum's Pebble
+- made Hostile Neural Networks quests weakly match NBT so that every data model is accepted
 
 Other changes:
 - 

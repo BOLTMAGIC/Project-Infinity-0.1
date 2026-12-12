@@ -333,6 +333,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -5.5d
 			y: 9.5d
@@ -367,6 +368,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: 0.5d
 			y: 13.5d
@@ -401,6 +403,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -0.5d
 			y: 8.5d
@@ -435,6 +438,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -0.5d
 			y: 13.5d
@@ -469,6 +473,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: 0.5d
 			y: 10.5d
@@ -503,6 +508,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -3.5d
 			y: 11.5d
@@ -537,6 +543,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -5.5d
 			y: 10.5d
@@ -571,6 +578,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -4.5d
 			y: 10.5d
@@ -605,6 +613,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -0.5d
 			y: 10.5d
@@ -639,6 +648,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -1.5d
 			y: 14.5d
@@ -673,6 +683,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -3.5d
 			y: 13.5d
@@ -706,6 +717,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -2.5d
 			y: 13.5d
@@ -740,6 +752,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: 1.5d
 			y: 10.5d
@@ -774,6 +787,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -1.5d
 			y: 11.5d
@@ -808,6 +822,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -4.5d
 			y: 8.5d
@@ -842,6 +857,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: 1.5d
 			y: 12.5d
@@ -876,6 +892,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: 1.5d
 			y: 13.5d
@@ -910,6 +927,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: 0.5d
 			y: 9.5d
@@ -944,6 +962,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -1.5d
 			y: 8.5d
@@ -978,6 +997,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -3.5d
 			y: 12.5d
@@ -1012,6 +1032,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -3.5d
 			y: 8.5d
@@ -1046,6 +1067,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: 1.5d
 			y: 11.5d
@@ -1079,6 +1101,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -2.5d
 			y: 12.5d
@@ -1113,6 +1136,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -6.5d
 			y: 10.5d
@@ -1147,6 +1171,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -1.5d
 			y: 12.5d
@@ -1181,6 +1206,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -4.5d
 			y: 13.5d
@@ -1215,6 +1241,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -1.5d
 			y: 13.5d
@@ -1249,6 +1276,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -6.5d
 			y: 12.5d
@@ -1283,6 +1311,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -4.5d
 			y: 14.5d
@@ -1317,6 +1346,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -6.5d
 			y: 13.5d
@@ -1350,6 +1380,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -2.5d
 			y: 14.5d
@@ -1384,6 +1415,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -2.5d
 			y: 8.5d
@@ -1418,6 +1450,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -6.5d
 			y: 11.5d
@@ -1452,6 +1485,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -5.5d
 			y: 13.5d
@@ -1514,6 +1548,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -2.511904761904759d
 			y: 9.982142857142861d
@@ -1546,6 +1581,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: 0.5d
 			y: 11.5d
@@ -1578,6 +1614,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: 0.5d
 			y: 12.5d
@@ -1610,6 +1647,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -5.5d
 			y: 11.5d
@@ -1642,6 +1680,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -0.5d
 			y: 14.5d
@@ -1674,6 +1713,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: 1.5d
 			y: 9.5d
@@ -1706,6 +1746,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: 1.5d
 			y: 14.5d
@@ -1738,6 +1779,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -5.5d
 			y: 15.5d
@@ -1770,6 +1812,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: 0.0d
 			y: 17.5d
@@ -1802,6 +1845,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -6.5d
 			y: 14.5d
@@ -1834,6 +1878,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: 1.5d
 			y: 15.5d
@@ -1866,6 +1911,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -4.5d
 			y: 9.5d
@@ -1898,6 +1944,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -0.5d
 			y: 9.5d
@@ -1930,6 +1977,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -6.5d
 			y: 9.5d
@@ -1962,6 +2010,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -2.5d
 			y: 11.5d
@@ -1994,6 +2043,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -5.5d
 			y: 8.5d
@@ -2026,6 +2076,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: 0.5d
 			y: 8.5d
@@ -2058,6 +2109,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -5.0d
 			y: 16.5d
@@ -2090,6 +2142,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -2.0d
 			y: 17.5d
@@ -2122,6 +2175,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -1.0d
 			y: 17.5d
@@ -2173,6 +2227,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -4.0d
 			y: 17.5d
@@ -2205,6 +2260,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: 0.0d
 			y: 16.5d
@@ -2384,6 +2440,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			title: "{ftbquests.chapter.hostile_neural_networks.quest71.title}"
 			x: -8.0d
@@ -2625,6 +2682,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -5.0d
 			y: 17.5d
@@ -2659,6 +2717,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -6.0d
 			y: 16.5d
@@ -2693,6 +2752,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -3.5d
 			y: 14.5d
@@ -2727,6 +2787,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -6.5d
 			y: 15.5d
@@ -2761,6 +2822,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: 0.5d
 			y: 15.5d
@@ -2793,6 +2855,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -5.5d
 			y: 12.5d
@@ -2825,6 +2888,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: 1.0d
 			y: 16.5d
@@ -3032,6 +3096,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -2.5d
 			y: 16.0d
@@ -3057,6 +3122,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -16.0d
 			y: 11.5d
@@ -3082,6 +3148,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -19.0d
 			y: 8.5d
@@ -3107,6 +3174,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -18.0d
 			y: 8.5d
@@ -3132,6 +3200,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -17.0d
 			y: 8.5d
@@ -3157,6 +3226,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -16.0d
 			y: 8.5d
@@ -3182,6 +3252,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -15.0d
 			y: 8.5d
@@ -3207,6 +3278,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -14.0d
 			y: 8.5d
@@ -3232,6 +3304,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -13.0d
 			y: 8.5d
@@ -3257,6 +3330,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -20.0d
 			y: 9.5d
@@ -3282,6 +3356,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -19.0d
 			y: 9.5d
@@ -3307,6 +3382,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -18.0d
 			y: 9.5d
@@ -3332,6 +3408,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -13.0d
 			y: 9.5d
@@ -3357,6 +3434,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -14.0d
 			y: 9.5d
@@ -3391,6 +3469,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -15.999999999999993d
 			y: 10.002976190476197d
@@ -3416,6 +3495,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -20.0d
 			y: 10.5d
@@ -3441,6 +3521,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -19.0d
 			y: 10.5d
@@ -3466,6 +3547,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -18.0d
 			y: 10.5d
@@ -3491,6 +3573,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -14.0d
 			y: 10.5d
@@ -3516,6 +3599,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -13.0d
 			y: 10.5d
@@ -3541,6 +3625,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -12.0d
 			y: 10.5d
@@ -3566,6 +3651,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -12.0d
 			y: 11.5d
@@ -3591,6 +3677,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -13.0d
 			y: 11.5d
@@ -3616,6 +3703,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -15.0d
 			y: 11.5d
@@ -3641,6 +3729,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -17.0d
 			y: 11.5d
@@ -3666,6 +3755,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -19.0d
 			y: 11.5d
@@ -3691,6 +3781,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -20.0d
 			y: 11.5d
@@ -3716,6 +3807,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -20.0d
 			y: 12.5d
@@ -3741,6 +3833,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -17.0d
 			y: 12.5d
@@ -3766,6 +3859,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -16.0d
 			y: 12.5d
@@ -3791,6 +3885,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -15.0d
 			y: 12.5d
@@ -3816,6 +3911,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -13.0d
 			y: 12.5d
@@ -3841,6 +3937,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -12.0d
 			y: 12.5d
@@ -3866,6 +3963,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -19.0d
 			y: 13.5d
@@ -3891,6 +3989,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -18.0d
 			y: 13.5d
@@ -3916,6 +4015,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -17.0d
 			y: 13.5d
@@ -3941,6 +4041,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -16.0d
 			y: 13.5d
@@ -3966,6 +4067,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -15.0d
 			y: 13.5d
@@ -3991,6 +4093,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -14.0d
 			y: 13.5d
@@ -4016,6 +4119,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -13.0d
 			y: 13.5d
@@ -4041,6 +4145,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -18.0d
 			y: 14.5d
@@ -4066,6 +4171,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -16.0d
 			y: 14.5d
@@ -4091,6 +4197,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -15.0d
 			y: 14.5d
@@ -4116,6 +4223,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -14.0d
 			y: 14.5d
@@ -4141,6 +4249,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -12.0d
 			y: 14.5d
@@ -4166,6 +4275,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -19.0d
 			y: 15.5d
@@ -4191,6 +4301,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -16.0d
 			y: 16.0d
@@ -4216,6 +4327,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -12.0d
 			y: 15.5d
@@ -4241,6 +4353,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -18.5d
 			y: 16.5d
@@ -4266,6 +4379,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -15.5d
 			y: 17.5d
@@ -4291,6 +4405,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -13.5d
 			y: 16.5d
@@ -4316,6 +4431,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -19.0d
 			y: 12.5d
@@ -4341,6 +4457,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -18.5d
 			y: 17.5d
@@ -4366,6 +4483,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -17.5d
 			y: 17.5d
@@ -4391,6 +4509,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -14.5d
 			y: 17.5d
@@ -4416,6 +4535,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -12.5d
 			y: 16.5d
@@ -4441,6 +4561,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -12.0d
 			y: 13.5d
@@ -4466,6 +4587,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -19.5d
 			y: 16.5d
@@ -4491,6 +4613,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -20.0d
 			y: 15.5d
@@ -4516,6 +4639,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -13.0d
 			y: 15.5d
@@ -4541,6 +4665,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -17.0d
 			y: 14.5d
@@ -4566,6 +4691,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -13.5d
 			y: 17.5d
@@ -4591,6 +4717,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -20.0d
 			y: 14.5d
@@ -4616,6 +4743,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -12.0d
 			y: 9.5d
@@ -4641,6 +4769,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -20.0d
 			y: 13.5d
@@ -4666,6 +4795,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -16.5d
 			y: 17.5d
@@ -4698,6 +4828,7 @@
 				}
 				match_nbt: true
 				type: "item"
+				weak_nbt_match: true
 			}]
 			x: -3.0d
 			y: 17.5d

@@ -23,7 +23,7 @@ Recipe changes and fixes:
 - 
 
 Quests changes:
-- 
+- removed Botania's Pebble from The Begining quesline; added Exdeorum's Pebble
 
 Other changes:
 - 

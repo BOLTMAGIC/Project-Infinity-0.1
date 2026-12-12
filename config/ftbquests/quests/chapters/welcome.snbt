@@ -616,7 +616,7 @@
 				{
 					count: 64
 					id: "1888E84613E8F366"
-					item: "botania:pebble"
+					item: "exdeorum:stone_pebble"
 					type: "item"
 				}
 				{
@@ -630,7 +630,7 @@
 				{
 					count: 64L
 					id: "2B0618FC9B055FEE"
-					item: "botania:pebble"
+					item: "exdeorum:stone_pebble"
 					type: "item"
 				}
 				{

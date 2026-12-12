@@ -82,6 +82,4 @@ ServerEvents.recipes((event) => {
     'botanicalextramachinery:crystal_dragonstone',
     'actuallyadditions:empowered_void_crystal',
   ]);
-
-  create2x2same(event, 'minecraft:cobblestone', ['botania:pebble']);
 });

@@ -155,11 +155,14 @@ ServerEvents.tags('item', (event) => {
     'mysticalagriculture:infusion_crystals',
     'mysticalagriculture:infusion_crystal'
   );
-  event.remove(
-    'forge:glass',
-    ['botania:mana_glass', 'botania:elf_glass']
-  );
-  });
+  event.remove('forge:glass', ['botania:mana_glass', 'botania:elf_glass']);
+
+  event.removeAllTagsFrom([
+    'industrialforegoing:iron_gear',
+    'industrialforegoing:gold_gear',
+    'industrialforegoing:diamond_gear',
+  ]);
+});
 
 //add Tags to Fluids
 ServerEvents.tags('fluid', (event) => {

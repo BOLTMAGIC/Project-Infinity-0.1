@@ -40,6 +40,41 @@ ServerEvents.recipes((event) => {
     'industrialforegoing:diamond_gear',
     'thermal:diamond_gear'
   );
+  event.replaceOutput(
+    { output: 'industrialforegoing:diamond_gear' },
+    'industrialforegoing:diamond_gear',
+    'thermal:diamond_gear'
+  );
+  event.replaceInput(
+    { input: 'alltheores:gold_gear' },
+    'alltheores:gold_gear',
+    'thermal:gold_gear'
+  );
+  event.replaceInput(
+    { input: 'industrialforegoing:gold_gear' },
+    'industrialforegoing:gold_gear',
+    'thermal:gold_gear'
+  );
+  event.replaceOutput(
+    { output: 'industrialforegoing:gold_gear' },
+    'industrialforegoing:gold_gear',
+    'thermal:gold_gear'
+  );
+  event.replaceInput(
+    { input: 'alltheores:iron_gear' },
+    'alltheores:iron_gear',
+    'thermal:iron_gear'
+  );
+  event.replaceInput(
+    { input: 'industrialforegoing:iron_gear' },
+    'industrialforegoing:iron_gear',
+    'thermal:iron_gear'
+  );
+  event.replaceOutput(
+    { output: 'industrialforegoing:iron_gear' },
+    'industrialforegoing:iron_gear',
+    'thermal:iron_gear'
+  );
   event.replaceInput(
     { output: 'draconicevolution:creative_capacitor' },
     'draconicevolution:chaotic_capacitor',

@@ -19,7 +19,7 @@ Mod Info:
 
 ----------
 Recipe changes and fixes:
-- fixed diamond gear recipes and tags
+- fixed gear recipes and tags
 - removed Nuclearcraft Lithium to Mekanism Lithium gas recipe
 
 Quests changes:

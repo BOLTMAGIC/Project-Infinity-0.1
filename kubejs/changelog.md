@@ -1,3 +1,32 @@
+%#red%**Version 0.0.53.3**%#%
+
+MAKE A BACKUP AND UPDATE TO A NEW INSTANCE!!!
+
+Known issues:
+- NeoEco JEI tabs will show 2 number values. This will be fixed soon
+
+Mod Info:
+- MODS CHANGES:
+    - See https://github.com/BOLTMAGIC/Project-Infinity-0.1/blob/main/mods_info.md
+- MODS that will be removed in 0.0.54.0:
+    - Modular Router
+
+----------
+Recipe changes and fixes:
+- fixed gear recipes and tags
+- removed Nuclearcraft Lithium to Mekanism Lithium gas recipe
+
+Quests changes:
+- removed Botania's Pebble from The Begining quesline; added Exdeorum's Pebble
+- made Hostile Neural Networks quests weakly match NBT so that every data model tier is accepted
+
+Other changes:
+- removed EMC from more cell components
+
+----------
+----------
+----------
+
 %#red%**Version 0.0.53.2**%#%
 
 MAKE A BACKUP AND UPDATE TO A NEW INSTANCE!!!

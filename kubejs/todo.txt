@@ -5,7 +5,7 @@ draconic evolution armor and upgrades recipe change
 https://www.curseforge.com/minecraft/mc-mods/kryzenth
 https://www.curseforge.com/minecraft/mc-mods/antarchy
 ----------
-changelog v. 0.0.53.4
+changelog v. 0.0.53.3
 
 MAKE A BACKUP AND UPDATE TO A NEW INSTANCE!!!
 
@@ -24,7 +24,7 @@ Recipe changes and fixes:
 
 Quests changes:
 - removed Botania's Pebble from The Begining quesline; added Exdeorum's Pebble
-- made Hostile Neural Networks quests weakly match NBT so that every data model is accepted
+- made Hostile Neural Networks quests weakly match NBT so that every data model tier is accepted
 
 Other changes:
 - removed EMC from more cell components

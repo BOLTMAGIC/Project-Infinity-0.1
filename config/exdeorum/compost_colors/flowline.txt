@@ -1,7 +1,0 @@
-// Compost colors for flowline. You may add your own colors, change existing ones, or remove colors that aren't needed.
-dual_upgrade, #628d90
-filter_card, #d7e3e1
-filter_upgrade, #5e7c65
-knozy_upgrade, #75658c
-speed_upgrade, #4b6275
-stack_upgrade, #a1705a

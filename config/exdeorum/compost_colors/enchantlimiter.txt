@@ -1,5 +1,0 @@
-// Compost colors for enchantlimiter. You may add your own colors, change existing ones, or remove colors that aren't needed.
-common_crystal, #ffffff
-legendary_crystal, #ffffff
-rare_crystal, #dcf2d3
-uncommon_crystal, #fffcff

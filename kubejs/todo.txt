@@ -20,7 +20,7 @@ Mod Info:
 ----------
 Recipe changes and fixes:
 - fixed diamond gear recipes and tags
-- 
+- removed Nuclearcraft Lithium to Mekanism Lithium gas recipe
 
 Quests changes:
 - removed Botania's Pebble from The Begining quesline; added Exdeorum's Pebble

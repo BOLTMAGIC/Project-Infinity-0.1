@@ -630,7 +630,7 @@ const removeRecipebyRecipeID = [
   'nuclearcraft:pressurizer/plutonium_239',
   'nuclearcraft:pressurizer/dusts_polonium',
   'nuclearcraft:crystallizer/polonium',
-  '',
+  'mekanism:oxidizing/lithium',
   '',
   '',
   '',

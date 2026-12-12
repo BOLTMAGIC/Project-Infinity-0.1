@@ -161,6 +161,9 @@ ServerEvents.tags('item', (event) => {
     'industrialforegoing:iron_gear',
     'industrialforegoing:gold_gear',
     'industrialforegoing:diamond_gear',
+    'alltheores:iron_gear',
+    'alltheores:gold_gear',
+    'alltheores:diamond_gear',
   ]);
 });
 

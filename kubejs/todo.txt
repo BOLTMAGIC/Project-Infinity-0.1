@@ -5,7 +5,7 @@ draconic evolution armor and upgrades recipe change
 https://www.curseforge.com/minecraft/mc-mods/kryzenth
 https://www.curseforge.com/minecraft/mc-mods/antarchy
 ----------
-changelog v. 0.0.53.3
+changelog v. 0.0.53.4
 
 MAKE A BACKUP AND UPDATE TO A NEW INSTANCE!!!
 
@@ -27,4 +27,4 @@ Quests changes:
 - made Hostile Neural Networks quests weakly match NBT so that every data model is accepted
 
 Other changes:
-- 
+- removed EMC from more cell components

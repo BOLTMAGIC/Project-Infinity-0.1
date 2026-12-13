@@ -155,7 +155,7 @@ ServerEvents.tags('item', (event) => {
     'mysticalagriculture:infusion_crystals',
     'mysticalagriculture:infusion_crystal'
   );
-  event.remove('forge:glass', ['botania:mana_glass', 'botania:elf_glass']);
+  event.remove('forge:glass', ['botania:mana_glass', 'botania:elf_glass', 'botania:bifrost_perm']);
 
   event.removeAllTagsFrom([
     'industrialforegoing:iron_gear',

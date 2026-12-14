@@ -155,7 +155,11 @@ ServerEvents.tags('item', (event) => {
     'mysticalagriculture:infusion_crystals',
     'mysticalagriculture:infusion_crystal'
   );
-  event.remove('forge:glass', ['botania:mana_glass', 'botania:elf_glass', 'botania:bifrost_perm']);
+  event.remove('forge:glass', [
+    'botania:mana_glass',
+    'botania:elf_glass',
+    'botania:bifrost_perm',
+  ]);
 
   event.removeAllTagsFrom([
     'industrialforegoing:iron_gear',
@@ -187,6 +191,12 @@ ServerEvents.tags('fluid', (event) => {
     'minecraft:coal',
     'minecraft:coal_block',
     'minecraft:nether_star',
+    'justdirethings:polymorphic_catalyst',
+    'justdirethings:portal_fluid_catalyst',
+    'justdirethings:coal_t2',
+    'justdirethings:coal_t3',
+    'justdirethings:coal_t4',
+    'justdirethings:time_crystal',
   ]);
 
   event.add('c:experience', ['justdirethings:xp_fluid']);

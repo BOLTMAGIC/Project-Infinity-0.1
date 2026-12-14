@@ -9,9 +9,11 @@ bosses_of_mass_destruction:gauntlet_arena
 bosses_of_mass_destruction:lich_tower
 bosses_of_mass_destruction:obsidilith_arena
 bosses_of_mass_destruction:void_blossom
+bygonenether:bunker
 bygonenether:catacomb
 bygonenether:citadel
 bygonenether:piglin_manor
+bygonenether:portlet
 cataclysm:abandoned_spire
 cataclysm:abandoned_temple
 cataclysm:abandoned_village

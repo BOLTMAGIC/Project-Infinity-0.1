@@ -333,6 +333,8 @@
 	rememberNoDespawnTimer = true
 	#Skip Soulslike Weaponry's posture, bleed and frost check for a mob that has none of the three built up. Stock looks up the mob's stats seven times, three entity tags and its saved data on every tick of every living thing. The check still runs in full on the tick where the mod's own frost timer fires, so nothing about the mod changes. Players are never skipped.
 	skipIdleBuildupTick = true
+	#Send a player's max posture, frost buildup and their target's posture bar only when the values change. Stock keeps sending all three to every player, about 70 packets a second each, even when nobody is fighting. The bars show the same values at the same time.
+	sendBarsOnChange = true
 
 #Kind of Nice Weapon patches.
 [konweapon]
@@ -869,13 +871,13 @@
 	earlyStart = true
 	#Remember the biome picked at each biome cell for the noise biome source. While generating, every chunk asks again for the biomes just outside its own edges, which are the edge biomes its neighbours already worked out, and each answer is a full climate sample plus a search over every biome in the pack. Answers come from the same biome source, so biomes are identical.
 	cacheBiomeLookups = true
-	#Spread the client tick of mobs over the next few frames instead of doing all of them inside the one frame that runs the tick. The client tick already makes one frame out of every twenty several milliseconds longer than the rest, and with many mobs around most of that is mob ticks, so those frames are the 1% lows. A mob that has not had its tick yet is drawn exactly where the tick starts it, so nothing moves differently on screen. Every mob still ticks once per tick, all of them before the next tick starts. The player, the camera, riders and ridden mobs tick as before. Client.
+	#Spread the client tick of mobs you cannot see over the next few frames instead of doing all of them inside the one frame that runs the tick. The client tick already makes one frame out of every twenty several milliseconds longer than the rest, and with many mobs around most of that is mob ticks, so those frames are the 1% lows. Only mobs that were not drawn on the last frame, such as ones behind you or hidden behind walls, are spread; every mob on screen ticks on time as before, so animations play exactly as without this. Every mob still ticks once per tick, all of them before the next tick starts. The player, the camera, riders and ridden mobs tick as before. Client.
 	spreadEntityTicks = true
 	#When the game runs far faster than a mob's pose needs to change, build each mob's model once every few frames and draw the same model again in between, moved to where the mob and the camera are this frame. At several hundred frames per second most of the frame goes into posing and building the same mobs again and again, and a screen can only show a new pose once per refresh, so each mob is rebuilt at least once per monitor refresh (at least 120 times a second) and only the frames in between reuse it. Below about twice the refresh rate, and with a shader pack, every frame builds every mob as before. Players, leashed or glowing mobs and any mob whose renderer draws outside the shared buffers are always built every frame. Client.
 	reuseEntityMeshes = false
 	#The same as reuseEntityMeshes for block entities with a renderer, such as chests, banners, signs, statues and notice boards: each is built at least once per monitor refresh, and once two builds in a row come out the same it is drawn again from that build on the frames in between. Anything that moves from frame to frame, like a spinning core, an opening chest or a mob spawner, is built every frame. Castles and villages hold hundreds of them, and drawing them is most of what a frame does there. Client.
 	reuseBlockEntityMeshes = true
-	#With reuseEntityMeshes on, a mob shorter than this many pixels on your screen gets a new pose half as often, and one under half this height a third as often. It still moves smoothly every frame; only its limbs and animation step a little less often, which is hard to see at that size. Worked out from the mob's size, its distance, your field of view and window height. Below twice the refresh rate only mobs under half this height are drawn this way, and never under 30 poses a second. 0 turns this off. Client.
+	#With reuseEntityMeshes on, a mob shorter than this many pixels on your screen gets a new pose half as often, and one under half this height a third as often. It still moves smoothly every frame; only its limbs and animation step a little less often, which is hard to see at that size. Worked out from the mob's size, its distance, your field of view and window height. Below twice the refresh rate every mob gets a new pose every frame. 0 turns this off. Client.
 	#Range: 0 ~ 2000
 	reuseSmallMobPixels = 120
 	#With spreadEntityTicks on, spread the client ticks of dropped items, experience orbs, arrows and thrown items the same way. Each of these is drawn from values its tick interpolates between, so drawing it exactly where its tick starts it shows the same position, spin and bob. After a fight there can be dozens of drops on the ground, each moving on the client every tick. Client.
@@ -2647,4 +2649,9 @@
 [fdlib]
 	#Check finished boss music streams on the sound thread instead of the render thread. FDLib keeps a list of the streaming sounds it is timing, and at the end of every single frame it asks OpenAL about each of them from the render thread. Every other OpenAL call in the game is made from the sound thread, so whenever the audio mixer is busy the frame simply stops and waits for it, which shows up as small hitches while music or long sounds are playing. With this on the same check is handed to the sound thread, at most four times a second and only while FDLib is timing a stream, so the frame never waits on the audio mixer. Finished streams are forgotten up to a quarter of a second later than before. Turn it off for stock behaviour.
 	sweepSourcesOnSoundThread = true
+
+#Tom's Simple Storage patches.
+[tomsstorage]
+	#Let an Inventory Hopper whose target is full wait its usual 10 ticks before it tries again. Stock searches the whole target inventory or storage network for room again on every tick until the item fits. A blocked hopper can start moving up to half a second later once there is room; a hopper that is moving items keeps its speed.
+	restBlockedHoppers = true
 

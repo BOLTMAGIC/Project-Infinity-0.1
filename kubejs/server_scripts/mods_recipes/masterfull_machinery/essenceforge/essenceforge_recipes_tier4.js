@@ -122,6 +122,7 @@ MMEvents.createProcesses((event) => {
     'mysticalagriculture:energized_steel_seeds',
     'mysticalagriculture:blazing_crystal_seeds',
     'mysticalagriculture:uranium_seeds',
+    'mysticalagriculture:dark_steel_seeds',
   ];
 
   // --- Tier 5 ---

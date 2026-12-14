@@ -5,6 +5,7 @@
   "parallelStagesEnabled": false,
   "parallelMinCores": 2,
   "fastAquiferEnabled": false,
+  "asyncLocateEnabled": true,
   "parityRecordTerrain": true,
   "profilerEnabled": true,
   "pregenConcurrency": 0,

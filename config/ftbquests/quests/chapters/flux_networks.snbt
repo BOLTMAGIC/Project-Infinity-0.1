@@ -3,276 +3,330 @@
 	default_quest_shape: ""
 	filename: "flux_networks"
 	group: "5255C8D5C49409ED"
-	icon: "fluxnetworks:flux_point"
-	id: "42510D445257E239"
+	icon: "fluxnetworks:flux_plug"
+	id: "6637D859D945DE97"
+	images: [
+		{
+			height: 4.0d
+			image: "minecraft:block/bedrock"
+			order: -10
+			rotation: 0.0d
+			width: 4.0d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/bedrock"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.5d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:item/redstone"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/obsidian"
+			order: 1
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:item/arrow"
+			rotation: 45.0d
+			width: 1.0d
+			x: 5.5d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "fluxnetworks:item/flux_dust"
+			rotation: 0.0d
+			width: 1.0d
+			x: 6.5d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:block/obsidian"
+			order: 1
+			rotation: 0.0d
+			width: 1.0d
+			x: 8.5d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "fluxnetworks:block/flux_block"
+			rotation: 0.0d
+			width: 1.0d
+			x: 8.5d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:item/redstone"
+			rotation: 0.0d
+			width: 1.0d
+			x: 8.5d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:item/arrow"
+			rotation: -135.0d
+			width: 1.0d
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			height: 30.0d
+			image: "fluxnetworks:block/tier2_colour"
+			order: -1
+			rotation: 0.0d
+			width: 30.0d
+			x: 0.0d
+			y: 0.0d
+		}
+	]
 	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["7AD0A09E83F4D09C"]
 			description: [
-				"{ftbquests.chapter.flux_networks.quest1.description1}"
+				"&lWelcome to Flux Networks!&r"
 				""
-				"{ftbquests.chapter.flux_networks.quest1.description2}"
+				"In this mod you ill be able to use &cwireless&r &eenergy&r across &ddimensions&r"
 				""
-				"{ftbquests.chapter.flux_networks.quest1.description3}"
+				"To start you ill need &0flux dust&r wich gonna need 3 things"
 				""
-				"{ftbquests.chapter.flux_networks.quest1.description4}"
+				"1. &4Redstone&r"
+				"2. &5Obsidian&r"
+				"3. &0Bedrock&r"
+				""
+				"&0Bedrock&r can be found below your &aisland&r"
+				""
+				"Now place the &5obsidian&r at top of but kepping a gap between the &5obsidian&r and the &0bedrock&r"
+				""
+				"Now in this gap drop &4redstone&r then punch the &5obsidian&r to smash the &4redstone&r and get &0flux dust&r"
 			]
-			id: "439C6C61A5263D31"
-			min_width: 300
-			rewards: [
-				{
-					id: "48CCB4B4BBD548A2"
-					type: "xp"
-					xp: 50
-				}
-				{
-					count: 12
-					id: "2981585CE1F27EEE"
-					item: "fluxnetworks:flux_dust"
-					type: "item"
-				}
-			]
-			tasks: [{
-				id: "02B777D641194D80"
+			id: "020A03E8E75A7CF0"
+			rewards: [{
+				count: 8
+				id: "0BAA9B80D7C498FA"
 				item: "fluxnetworks:flux_dust"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.flux_networks.quest1.title}"
-			x: -4.0d
-			y: -3.0d
-		}
-		{
-			dependencies: ["439C6C61A5263D31"]
-			id: "1651E315517369BD"
-			min_width: 300
-			rewards: [{
-				id: "3E912FE6F9283B4D"
-				type: "xp"
-				xp: 10
-			}]
-			tasks: [{
-				id: "7EBA08CBDBF4EEC5"
-				item: "fluxnetworks:flux_configurator"
-				type: "item"
-			}]
-			title: "{ftbquests.chapter.flux_networks.quest2.title}"
-			x: -4.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["486457F40D2A1D29"]
-			id: "7AA18B409FB698D2"
-			rewards: [
+			size: 2.0d
+			subtitle: "Lets see the flux"
+			tasks: [
 				{
-					id: "06B75A37A97B5589"
-					type: "xp"
-					xp: 50
+					id: "2CCC88235D60BCBD"
+					item: "fluxnetworks:flux_dust"
+					type: "item"
 				}
 				{
-					id: "2676F841A385222F"
-					item: "fluxnetworks:flux_block"
+					id: "73588E247A4588FB"
+					item: "minecraft:redstone"
 					type: "item"
 				}
 			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["020A03E8E75A7CF0"]
+			description: ["The &0flux core&r is the main component of this mod"]
+			id: "1B4F0E5C2B5F1AAF"
+			rewards: [{
+				count: 4
+				id: "5F1087E698034410"
+				item: "fluxnetworks:flux_core"
+				type: "item"
+			}]
+			size: 1.3d
+			subtitle: "The CORE of this mod"
 			tasks: [{
-				id: "2A6AAD2D1CD9E259"
+				id: "6DB9CD084D75C51B"
+				item: "fluxnetworks:flux_core"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1B4F0E5C2B5F1AAF"]
+			description: ["The &0flux block&r not only is another &amain&r component of the mod but it is also an &areplace&r of the &0bedrock&r wich make &aeasier&r to make &0flux dust&r"]
+			id: "0150A4EC3C4229F1"
+			rewards: [{
+				id: "14CFF4DC594ECC68"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			subtitle: "Improving"
+			tasks: [{
+				id: "1D91B054ADC94B40"
 				item: "fluxnetworks:flux_block"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.flux_networks.quest3.title}"
 			x: 0.0d
-			y: -3.0d
-		}
-		{
-			dependencies: ["7AA18B409FB698D2"]
-			description: [
-				"{ftbquests.chapter.flux_networks.quest4.description1}"
-				""
-				"{ftbquests.chapter.flux_networks.quest4.description2}"
-			]
-			id: "1B60491EDE73447B"
-			min_width: 330
-			rewards: [{
-				id: "72CB63173D302083"
-				type: "xp"
-				xp: 100
-			}]
-			shape: "diamond"
-			size: 1.0d
-			subtitle: "{ftbquests.chapter.flux_networks.quest4.subtitle}"
-			tasks: [{
-				id: "000430BA08919240"
-				item: "fluxnetworks:basic_flux_storage"
-				type: "item"
-			}]
-			title: "{ftbquests.chapter.flux_networks.quest4.title}"
-			x: 1.5d
-			y: -3.0d
-		}
-		{
-			dependencies: ["486457F40D2A1D29"]
-			description: [""]
-			id: "7AEAF2E101B5D652"
-			min_width: 230
-			rewards: [
-				{
-					id: "22B0C0F4595E68E8"
-					type: "xp"
-					xp: 10
-				}
-				{
-					count: 2
-					id: "7726B56CF890D892"
-					item: "fluxnetworks:flux_core"
-					type: "item"
-				}
-			]
-			tasks: [{
-				id: "1F02234419CA3CD9"
-				item: "fluxnetworks:flux_plug"
-				type: "item"
-			}]
-			title: "{ftbquests.chapter.flux_networks.quest5.title}"
-			x: -2.5d
 			y: -4.0d
 		}
 		{
-			dependencies: ["486457F40D2A1D29"]
-			description: [""]
-			id: "6E9B60CCAE55E387"
-			min_width: 250
-			rewards: [
-				{
-					id: "7FC400880CBA8F1B"
-					type: "xp"
-					xp: 10
-				}
-				{
-					id: "70CD1DED02C154BE"
-					item: "fluxnetworks:flux_point"
-					type: "item"
-				}
-			]
-			tasks: [{
-				id: "7F8B33C6790AE7CC"
-				item: "fluxnetworks:flux_point"
+			dependencies: ["702ACF13E731F4D6"]
+			description: ["The &0flux controler&r lets you &6charge&r your &bitems&r from your &binventory&r from almost &aany&r slot"]
+			id: "2C425E5193C9045E"
+			rewards: [{
+				id: "26ACD50D7A48FD8A"
+				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.flux_networks.quest6.title}"
-			x: -1.5d
-			y: -4.0d
-		}
-		{
-			dependencies: [
-				"439C6C61A5263D31"
-				"7AA18B409FB698D2"
-				"486457F40D2A1D29"
-			]
-			id: "1C214DD51C58BE4D"
-			min_width: 300
-			rewards: [{
-				id: "189C3B794E9F6565"
-				type: "xp"
-				xp: 100
-			}]
-			shape: "hexagon"
-			size: 1.0d
+			subtitle: "Wireless Fluxes?"
 			tasks: [{
-				id: "0120A13DAF9C15AF"
+				id: "4F5A315CD363C45C"
 				item: "fluxnetworks:flux_controller"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.flux_networks.quest7.title}"
-			x: -2.0d
-			y: -1.5d
+			x: 0.0d
+			y: -6.5d
 		}
 		{
-			dependencies: ["1B60491EDE73447B"]
-			description: ["{ftbquests.chapter.flux_networks.quest8.description1}"]
-			id: "4CC229C23E5AC155"
+			dependencies: ["702ACF13E731F4D6"]
+			description: [
+				"Stores &eenergy&r for your &dnetwork&r"
+				"This is a &abasic&r &eenergy&r storage and can store up to &b2000000&r &eenergy&r"
+			]
+			id: "678DCE6E57C48472"
 			rewards: [{
-				id: "04B53CCA9C85763E"
-				type: "xp"
-				xp: 100
+				id: "32A1D1E60BFDC004"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
 			}]
-			shape: "diamond"
-			size: 1.0d
-			subtitle: "{ftbquests.chapter.flux_networks.quest8.subtitle}"
+			subtitle: "Storage of fluxes"
 			tasks: [{
-				id: "28F65D4F11F6AA7B"
+				id: "76BF55F2A38F9395"
+				item: "fluxnetworks:basic_flux_storage"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["702ACF13E731F4D6"]
+			description: [
+				"Provides &eenergy&r for your &8machines&r"
+				"only work with an &5network&r and with &eenergy&r of course :)"
+			]
+			id: "5CFE842D7D600B71"
+			rewards: [{
+				id: "42C6717DB8806BEC"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			subtitle: "Wiyrelesss energyi!!!!!"
+			tasks: [{
+				id: "14862176C6088A52"
+				item: "fluxnetworks:flux_point"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["702ACF13E731F4D6"]
+			description: ["Can get energy from generators from other mods to charge your network"]
+			id: "353ABABDFE378DEA"
+			rewards: [{
+				id: "1AF61A8BF0B08088"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			subtitle: "Getting energyiiiyiyy!!!"
+			tasks: [{
+				id: "3EE4BBBA77BE9D11"
+				item: "fluxnetworks:flux_plug"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["678DCE6E57C48472"]
+			description: ["This one stores up to &b16000000&r &eenergy&r and requires 6 from the last tier"]
+			id: "515F3F575C280AA9"
+			rewards: [{
+				id: "545C5B2C01A08660"
+				item: "kubejs:apotheotic_coin"
+				type: "item"
+			}]
+			subtitle: "Herculean Fluxes"
+			tasks: [{
+				id: "5F63EC5F7A24BC39"
 				item: "fluxnetworks:herculean_flux_storage"
 				type: "item"
 			}]
 			x: 2.5d
-			y: -3.0d
+			y: -5.5d
 		}
 		{
-			dependencies: ["4CC229C23E5AC155"]
-			description: ["{ftbquests.chapter.flux_networks.quest9.description1}"]
-			id: "6886DFF567919753"
+			dependencies: ["515F3F575C280AA9"]
+			description: ["This one stores &b128000000&r &eenergy&r... A LOT but also requires 6 from the last storage tier"]
+			id: "3D5AD10322589C90"
 			rewards: [{
-				id: "62581571F3835125"
-				type: "xp"
-				xp: 100
+				id: "1D634F22CF35F4BB"
+				item: "kubejs:infused_coin"
+				type: "item"
 			}]
-			shape: "diamond"
-			size: 1.0d
-			subtitle: "{ftbquests.chapter.flux_networks.quest9.subtitle}"
+			subtitle: "Gargantuan Fluxes"
 			tasks: [{
-				id: "0E8AC367918AD54F"
+				id: "161D0533E9ABC965"
 				item: "fluxnetworks:gargantuan_flux_storage"
 				type: "item"
 			}]
 			x: 3.5d
-			y: -3.0d
+			y: -5.5d
 		}
 		{
-			description: ["{ftbquests.chapter.flux_networks.quest10.description1}"]
-			icon: "fluxnetworks:admin_configurator"
-			id: "7AD0A09E83F4D09C"
-			min_width: 300
+			dependencies: ["0150A4EC3C4229F1"]
+			description: ["The flux configurator makes you able to see the information about your network and copy/paste configurations from your networks with right-click and shift right-click"]
+			id: "702ACF13E731F4D6"
 			rewards: [{
-				id: "62DA61BE68FE7437"
-				type: "xp"
-				xp: 10
-			}]
-			shape: "hexagon"
-			size: 1.5d
-			tasks: [{
-				id: "0A5DAF2F42E5BEB5"
-				type: "checkmark"
-			}]
-			title: "{ftbquests.chapter.flux_networks.quest10.title}"
-			x: -4.0d
-			y: -6.0d
-		}
-		{
-			dependencies: ["439C6C61A5263D31"]
-			description: ["{ftbquests.chapter.flux_networks.quest11.description1}"]
-			id: "486457F40D2A1D29"
-			rewards: [
-				{
-					id: "45E3B05D0201E028"
-					type: "xp"
-					xp: 70
-				}
-				{
-					count: 8
-					id: "28AAC867DFFA5626"
-					item: "minecraft:obsidian"
-					type: "item"
-				}
-			]
-			tasks: [{
-				id: "2E3C48AB30023865"
-				item: "fluxnetworks:flux_core"
+				id: "2CDA457816C69A8A"
+				item: "kubejs:apotheotic_coin"
 				type: "item"
 			}]
-			title: "{ftbquests.chapter.flux_networks.quest11.title}"
-			x: -2.0d
-			y: -3.0d
+			subtitle: "Configuration"
+			tasks: [{
+				id: "6138FF551D34A9E4"
+				item: "fluxnetworks:flux_configurator"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			description: ["&2This Quest was made by agsdemoura8235. Thank you a lot!&r"]
+			id: "602A932BA81C4C2B"
+			invisible: true
+			optional: true
+			shape: "circle"
+			tasks: [{
+				id: "6954B9F5AD5AADEA"
+				title: "This Quest was made by agsdemoura8235. Thank you a lot!"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -0.5d
 		}
 	]
 	title: "{ftbquests.chapter.flux_networks.title}"

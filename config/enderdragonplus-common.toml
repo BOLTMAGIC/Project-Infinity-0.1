@@ -5,7 +5,7 @@
 	requireSpecialSummon = false
 	#末影龙最大生命值
 	#Range: 1.0 ~ 1000000.0
-	maxHealth = 1000.0
+	maxHealth = 800.0
 	#末影龙基础攻击力，所有技能伤害 = 基础攻击力 × 技能倍率
 	#Range: 0.0 ~ 10000.0
 	attackDamage = 20.0
@@ -20,13 +20,13 @@
 	knockbackMultiplier = 0.5
 	#进入第二阶段的血量百分比
 	#Range: 0.0 ~ 1.0
-	stageTwoHealth = 0.5
+	stageTwoHealth = 0.4
 	#进入第三阶段（狂暴）的血量百分比
 	#Range: 0.0 ~ 1.0
-	stageThreeHealth = 0.25
+	stageThreeHealth = 0.2
 	#两次技能之间的最短间隔（tick）
 	#Range: 0 ~ 10000
-	actionInterval = 60
+	actionInterval = 120
 	#狂暴阶段的冷却倍率
 	#Range: 0.05 ~ 10.0
 	rageCooldownMultiplier = 0.6
@@ -42,7 +42,7 @@
 	voidBreath_enabled = true
 	#虚空吐息冷却（tick）
 	#Range: 0 ~ 100000
-	voidBreath_cooldown = 150
+	voidBreath_cooldown = 300
 	#虚空吐息伤害倍率
 	#Range: 0.0 ~ 1000.0
 	voidBreath_damageMultiplier = 0.35
@@ -59,7 +59,7 @@
 	meteor_enabled = true
 	#末影陨星冷却（tick）
 	#Range: 0 ~ 100000
-	meteor_cooldown = 180
+	meteor_cooldown = 360
 	#末影陨星伤害倍率
 	#Range: 0.0 ~ 1000.0
 	meteor_damageMultiplier = 1.2
@@ -78,7 +78,7 @@
 	riftDash_enabled = true
 	#空间裂隙冲刺冷却（tick）
 	#Range: 0 ~ 100000
-	riftDash_cooldown = 130
+	riftDash_cooldown = 200
 	#空间裂隙冲刺伤害倍率
 	#Range: 0.0 ~ 1000.0
 	riftDash_damageMultiplier = 1.5
@@ -102,7 +102,7 @@
 	blackHole_enabled = true
 	#黑洞冷却（tick）
 	#Range: 0 ~ 100000
-	blackHole_cooldown = 300
+	blackHole_cooldown = 450
 	#黑洞伤害倍率
 	#Range: 0.0 ~ 1000.0
 	blackHole_damageMultiplier = 0.4
@@ -119,7 +119,7 @@
 	scaleBarrage_enabled = true
 	#龙鳞弹幕冷却（tick）
 	#Range: 0 ~ 100000
-	scaleBarrage_cooldown = 160
+	scaleBarrage_cooldown = 300
 	#龙鳞弹幕伤害倍率
 	#Range: 0.0 ~ 1000.0
 	scaleBarrage_damageMultiplier = 0.5
@@ -136,7 +136,7 @@
 	finalNova_enabled = true
 	#终焉新星冷却（tick）
 	#Range: 0 ~ 100000
-	finalNova_cooldown = 450
+	finalNova_cooldown = 600
 	#终焉新星伤害倍率
 	#Range: 0.0 ~ 1000.0
 	finalNova_damageMultiplier = 3.0
@@ -156,7 +156,7 @@
 	voidRupture_enabled = true
 	#虚空地脉冷却（tick）
 	#Range: 0 ~ 100000
-	voidRupture_cooldown = 140
+	voidRupture_cooldown = 200
 	#虚空地脉伤害倍率
 	#Range: 0.0 ~ 1000.0
 	voidRupture_damageMultiplier = 0.9
@@ -167,7 +167,7 @@
 	wingBlades_enabled = true
 	#翼刃风暴冷却（tick）
 	#Range: 0 ~ 100000
-	wingBlades_cooldown = 150
+	wingBlades_cooldown = 250
 	#翼刃风暴伤害倍率
 	#Range: 0.0 ~ 1000.0
 	wingBlades_damageMultiplier = 0.8
@@ -181,7 +181,7 @@
 	enderStorm_enabled = true
 	#末影雷暴冷却（tick）
 	#Range: 0 ~ 100000
-	enderStorm_cooldown = 210
+	enderStorm_cooldown = 340
 	#末影雷暴伤害倍率
 	#Range: 0.0 ~ 1000.0
 	enderStorm_damageMultiplier = 0.9
@@ -195,7 +195,7 @@
 	ringWaves_enabled = true
 	#裂空环波冷却（tick）
 	#Range: 0 ~ 100000
-	ringWaves_cooldown = 190
+	ringWaves_cooldown = 300
 	#裂空环波伤害倍率
 	#Range: 0.0 ~ 1000.0
 	ringWaves_damageMultiplier = 1.0
@@ -206,7 +206,7 @@
 	voidLances_enabled = true
 	#虚空长枪冷却（tick）
 	#Range: 0 ~ 100000
-	voidLances_cooldown = 180
+	voidLances_cooldown = 250
 	#虚空长枪伤害倍率
 	#Range: 0.0 ~ 1000.0
 	voidLances_damageMultiplier = 1.4
@@ -220,7 +220,7 @@
 	cataclysmDive_enabled = true
 	#陨灭俯冲冷却（tick）
 	#Range: 0 ~ 100000
-	cataclysmDive_cooldown = 240
+	cataclysmDive_cooldown = 340
 	#陨灭俯冲伤害倍率
 	#Range: 0.0 ~ 1000.0
 	cataclysmDive_damageMultiplier = 2.2

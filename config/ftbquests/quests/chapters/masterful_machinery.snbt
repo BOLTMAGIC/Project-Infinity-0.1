@@ -121,14 +121,6 @@
 		}
 		{
 			height: 1.0d
-			image: "ae2omnicells:item/portable_cell_quantum_housing"
-			rotation: 0.0d
-			width: 1.0d
-			x: 8.4d
-			y: 0.0d
-		}
-		{
-			height: 1.0d
 			image: "cyclic:block/water_fake"
 			rotation: 0.0d
 			width: 0.66d
@@ -4712,227 +4704,6 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["4402587B0EAC4EEC"]
-			description: ["{ftbquests.chapter.masterful_machinery.quest33.description1}"]
-			id: "4BD5CD621782DFB8"
-			rewards: [{
-				id: "3CAC0D2EEA1538C3"
-				item: "kubejs:infused_coin"
-				type: "item"
-			}]
-			tasks: [
-				{
-					id: "2B2ACF58F8DC22B8"
-					item: "mm:infinity_cell_factory_controller"
-					type: "item"
-				}
-				{
-					count: 16L
-					id: "308A71F857973C80"
-					item: "chisel_chipped_integration:futura_purple_me_controller"
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "6B40632FC383F4EB"
-					item: "kubejs:triple_compressed_iron_block"
-					type: "item"
-				}
-				{
-					count: 44L
-					id: "39BB2E3FF41725AB"
-					item: "chisel_chipped_integration:futura_me_controller"
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "3A16418356EF9F32"
-					item: "botanicalextramachinery:saffron_ingot_block"
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "68EC89ECB01CED2F"
-					item: "evolvedmekanism:block_better_gold"
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "1B9B024B733E0089"
-					item: "mm:gigantic_energy_port_input"
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "1776E48FAAD7B6F5"
-					item: "kubejs:thermonuclear_alloy_block"
-					type: "item"
-				}
-				{
-					id: "2E998E49B979F23E"
-					item: "voidminers:solar_ultimate_block"
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "5BDBCA3B14C6B3A5"
-					item: "bloodmagic:dislocationrune"
-					type: "item"
-				}
-				{
-					count: 8L
-					id: "1953EB5EB7DDA599"
-					item: "mysticalexpansion:etherium_gemstone_block"
-					type: "item"
-				}
-				{
-					count: 2L
-					id: "26BE69B16B47B915"
-					item: {
-						Count: 1
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "mm:tiny_item_port_input"
-								}
-								{
-									Count: 1b
-									id: "mm:small_item_port_input"
-								}
-								{
-									Count: 1b
-									id: "mm:normal_item_port_input"
-								}
-								{
-									Count: 1b
-									id: "mm:big_item_port_input"
-								}
-								{
-									Count: 1b
-									id: "mm:enormous_item_port_input"
-								}
-								{
-									Count: 1b
-									id: "mm:gigantic_item_port_input"
-								}
-								{
-									Count: 1b
-									id: "mm:colossal_item_port_input"
-								}
-								{
-									Count: 1b
-									id: "mm:titanic_item_port_input"
-								}
-								{
-									Count: 1b
-									id: "mm:compressed_titanic_item_port_input"
-								}
-								{
-									Count: 1b
-									id: "mm:super_compressed_titanic_item_port_input"
-								}
-							]
-						}
-					}
-					title: "{ftbquests.chapter.masterful_machinery.quest33.task_2791785029746276629.title}"
-					type: "item"
-				}
-				{
-					count: 2L
-					id: "6CFCEB9BB15DD765"
-					item: {
-						Count: 1
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "mm:small_fluid_port_input"
-								}
-								{
-									Count: 1b
-									id: "mm:normal_fluid_port_input"
-								}
-								{
-									Count: 1b
-									id: "mm:big_fluid_port_input"
-								}
-								{
-									Count: 1b
-									id: "mm:enormous_fluid_port_input"
-								}
-								{
-									Count: 1b
-									id: "mm:gigantic_fluid_port_input"
-								}
-							]
-						}
-					}
-					title: "{ftbquests.chapter.masterful_machinery.quest33.task_7853410904155477861.title}"
-					type: "item"
-				}
-				{
-					count: 2L
-					id: "6FB0339B50CA3A5E"
-					item: {
-						Count: 1
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "mm:tiny_item_port_output"
-								}
-								{
-									Count: 1b
-									id: "mm:small_item_port_output"
-								}
-								{
-									Count: 1b
-									id: "mm:normal_item_port_output"
-								}
-								{
-									Count: 1b
-									id: "mm:big_item_port_output"
-								}
-								{
-									Count: 1b
-									id: "mm:enormous_item_port_output"
-								}
-								{
-									Count: 1b
-									id: "mm:gigantic_item_port_output"
-								}
-								{
-									Count: 1b
-									id: "mm:colossal_item_port_output"
-								}
-								{
-									Count: 1b
-									id: "mm:titanic_item_port_output"
-								}
-								{
-									Count: 1b
-									id: "mm:compressed_titanic_item_port_output"
-								}
-								{
-									Count: 1b
-									id: "mm:super_compressed_titanic_item_port_output"
-								}
-							]
-						}
-					}
-					title: "{ftbquests.chapter.masterful_machinery.quest33.task_8047989276279454302.title}"
-					type: "item"
-				}
-			]
-			title: "{ftbquests.chapter.masterful_machinery.quest33.title}"
-			x: 4.0d
-			y: 0.0d
-		}
-		{
 			description: [
 				"{ftbquests.chapter.masterful_machinery.quest34.description1}"
 				""
@@ -5140,13 +4911,6 @@
 		}
 		{
 			dependencies: ["4402587B0EAC4EEC"]
-			description: [
-				""
-				""
-				""
-				""
-				""
-			]
 			id: "30DD7FB3E1B98952"
 			rewards: [{
 				id: "7B423739A3D02FE8"
@@ -5365,8 +5129,8 @@
 				}
 			]
 			title: "{ftbquests.chapter.masterful_machinery.quest36.title}"
-			x: 0.0d
-			y: -1.5d
+			x: 4.0d
+			y: 0.0d
 		}
 	]
 	title: "{ftbquests.chapter.masterful_machinery.title}"

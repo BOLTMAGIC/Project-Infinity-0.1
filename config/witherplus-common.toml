@@ -1,14 +1,14 @@
 
 #凋零基础属性
 [wither]
-	#是否启用凋零增强；false 时恢复原版凋零
+	#是否增强全部凋零（当 requireSpecialSkull 为 false 时生效）；设为 false 则恢复原版凋零 / Enhance all Withers when requireSpecialSkull is false; set false to restore vanilla Wither
 	enhanceAll = true
 	#凋零最大生命值
 	#Range: 1.0 ~ 1000000.0
-	maxHealth = 1200.0
+	maxHealth = 800.0
 	#凋零基础攻击力，所有技能伤害 = 基础攻击力 × 技能倍率
 	#Range: 0.0 ~ 10000.0
-	attackDamage = 24.0
+	attackDamage = 20.0
 	#击退整体倍率，实际击退还会乘以 (1 - 击退抗性)
 	#Range: 0.0 ~ 10.0
 	knockbackMultiplier = 0.5
@@ -20,7 +20,7 @@
 	stageThreeHealth = 0.2
 	#两次技能之间的最短间隔（tick）
 	#Range: 0 ~ 10000
-	actionInterval = 50
+	actionInterval = 80
 	#第三阶段冷却倍率
 	#Range: 0.05 ~ 10.0
 	rageCooldownMultiplier = 0.6
@@ -35,7 +35,7 @@
 	witherAmplifier = 1
 	#输出技能调试日志
 	debugLogging = false
-	#是否要求使用特殊凋零骷髅头召唤才启用增强；默认关闭
+	#开启后仅使用炼狱凋零骷髅头召唤的凋零才会启用增强（优先于 enhanceAll）；默认关闭 / If true, only Withers summoned with the Inferno Wither Skeleton Skull are enhanced (takes precedence over enhanceAll)
 	requireSpecialSkull = false
 	#强化版凋零使用的实体战利品表路径；默认使用原版凋零
 	enhancedLootTable = "minecraft:entities/wither"
@@ -91,7 +91,7 @@
 	#Range: 0.0 ~ 2.0
 	soulChains_pull = 0.07
 	#启用暗影突袭
-	shadeDash_enabled = true
+	shadeDash_enabled = false
 	#暗影突袭冷却（tick）
 	#Range: 0 ~ 100000
 	shadeDash_cooldown = 130

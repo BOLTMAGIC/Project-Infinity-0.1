@@ -20,9 +20,17 @@ Mod Info:
 ----------
 Recipe changes and fixes:
 - removed Botania glass from forge glass tag
+- wither boss got 800 hp(instead of 1200) and the dash got disabled
+- ender dragon got 700 hp(instead of 1000) and the skills are not getting used so much anymore
+- changed packaged mod to be faster while crafting
+- fixed dark steel seed in EssenceForge Tier 4 (thx to LazyFlesh)
+- added just dire things catalysts to never combine in world
+- fixed singularity recipe in the well (thx to iSithin)
+- 
 
 Quests changes:
-- 
+- some small quest fixes
+- added a reworked Flux Networks quest tab (thx to )
 
 Other changes:
 - 

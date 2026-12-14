@@ -1,0 +1,14 @@
+
+[legendary_crafter]
+	#How much FE the Legendary Package Crafter should hold.
+	#Range: > 0
+	energy_capacity = 5000000
+	#How much total FE the Legendary Package Crafter should use per operation.
+	#Range: > 0
+	energy_req = 20
+	#How much FE/t maximum the Legendary Package Crafter can use.
+	#Range: > 0
+	energy_usage = 20000
+	#Should the Legendary Package Crafter draw energy from ME systems.
+	draw_me_energy = true
+

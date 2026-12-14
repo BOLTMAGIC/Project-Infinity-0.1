@@ -372,7 +372,6 @@
 				"{ftbquests.chapter.crazy_ae2.quest6.description4}"
 				""
 				"{ftbquests.chapter.crazy_ae2.quest6.description5}"
-				"{ftbquests.chapter.crazy_ae2.quest6.description6}"
 				"{ftbquests.chapter.crazy_ae2.quest6.description7}"
 				""
 				"{ftbquests.chapter.crazy_ae2.quest6.description8}"
@@ -395,15 +394,16 @@
 				type: "item"
 			}]
 			tasks: [{
-				id: "0A663DEE507D4290"
+				id: "1F3C7431EE676EA7"
 				item: {
 					Count: 1
 					id: "insaneae2addons:data_drive"
 					tag: {
-						keys: ["insaneae2addons:pattern_modifier_research"]
+						InsaneDataDrive: {
+							keys: ["insaneae2addons:auto_enchanter_research"]
+						}
 					}
 				}
-				match_nbt: true
 				type: "item"
 			}]
 			title: "{ftbquests.chapter.crazy_ae2.quest6.title}"
@@ -1460,7 +1460,6 @@
 				"6BED74AB906CBFE5"
 				"2299E34F6E800580"
 			]
-			description: [""]
 			hide_dependent_lines: true
 			id: "5A1803F9E9188738"
 			rewards: [{

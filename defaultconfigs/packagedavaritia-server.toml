@@ -2,52 +2,52 @@
 [sculk_crafter]
 	#How much FE the Sculk Package Crafter should hold.
 	#Range: > 0
-	energy_capacity = 5000
+	energy_capacity = 5000000
 	#How much total FE the Sculk Package Crafter should use per operation.
 	#Range: > 0
-	energy_req = 500
+	energy_req = 5
 	#How much FE/t maximum the Sculk Package Crafter can use.
 	#Range: > 0
-	energy_usage = 250
+	energy_usage = 5000
 	#Should the Sculk Package Crafter draw energy from ME systems.
 	draw_me_energy = true
 
 [nether_crafter]
 	#How much FE the Nether Package Crafter should hold.
 	#Range: > 0
-	energy_capacity = 5000
+	energy_capacity = 5000000
 	#How much total FE the Nether Package Crafter should use per operation.
 	#Range: > 0
-	energy_req = 1000
+	energy_req = 5
 	#How much FE/t maximum the Nether Package Crafter can use.
 	#Range: > 0
-	energy_usage = 500
+	energy_usage = 5000
 	#Should the Nether Package Crafter draw energy from ME systems.
 	draw_me_energy = true
 
 [end_crafter]
 	#How much FE the End Package Crafter should hold.
 	#Range: > 0
-	energy_capacity = 5000
+	energy_capacity = 5000000
 	#How much total FE the End Package Crafter should use per operation.
 	#Range: > 0
-	energy_req = 2500
+	energy_req = 5
 	#How much FE/t maximum the End Package Crafter can use.
 	#Range: > 0
-	energy_usage = 1250
+	energy_usage = 5000
 	#Should the End Package Crafter draw energy from ME systems.
 	draw_me_energy = true
 
 [extreme_crafter]
 	#How much FE the Extreme Package Crafter should hold.
 	#Range: > 0
-	energy_capacity = 5000
+	energy_capacity = 5000000
 	#How much total FE the Extreme Package Crafter should use per operation.
 	#Range: > 0
-	energy_req = 5000
+	energy_req = 5
 	#How much FE/t maximum the Extreme Package Crafter can use.
 	#Range: > 0
-	energy_usage = 2500
+	energy_usage = 5000
 	#Should the Extreme Package Crafter draw energy from ME systems.
 	draw_me_energy = true
 

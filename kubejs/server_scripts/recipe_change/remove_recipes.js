@@ -636,7 +636,7 @@ const removeRecipebyRecipeID = [
   'alltheores:iron_gear',
   'common_ore_library:crafting/gear/iron',
   'enderio:iron_gear',
-  '',
+  'appliedenhancements:giant_tnt',
   '',
   '',
   '',

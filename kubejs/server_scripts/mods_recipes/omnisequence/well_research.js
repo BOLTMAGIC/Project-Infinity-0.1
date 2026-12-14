@@ -332,7 +332,7 @@ ServerEvents.recipes((event) => {
         prerequisite_levels: {
           'molecularmanipulator:research/ae_foundation': 9,
           'molecularmanipulator:research/event_horizon': 9,
-          'molecularmanipulator:research/nomai_materials': 9,
+          'molecularmanipulator:research/nomai_materials': 1,
           'molecularmanipulator:research/omni_computation': 9,
           'molecularmanipulator:research/sequence_array': 9,
           'kubejs:infinity_cell_research/all': 9,
@@ -389,7 +389,6 @@ ServerEvents.recipes((event) => {
   });
 
   // ---------- Singularity recipe ----------
-  // Placeholder amounts: adjust to your balancing
   event
     .custom({
       type: 'molecularmanipulator:matter_fabrication',

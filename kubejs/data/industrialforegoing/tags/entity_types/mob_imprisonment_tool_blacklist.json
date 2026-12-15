@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "void_lords:nyx_arrath",
+    "void_lords:void_warden",
+    "void_lords:ul_thaar",
+    "void_lords:gormakh",
+    "void_lords:ancient_golem"
+  ]
+}

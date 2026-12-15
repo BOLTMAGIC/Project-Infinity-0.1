@@ -445,7 +445,7 @@
 
 		[cyclic.items.monster_ball]
 			# Entity ids that cannot be picked up with the Monster all
-			ignore_list = ["minecraft:ender_dragon", "minecraft:wither"]
+			ignore_list = ["minecraft:ender_dragon", "minecraft:wither", "void_lords:*"]
 
 		# Wand settings
 		[cyclic.items.teleport_wand]

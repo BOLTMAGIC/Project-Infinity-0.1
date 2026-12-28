@@ -33,4 +33,4 @@ Quests changes:
 - added a reworked Flux Networks quest tab (thx to )
 
 Other changes:
-- 
+- added sophisticatedstorage to Cardboard Box blacklist
